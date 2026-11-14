@@ -1,5 +1,7 @@
 name: Local regression tests
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -13,6 +15,7 @@ jobs:
           python-version: ${{ matrix.python }}
           cache: pip
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements-phase1.txt -r requirements-test.txt
       - run: python -m compileall -q core utils main.py app.py benchmarks
       - run: pytest -q --json-report --json-report-file=test-results.json

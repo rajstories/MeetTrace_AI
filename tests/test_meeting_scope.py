@@ -52,3 +52,17 @@ def test_repeated_meeting_id_still_gets_new_collection():
     first, second = [call.kwargs for call in create.call_args_list]
     assert first["collection_name"] != second["collection_name"]
     assert first["documents"][0].metadata["meeting_id"] == "same/id"
+
+@pytest.mark.integration
+def test_real_chroma_collections_do_not_reuse_meeting_content():
+    from langchain_core.embeddings import DeterministicFakeEmbedding
+    from core.vector_store import build_vector_store
+    with patch("core.vector_store.get_embeddings", return_value=DeterministicFakeEmbedding(size=8)):
+        first = build_vector_store("Alpha payment discussion", meeting_id="same-meeting")
+        second = build_vector_store("Beta hiring discussion", meeting_id="same-meeting")
+    try:
+        assert [doc.page_content for doc in first.similarity_search("discussion", k=4)] == ["Alpha payment discussion"]
+        assert [doc.page_content for doc in second.similarity_search("discussion", k=4)] == ["Beta hiring discussion"]
+    finally:
+        first.delete_collection()
+        second.delete_collection()

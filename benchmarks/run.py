@@ -21,6 +21,43 @@ import time
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
+WHISPER_SMALL_SHA256 = "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794"
+
+
+def cpu_model():
+    try:
+        if sys.platform == "darwin":
+            return subprocess.check_output(["sysctl", "-n", "machdep.cpu.brand_string"],
+                                           text=True, stderr=subprocess.DEVNULL).strip()
+        if sys.platform.startswith("linux"):
+            return next(line.split(":", 1)[1].strip() for line in Path("/proc/cpuinfo").read_text().splitlines()
+                        if line.startswith("model name"))
+    except (OSError, subprocess.SubprocessError, StopIteration):
+        pass
+    return platform.processor()
+
+
+def file_hash(path):
+    digest = hashlib.sha256()
+    with Path(path).open("rb") as source:
+        for block in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def cached_models():
+    """Never include downloading in an inference benchmark, or initiate it here."""
+    cache = Path(os.getenv("XDG_CACHE_HOME", str(Path.home() / ".cache")))
+    baseline = cache / "whisper/small.pt"
+    if not baseline.is_file() or file_hash(baseline) != WHISPER_SMALL_SHA256:
+        raise RuntimeError("Verified Whisper-small weights are not cached; run python -m benchmarks.warm_models first")
+    from huggingface_hub import try_to_load_from_cache
+    optimized = try_to_load_from_cache("Systran/faster-whisper-small", "model.bin")
+    if not isinstance(optimized, str) or not Path(optimized).is_file():
+        raise RuntimeError("Faster-Whisper-small weights are not cached; run python -m benchmarks.warm_models first")
+    return {"whisper_small_sha256": WHISPER_SMALL_SHA256,
+            "faster_whisper_small_sha256": file_hash(optimized),
+            "faster_whisper_cached_path": optimized}
 
 
 def normalize(text):
@@ -184,7 +221,7 @@ def benchmark(args):
     report = {"schema_version": 1, "timestamp_utc": datetime.now(timezone.utc).isoformat(),
               "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
               "git_dirty": bool(subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT)),
-              "hardware": {"platform": platform.platform(), "processor": platform.processor(),
+              "hardware": {"platform": platform.platform(), "processor": cpu_model(),
                            "logical_cpus": os.cpu_count(), "physical_cpus": psutil.cpu_count(logical=False),
                            "total_ram_bytes": psutil.virtual_memory().total},
               "python": sys.version, "packages": {p: importlib.metadata.version(p) for p in
@@ -205,6 +242,15 @@ def benchmark(args):
                            "report_sha256": hashlib.sha256(test_report.read_bytes()).hexdigest()}
     else:
         report["tests"] = None
+    try:
+        report["model_artifacts"] = cached_models()
+    except RuntimeError as error:
+        report["failures"].append({"stage": "model_preflight", "detail": str(error)})
+        report["completed_trials"], report["failure_count"] = 0, 1
+        report["summary"], report["targets"] = compare([], args.repeats, duration, False)
+        output.write_text(json.dumps(report, ensure_ascii=False, indent=2))
+        print(str(error), file=sys.stderr)
+        return 1
     for repeat in range(args.repeats):
         for engine in (("baseline", "optimized") if repeat % 2 == 0 else ("optimized", "baseline")):
             with tempfile.TemporaryDirectory(prefix="meettrace-trial-") as temp:
@@ -213,6 +259,8 @@ def benchmark(args):
                            "--model", args.model, "--threads", str(args.threads), "--workers", str(args.workers),
                            "--output", str(result_path)]
                 print(f"Trial {repeat + 1}/{args.repeats}: {engine}", flush=True)
+                host_before = {"available_ram_bytes": psutil.virtual_memory().available,
+                               "load_average": os.getloadavg()}
                 with (Path(temp) / "log").open("w+") as log:
                     process = subprocess.Popen(command, cwd=ROOT, stdout=log, stderr=log,
                                                env={**os.environ, "HF_HUB_OFFLINE": "1"})
@@ -233,7 +281,8 @@ def benchmark(args):
                         time.sleep(0.05)
                     if process.returncode == 0 and result_path.exists():
                         trial = json.loads(result_path.read_text())
-                        trial.update(repeat=repeat + 1, peak_sampled_process_tree_rss_bytes=peak_tree)
+                        trial.update(repeat=repeat + 1, peak_sampled_process_tree_rss_bytes=peak_tree,
+                                     host_before=host_before)
                         report["trials"].append(aggregate(trial, duration))
                         print(f"Finished {engine}: {trial['wall_seconds']:.2f}s", flush=True)
                     else:

@@ -1,6 +1,6 @@
 import pytest
 
-from benchmarks.run import aggregate, compare, normalize, score
+from benchmarks.run import aggregate, compare, normalize, score, cached_models
 
 
 def test_multilingual_scoring_and_empty_hypothesis():
@@ -30,3 +30,9 @@ def test_targets_never_accepted_for_insufficient_benchmark(duration, repeats, sy
     _, targets = compare(trials, repeats, duration, synthetic)
     assert targets["speed_target_met"] is False
     assert targets["memory_target_met"] is False
+
+
+def test_missing_weights_fail_before_benchmark_downloads(monkeypatch, tmp_path):
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path))
+    with pytest.raises(RuntimeError, match="not cached"):
+        cached_models()

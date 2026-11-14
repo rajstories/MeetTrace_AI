@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import uuid
 from langchain_chroma import Chroma
+from chromadb.config import Settings
 from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
@@ -39,6 +40,7 @@ def build_vector_store(transcript: str, *, meeting_id: str | None = None) -> Chr
         documents=docs,
         embedding=get_embeddings(),
         collection_name="meeting_" + collection_id,
+        client_settings=Settings(anonymized_telemetry=False),
         # No persist_directory. This demo has no authentication and must not
         # retain globally searchable meeting content between sessions.
     )
