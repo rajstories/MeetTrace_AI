@@ -151,7 +151,9 @@ def run_worker(manifest, engine, model, threads, workers):
                         "language": item.get("language"),
                         "metrics": score(item.get("reference"), text),
                         "expect_silence": item.get("expect_silence", False),
-                        "hallucinated_on_silence": bool(text.strip()) if item.get("expect_silence") else None})
+                        "expect_no_speech": item.get("expect_no_speech", item.get("expect_silence", False)),
+                        "hallucinated_on_silence": bool(text.strip()) if item.get("expect_silence") else None,
+                        "hallucinated_on_non_speech": bool(text.strip()) if item.get("expect_no_speech", item.get("expect_silence")) else None})
     return {"engine": engine, "wall_seconds": elapsed,
             "peak_process_rss_bytes": peak if sys.platform == "darwin" else peak * 1024,
             "config": config, "items": results}
@@ -184,6 +186,8 @@ def aggregate(trial, duration):
     trial["cer"] = sum(s["character_errors"] for s in scores) / sum(s["reference_characters"] for s in scores) if scores else None
     silence = [item for item in trial["items"] if item["expect_silence"]]
     trial["silence_hallucination_rate"] = sum(item["hallucinated_on_silence"] for item in silence) / len(silence) if silence else None
+    non_speech = [item for item in trial["items"] if item.get("expect_no_speech")]
+    trial["non_speech_hallucination_rate"] = sum(item["hallucinated_on_non_speech"] for item in non_speech) / len(non_speech) if non_speech else None
     return trial
 
 
@@ -193,9 +197,10 @@ def compare(trials, repeats, duration, synthetic):
         values = [t for t in trials if t["engine"] == engine]
         if not values:
             continue
-        summary[engine] = {key: statistics.median(t[key] for t in values if t[key] is not None)
-                           if any(t[key] is not None for t in values) else None
-                           for key in ("wall_seconds", "rtf", "peak_process_rss_bytes", "wer", "cer", "silence_hallucination_rate")}
+        summary[engine] = {key: statistics.median(t[key] for t in values if t.get(key) is not None)
+                           if any(t.get(key) is not None for t in values) else None
+                           for key in ("wall_seconds", "rtf", "peak_process_rss_bytes", "wer", "cer",
+                                       "silence_hallucination_rate", "non_speech_hallucination_rate")}
     eligible = all(sum(t["engine"] == e for t in trials) == repeats for e in ("baseline", "optimized")) and repeats >= 2 and duration >= 1800 and not synthetic
     targets = {"speed_reduction_target": 0.30, "memory_reduction_target": 0.25,
                "eligible_30min_repeated_real_audio": eligible,

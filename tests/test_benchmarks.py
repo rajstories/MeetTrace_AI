@@ -22,6 +22,18 @@ def test_silence_metric_separate_from_wer():
     assert result["rtf"] == .5
 
 
+def test_music_and_noise_do_not_pollute_pure_silence_metric():
+    trial = {"wall_seconds": 1, "items": [
+        {"metrics": None, "expect_silence": True, "hallucinated_on_silence": False,
+         "expect_no_speech": True, "hallucinated_on_non_speech": False},
+        {"metrics": None, "expect_silence": False, "hallucinated_on_silence": None,
+         "expect_no_speech": True, "hallucinated_on_non_speech": True},
+    ]}
+    result = aggregate(trial, 60)
+    assert result["silence_hallucination_rate"] == 0
+    assert result["non_speech_hallucination_rate"] == .5
+
+
 @pytest.mark.parametrize("duration, repeats, synthetic", [(1799, 2, False), (1800, 1, False), (1800, 2, True)])
 def test_targets_never_accepted_for_insufficient_benchmark(duration, repeats, synthetic):
     trials = [{"engine": engine, "wall_seconds": elapsed, "peak_process_rss_bytes": memory,

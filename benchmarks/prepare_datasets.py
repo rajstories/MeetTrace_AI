@@ -130,7 +130,8 @@ def edges(selected=None):
             audio.writeframes((np.clip(signal, -1, 32767 / 32768) * 32768).astype("<i2").tobytes())
         items.append({"id": name, "path": str(path.relative_to(ROOT)), "reference": reference,
                       "language": None, "duration_seconds": len(signal) / 16000,
-                      "sha256": sha256(path), "synthetic": True, "expect_silence": silence})
+                      "sha256": sha256(path), "synthetic": True,
+                      "expect_silence": name == "silence", "expect_no_speech": silence})
     write_manifest("edge-cases", items, ["Synthetic or transformed fixtures; no real-world accuracy claim.",
                                         "Concatenated languages do not represent natural Hinglish."])
 
