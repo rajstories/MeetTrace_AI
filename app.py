@@ -2,8 +2,8 @@ import streamlit as st
 import time
 from html import escape
 from dotenv import load_dotenv
-from utils.audio_processor import process_input
-from core.transcriber import transcribe_all
+from core.transcription import transcribe_media
+from core.transcription_types import TranscriptionConfig
 from core.summarizer import summarize, generate_title
 from core.extractor import extract_action_items, extract_key_decisions, extract_questions
 from core.rag_engine import build_rag_chain, ask_question
@@ -12,7 +12,7 @@ load_dotenv()
 
 # ─── Page Config ────────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="AI Video Assistant",
+    page_title="MeetTrace AI",
     page_icon="🎬",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -332,14 +332,25 @@ def render_step_bar(label: str, key: str, icon: str):
 
 # ─── Sidebar ────────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.markdown('<div class="hero-title" style="font-size:1.6rem">🎬 AI<br>Video</div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero-title" style="font-size:1.6rem">🎬 MeetTrace<br>AI</div>', unsafe_allow_html=True)
     st.markdown('<div class="hero-sub">Meeting Intelligence</div>', unsafe_allow_html=True)
     st.markdown("---")
 
     st.markdown('<span class="badge badge-purple">Input</span>', unsafe_allow_html=True)
     source = st.text_input("YouTube URL or File Path", placeholder="https://youtube.com/watch?v=... or /path/to/file.mp4")
 
-    language = st.selectbox("Language", ["english", "hinglish"], index=0)
+    language = st.selectbox("Spoken language", ["auto (including Hindi/Hinglish)", "en", "hi"], index=0)
+    provider = st.selectbox("Transcription", ["faster-whisper", "whisper", "sarvam"])
+    external_audio = False
+    if provider == "sarvam":
+        external_audio = st.checkbox("Send audio to Sarvam AI for English translation")
+        st.caption("Sarvam receives speech audio. Timestamps cover chunks, not individual words.")
+    st.caption("Local providers keep audio here. Analysis and chat send transcript text to Mistral. PII redaction is not implemented yet.")
+    with st.expander("Transcription settings"):
+        workers = st.slider("Parallel speech chunks", 1, 4, 1, disabled=provider == "whisper")
+        cpu_threads = st.slider("CPU threads per worker", 1, 8, 4)
+        vad_threshold = st.slider("Speech detection threshold", 0.1, 0.9, 0.35, 0.05)
+        gain_db = st.slider("Optional quiet-audio gain (dB)", 0, 12, 0)
 
     run_btn = st.button("⚡  Analyse", use_container_width=True)
 
@@ -357,7 +368,7 @@ with st.sidebar:
             render_step_bar(label, step, icon)
 
 # ─── Main Area ──────────────────────────────────────────────────────────────────
-st.markdown('<div class="hero-title">AI Video Assistant</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-title">MeetTrace AI</div>', unsafe_allow_html=True)
 st.markdown('<div class="hero-sub">Transcribe · Summarise · Chat with your meetings</div>', unsafe_allow_html=True)
 st.markdown("---")
 
@@ -381,11 +392,17 @@ if run_btn:
                 st.info("⚙️ Pipeline running — see sidebar for live status…")
 
             update_step("audio", "active")
-            chunks = process_input(source)
-            update_step("audio", "done")
-
             update_step("transcript", "active")
-            transcript = transcribe_all(chunks, language)
+            transcription = transcribe_media(source, TranscriptionConfig.from_env(
+                provider=provider, language=None if language.startswith("auto") else language,
+                workers=1 if provider == "whisper" else workers, cpu_threads=cpu_threads,
+                vad_threshold=vad_threshold, gain_db=gain_db,
+                allow_external_audio=external_audio,
+            ))
+            update_step("audio", "done")
+            transcript = transcription.text
+            if not transcript:
+                raise ValueError("No speech detected. Try a lower detection threshold or quiet-audio gain; no analysis was sent to Mistral.")
             update_step("transcript", "done")
 
             update_step("title", "active")
@@ -409,6 +426,7 @@ if run_btn:
             st.session_state.result = {
                 "title": title,
                 "transcript": transcript,
+                "transcription": transcription.to_dict(),
                 "summary": summary,
                 "action_items": action_items,
                 "key_decisions": decisions,
@@ -452,7 +470,8 @@ if st.session_state.result:
 
     with col2:
         with st.expander("📝 Full Transcript", expanded=False):
-            st.markdown(f'<div class="transcript-box">{escape(str(r['transcript']))}</div>', unsafe_allow_html=True)
+            st.markdown(f"""<div class="transcript-box">{escape(str(r['transcript']))}</div>""", unsafe_allow_html=True)
+            st.json(r["transcription"])
 
     # Second row: action items | decisions | questions
     c1, c2, c3 = st.columns(3, gap="medium")

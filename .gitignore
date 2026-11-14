@@ -1,1 +1,14 @@
 .env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+vector_db/
+downloades/
+benchmarks/datasets/audio/
+benchmarks/datasets/downloads/
+benchmarks/datasets/*.json
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+!benchmarks/results/phase1-*

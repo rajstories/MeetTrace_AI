@@ -29,7 +29,8 @@ def build_vector_store(transcript: str, *, meeting_id: str | None = None) -> Chr
     chunks = splitter.split_text(transcript)
     # A fresh ID is created for every analysis; callers should not reuse a
     # previous meeting's collection, even when rerunning a different source.
-    safe_id = (meeting_id or str(uuid.uuid4())).replace("-", "_")
+    safe_id = meeting_id or str(uuid.uuid4())
+    collection_id = uuid.uuid4().hex
     docs = [
         Document(page_content=chunk, metadata={"chunk_index": i, "meeting_id": safe_id})
         for i, chunk in enumerate(chunks)
@@ -37,7 +38,7 @@ def build_vector_store(transcript: str, *, meeting_id: str | None = None) -> Chr
     return Chroma.from_documents(
         documents=docs,
         embedding=get_embeddings(),
-        collection_name="meeting_" + safe_id,
+        collection_name="meeting_" + collection_id,
         # No persist_directory. This demo has no authentication and must not
         # retain globally searchable meeting content between sessions.
     )

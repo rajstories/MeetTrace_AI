@@ -42,3 +42,13 @@ def test_blank_question_does_not_call_llm():
     chain = MagicMock()
     assert ask_question(chain, " ") == "Please enter a question."
     chain.invoke.assert_not_called()
+
+def test_repeated_meeting_id_still_gets_new_collection():
+    from core.vector_store import build_vector_store
+    with patch("core.vector_store.get_embeddings", return_value=object()), \
+         patch("core.vector_store.Chroma.from_documents") as create:
+        build_vector_store("First version", meeting_id="same/id")
+        build_vector_store("Second version", meeting_id="same/id")
+    first, second = [call.kwargs for call in create.call_args_list]
+    assert first["collection_name"] != second["collection_name"]
+    assert first["documents"][0].metadata["meeting_id"] == "same/id"

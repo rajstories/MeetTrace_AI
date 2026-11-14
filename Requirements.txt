@@ -42,3 +42,7 @@ python-dotenv>=1.0.0              # Load API keys from .env
 numpy>=1.26.0
 tqdm>=4.66.0                      # Progress bars
 requests>=2.32.0
+# Explicit imports missing from the original manifest; Phase 1 ASR backend.
+langchain-chroma>=0.2,<2
+langchain-text-splitters>=0.3,<2
+faster-whisper==1.2.1

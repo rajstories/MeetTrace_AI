@@ -1,0 +1,23 @@
+name: Local regression tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.11', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements-phase1.txt -r requirements-test.txt
+      - run: python -m compileall -q core utils main.py app.py benchmarks
+      - run: pytest -q --json-report --json-report-file=test-results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tests-${{ matrix.python }}
+          path: test-results.json
