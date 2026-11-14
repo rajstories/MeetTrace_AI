@@ -12,9 +12,11 @@ Python 3.10–3.12 and system FFmpeg/ffprobe are required. Recommended: Python 3
 ```sh
 python3.11 -m venv .venv
 source .venv/bin/activate
+export XDG_CACHE_HOME="$PWD/.cache"
+export HF_HOME="$XDG_CACHE_HOME/huggingface"
 pip install -r requirements-phase1.txt -r requirements-test.txt
 # macOS: brew install ffmpeg; Ubuntu: sudo apt-get install ffmpeg
-cp .env.example .env
+cp -n .env.example .env
 streamlit run app.py
 # Or: python main.py
 ```
@@ -29,6 +31,8 @@ First local use downloads Whisper/Faster-Whisper model weights and MiniLM embedd
 weights. Later inference can run offline with cached weights. Full analysis still
 requires Mistral. CPU thread/worker limits apply per transcription invocation,
 not across concurrent Streamlit sessions; default to one worker on small machines.
+The cache exports above reuse the verified small-model weights already prepared
+in this checkout. Keep those exports for benchmark and transcription commands.
 
 ## Actual data flow
 
@@ -154,7 +158,24 @@ speech cannot establish natural meeting/Hinglish accuracy. No target is accepted
 solely from unit tests or synthetic fixtures. Measured status is recorded in
 [Phase 1 report](docs/PHASE1_RESULTS.md), including any failed runs.
 
-## Next phases
+## Measured Phase 1 status
+
+On the 30.18-minute English/Hindi subset (Apple M3, two runs per engine), INT8
+used **55.78% less peak process memory**, but was **39.97% slower**. On the separate
+20-clip accuracy subset, WER worsened from **36.74% to 39.87%**. The speed and
+quality acceptance gates remain open. The complete report includes Hindi/script
+issues and a failed noisy-speech fixture; do not treat this branch as production-ready.
+
+To reproduce the separate, single-clip diagnostic after warming model weights:
+
+```sh
+python -m benchmarks.profile_inference benchmarks/datasets/performance.json \
+  --item-id hi_in-10015817292782645020.wav --compare-language hi
+```
+
+This diagnostic does not replace the paired benchmark or establish a quality fix.
+
+## Remaining roadmap
 
 Phase 2: authenticated SQLite metadata/segments, exact date/timezone filters,
 FTS5 + scoped Chroma, evidence-backed cross-meeting decisions and chat state.

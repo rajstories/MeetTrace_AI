@@ -1,0 +1,32 @@
+{
+  "kind": "preprocessing_only_no_asr",
+  "timestamp_utc": "2026-11-14T15:35:58.907878+00:00",
+  "git_commit": "f117b4c86b771c4ab0dcb3ef16114d511f6531a2",
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "logical_cpus": 8
+  },
+  "dataset": {
+    "revision": "86d16aee3bf3cff25a23a354882b8e36a721f9b1",
+    "source": "https://huggingface.co/datasets/google/fleurs"
+  },
+  "results": [
+    {
+      "id": "performance-en_us",
+      "duration_seconds": 907.1599999999995,
+      "speech_chunk_seconds": 741.984,
+      "chunks": 71,
+      "preparation_and_vad_seconds": 2.082608083001105,
+      "asr_audio_fraction": 0.8179196613607307
+    },
+    {
+      "id": "performance-hi_in",
+      "duration_seconds": 903.4800000000001,
+      "speech_chunk_seconds": 837.632,
+      "chunks": 57,
+      "preparation_and_vad_seconds": 1.7837810409982922,
+      "asr_audio_fraction": 0.9271173683977507
+    }
+  ],
+  "not_transcription_speed_or_accuracy": true
+}

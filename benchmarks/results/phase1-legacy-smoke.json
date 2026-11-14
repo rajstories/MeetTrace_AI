@@ -1,0 +1,56 @@
+{
+  "kind": "legacy_whisper_base_smoke_only",
+  "not_small_model_benchmark": true,
+  "item": {
+    "id": "en_us-1003119935936341070.wav",
+    "path": "audio/en_us-1003119935936341070.wav",
+    "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+    "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+    "language": "en",
+    "duration_seconds": 10.56,
+    "sha256": "bebf6634878d53d6c4987845194fc0fa7aa04e8267cf65ba9a630fe52ff1fc13",
+    "source_sha256": "33aca50159ec2e3cbcc894eb26faa916d6badb1b49fb75994973561540a7f012",
+    "gender_label": "MALE",
+    "speaker_id": null,
+    "synthetic": false,
+    "expect_silence": false
+  },
+  "result": {
+    "segments": [
+      {
+        "start": 0.788,
+        "end": 3.9880000000000004,
+        "text": "However, due to the slow communication channels,",
+        "speaker": null,
+        "timestamp_precision": "segment"
+      },
+      {
+        "start": 3.9880000000000004,
+        "end": 8.988,
+        "text": "styles in the West could lag behind by 25 to 30 years.",
+        "speaker": null,
+        "timestamp_precision": "segment"
+      }
+    ],
+    "duration_seconds": 10.56,
+    "provider": "whisper",
+    "timings": {
+      "preparation_seconds": 0.10162754200428026,
+      "initial_vad_and_model_load_seconds": 20.539624124998227,
+      "remaining_vad_and_inference_seconds": 1.6286140000011073,
+      "total_seconds": 22.269865834001394
+    },
+    "warnings": [
+      "No speaker diarization or source separation; overlapping speech can be missed."
+    ],
+    "text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years."
+  },
+  "metrics": {
+    "wer": 0.05263157894736842,
+    "cer": 0.010101010101010102,
+    "word_errors": 1,
+    "reference_words": 19,
+    "character_errors": 1,
+    "reference_characters": 99
+  }
+}

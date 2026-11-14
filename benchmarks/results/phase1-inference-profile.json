@@ -1,0 +1,333 @@
+{
+  "kind": "single_clip_diagnostic_not_acceptance",
+  "timestamp_utc": "2026-11-14T17:59:13.821083+00:00",
+  "git_commit": "ab20a1919c932ec523d026513970b2f36741ae76",
+  "script_sha256": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+  "dataset_item": {
+    "id": "hi_in-10015817292782645020.wav",
+    "path": "audio/hi_in-10015817292782645020.wav",
+    "reference": "ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+    "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+    "language": "hi",
+    "duration_seconds": 15.0,
+    "sha256": "359a9f93411baf528a19d80d3256ae8dc1846bbb274cb159418224ac64dee4da",
+    "source_sha256": "6c1e02d23469dcb2717843a2f4db5f363841a4967376fb587a902fea992c8868",
+    "gender_label": "MALE",
+    "speaker_id": null,
+    "synthetic": false,
+    "expect_silence": false
+  },
+  "config": {
+    "provider": "faster-whisper",
+    "model": "small",
+    "language": null,
+    "workers": 1,
+    "cpu_threads": 4,
+    "beam_size": 5,
+    "chunk_seconds": 25.0,
+    "vad_window_seconds": 120.0,
+    "vad_threshold": 0.35,
+    "speech_pad_ms": 300,
+    "min_silence_ms": 400,
+    "gain_db": 0.0,
+    "max_file_bytes": 536870912,
+    "max_duration_seconds": 30,
+    "media_timeout_seconds": 600.0,
+    "allow_external_audio": false,
+    "api_attempts": 3
+  },
+  "model_load_seconds": 1.1128520409984048,
+  "preparation_seconds": 0.12331179199827602,
+  "vad_seconds": 0.23778683300042758,
+  "runs": [
+    {
+      "language_setting": null,
+      "inference_seconds": 4.833724625001196,
+      "detected_languages": [
+        {
+          "language": "hi",
+          "probability": 0.5726335048675537,
+          "forced_language": null
+        }
+      ],
+      "hypothesis": "आईसी कोई वैस्पिक परिवाशा नहीं जिसके लिए निर्मित समान अंटिक होते है पुचकर अजन्शिया शव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+      "metrics": {
+        "wer": 0.5517241379310345,
+        "cer": 0.20945945945945946,
+        "word_errors": 16,
+        "reference_words": 29,
+        "character_errors": 31,
+        "reference_characters": 148
+      },
+      "profile": [
+        {
+          "function": "profile_inference.py:54:<listcomp>",
+          "calls": 1,
+          "own_seconds": 1.0875e-05,
+          "cumulative_seconds": 4.8336925420000005
+        },
+        {
+          "function": "providers.py:42:transcribe",
+          "calls": 1,
+          "own_seconds": 1.4875e-05,
+          "cumulative_seconds": 4.8336816670000005
+        },
+        {
+          "function": "providers.py:55:<listcomp>",
+          "calls": 1,
+          "own_seconds": 3.0042e-05,
+          "cumulative_seconds": 3.797387833
+        },
+        {
+          "function": "providers.py:51:<genexpr>",
+          "calls": 5,
+          "own_seconds": 8.720900000000001e-05,
+          "cumulative_seconds": 3.7973361660000005
+        },
+        {
+          "function": "transcribe.py:1103:generate_segments",
+          "calls": 5,
+          "own_seconds": 0.00027958400000000004,
+          "cumulative_seconds": 3.7967521250000003
+        },
+        {
+          "function": "transcribe.py:1402:generate_with_fallback",
+          "calls": 1,
+          "own_seconds": 2.93526596,
+          "cumulative_seconds": 2.9355805420000003
+        },
+        {
+          "function": "transcribe.py:1391:encode",
+          "calls": 2,
+          "own_seconds": 5.5251000000000003e-05,
+          "cumulative_seconds": 1.748102333
+        },
+        {
+          "function": "~:0:<built-in method ctranslate2._ext.encode>",
+          "calls": 2,
+          "own_seconds": 1.7479384580000001,
+          "cumulative_seconds": 1.7479384580000001
+        },
+        {
+          "function": "profile_inference.py:33:capture",
+          "calls": 1,
+          "own_seconds": 2.6375e-05,
+          "cumulative_seconds": 1.036278959
+        },
+        {
+          "function": "transcribe.py:747:transcribe",
+          "calls": 1,
+          "own_seconds": 0.000226538,
+          "cumulative_seconds": 1.0362523750000001
+        },
+        {
+          "function": "transcribe.py:1768:detect_language",
+          "calls": 1,
+          "own_seconds": 4.0208000000000005e-05,
+          "cumulative_seconds": 1.0205473330000001
+        },
+        {
+          "function": "~:0:<built-in method ctranslate2._ext.detect_language>",
+          "calls": 1,
+          "own_seconds": 0.12302858300000001,
+          "cumulative_seconds": 0.12302858300000001
+        },
+        {
+          "function": "feature_extractor.py:198:__call__",
+          "calls": 1,
+          "own_seconds": 0.0050541660000000006,
+          "cumulative_seconds": 0.009264375
+        },
+        {
+          "function": "std.py:664:__new__",
+          "calls": 1,
+          "own_seconds": 7.2501e-05,
+          "cumulative_seconds": 0.009241667
+        },
+        {
+          "function": "std.py:766:get_lock",
+          "calls": 1,
+          "own_seconds": 1.6458e-05,
+          "cumulative_seconds": 0.008846583
+        },
+        {
+          "function": "std.py:88:__init__",
+          "calls": 1,
+          "own_seconds": 2.1334000000000003e-05,
+          "cumulative_seconds": 0.008829167
+        },
+        {
+          "function": "std.py:114:create_mp_lock",
+          "calls": 1,
+          "own_seconds": 2.1666000000000002e-05,
+          "cumulative_seconds": 0.008804708000000001
+        },
+        {
+          "function": "context.py:70:RLock",
+          "calls": 1,
+          "own_seconds": 1.6958000000000003e-05,
+          "cumulative_seconds": 0.0065715
+        },
+        {
+          "function": "functools.py:981:__get__",
+          "calls": 9,
+          "own_seconds": 4.1291e-05,
+          "cumulative_seconds": 0.005909417
+        },
+        {
+          "function": "transcribe.py:1884:get_suppressed_tokens",
+          "calls": 1,
+          "own_seconds": 1.9831e-05,
+          "cumulative_seconds": 0.005901750000000001
+        }
+      ]
+    },
+    {
+      "language_setting": "hi",
+      "inference_seconds": 3.719552708003903,
+      "detected_languages": [
+        {
+          "language": "hi",
+          "probability": 1,
+          "forced_language": "hi"
+        }
+      ],
+      "hypothesis": "आईसी कोई वैस्पिक परिवाशा नहीं जिसके लिए निर्मित समान अंटिक होते है पुचकर अजन्शिया शव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+      "metrics": {
+        "wer": 0.5517241379310345,
+        "cer": 0.20945945945945946,
+        "word_errors": 16,
+        "reference_words": 29,
+        "character_errors": 31,
+        "reference_characters": 148
+      },
+      "profile": [
+        {
+          "function": "profile_inference.py:54:<listcomp>",
+          "calls": 1,
+          "own_seconds": 9.958e-06,
+          "cumulative_seconds": 3.7195465000000003
+        },
+        {
+          "function": "providers.py:42:transcribe",
+          "calls": 1,
+          "own_seconds": 9.917e-06,
+          "cumulative_seconds": 3.719536542
+        },
+        {
+          "function": "providers.py:55:<listcomp>",
+          "calls": 1,
+          "own_seconds": 1.4667e-05,
+          "cumulative_seconds": 3.71708
+        },
+        {
+          "function": "providers.py:51:<genexpr>",
+          "calls": 5,
+          "own_seconds": 6.1499e-05,
+          "cumulative_seconds": 3.7170511250000002
+        },
+        {
+          "function": "transcribe.py:1103:generate_segments",
+          "calls": 5,
+          "own_seconds": 7.3334e-05,
+          "cumulative_seconds": 3.7165658340000003
+        },
+        {
+          "function": "transcribe.py:1402:generate_with_fallback",
+          "calls": 1,
+          "own_seconds": 2.8721670820000003,
+          "cumulative_seconds": 2.872445625
+        },
+        {
+          "function": "transcribe.py:1391:encode",
+          "calls": 1,
+          "own_seconds": 6.875e-06,
+          "cumulative_seconds": 0.8438321660000001
+        },
+        {
+          "function": "~:0:<built-in method ctranslate2._ext.encode>",
+          "calls": 1,
+          "own_seconds": 0.8438063330000001,
+          "cumulative_seconds": 0.8438063330000001
+        },
+        {
+          "function": "profile_inference.py:33:capture",
+          "calls": 1,
+          "own_seconds": 3.3760000000000004e-06,
+          "cumulative_seconds": 0.002446625
+        },
+        {
+          "function": "transcribe.py:747:transcribe",
+          "calls": 1,
+          "own_seconds": 2.4543000000000002e-05,
+          "cumulative_seconds": 0.002443083
+        },
+        {
+          "function": "feature_extractor.py:198:__call__",
+          "calls": 1,
+          "own_seconds": 0.000697917,
+          "cumulative_seconds": 0.00191675
+        },
+        {
+          "function": "feature_extractor.py:67:stft",
+          "calls": 1,
+          "own_seconds": 0.000142084,
+          "cumulative_seconds": 0.0009685000000000001
+        },
+        {
+          "function": "_pocketfft.py:324:rfft",
+          "calls": 1,
+          "own_seconds": 1.041e-06,
+          "cumulative_seconds": 0.000723333
+        },
+        {
+          "function": "_pocketfft.py:58:_raw_fft",
+          "calls": 1,
+          "own_seconds": 0.0007219150000000001,
+          "cumulative_seconds": 0.000722208
+        },
+        {
+          "function": "functools.py:981:__get__",
+          "calls": 9,
+          "own_seconds": 2.3003e-05,
+          "cumulative_seconds": 0.000500042
+        },
+        {
+          "function": "transcribe.py:1884:get_suppressed_tokens",
+          "calls": 1,
+          "own_seconds": 6.667000000000001e-06,
+          "cumulative_seconds": 0.00048425000000000003
+        },
+        {
+          "function": "tokenizer.py:114:non_speech_tokens",
+          "calls": 1,
+          "own_seconds": 4.7248000000000006e-05,
+          "cumulative_seconds": 0.000458083
+        },
+        {
+          "function": "transcribe.py:61:_asdict",
+          "calls": 4,
+          "own_seconds": 5.959e-06,
+          "cumulative_seconds": 0.00042312500000000005
+        },
+        {
+          "function": "dataclasses.py:1265:asdict",
+          "calls": 4,
+          "own_seconds": 6.125000000000001e-06,
+          "cumulative_seconds": 0.000401958
+        },
+        {
+          "function": "dataclasses.py:1289:_asdict_inner",
+          "calls": 201,
+          "own_seconds": 0.000148142,
+          "cumulative_seconds": 0.00039329100000000004
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "One read-speech clip, not a new benchmark result.",
+    "Model reused between diagnostic runs; timings include profiling overhead.",
+    "Forced-language probability is not an independent confidence estimate."
+  ]
+}
