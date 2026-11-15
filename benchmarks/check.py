@@ -1,4 +1,5 @@
 """Run tests and annotate their JSON report with reproducible source/hardware IDs."""
+import argparse
 from datetime import datetime, timezone
 import hashlib
 import importlib.metadata
@@ -12,7 +13,12 @@ import sys
 
 def main():
     root = Path(__file__).resolve().parents[1]
-    output = root / "benchmarks/results/phase1-tests.json"
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=root / "benchmarks/results/tests.json")
+    args = parser.parse_args()
+    output = args.output.resolve()
+    if output.exists() and output.name == "phase1-tests.json":
+        parser.error("Use a new output path to preserve the Phase 1 test report")
     output.parent.mkdir(parents=True, exist_ok=True)
     result = subprocess.run([sys.executable, "-m", "pytest", "-q", "--json-report",
                              f"--json-report-file={output}"], cwd=root)

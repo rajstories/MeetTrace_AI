@@ -339,8 +339,11 @@ with st.sidebar:
     st.markdown('<span class="badge badge-purple">Input</span>', unsafe_allow_html=True)
     source = st.text_input("YouTube URL or File Path", placeholder="https://youtube.com/watch?v=... or /path/to/file.mp4")
 
-    language = st.selectbox("Spoken language", ["auto (including Hindi/Hinglish)", "en", "hi"], index=0)
     provider = st.selectbox("Transcription", ["faster-whisper", "whisper", "sarvam"])
+    languages = {"Automatic": None, "English": "en", "Hindi": "hi"}
+    if provider == "faster-whisper":
+        languages["English and Hindi only (experimental)"] = "en-hi"
+    language = st.selectbox("Spoken language", list(languages))
     external_audio = False
     if provider == "sarvam":
         external_audio = st.checkbox("Send audio to Sarvam AI for English translation")
@@ -394,7 +397,7 @@ if run_btn:
             update_step("audio", "active")
             update_step("transcript", "active")
             transcription = transcribe_media(source, TranscriptionConfig.from_env(
-                provider=provider, language=None if language.startswith("auto") else language,
+                provider=provider, language=languages[language],
                 workers=1 if provider == "whisper" else workers, cpu_threads=cpu_threads,
                 vad_threshold=vad_threshold, gain_db=gain_db,
                 allow_external_audio=external_audio,

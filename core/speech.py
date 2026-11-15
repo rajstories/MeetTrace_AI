@@ -46,14 +46,15 @@ def _speech_intervals(path, duration, config, detector):
 def speech_chunks(path, duration, config, detector=detect_speech):
     """Coalesce nearby turns without collapsing their original timeline.
 
-    Keep up to 800ms of real intervening silence when two speech intervals fit
+    Keep a bounded amount of real intervening silence when two speech intervals fit
     the maximum chunk length. This avoids a full decoder call for every phrase.
     """
     pending = None
     limit = round(config.chunk_seconds * SAMPLE_RATE)
+    gap = round(config.pack_gap_seconds * SAMPLE_RATE)
     for chunk in _speech_intervals(path, duration, config, detector):
         if pending is not None:
-            if (chunk.start_sample - pending.end_sample <= int(.8 * SAMPLE_RATE)
+            if (chunk.start_sample - pending.end_sample <= gap
                     and chunk.end_sample - pending.start_sample <= limit):
                 pending = SpeechChunk(pending.start_sample, chunk.end_sample)
                 continue

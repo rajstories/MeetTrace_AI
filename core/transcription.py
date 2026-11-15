@@ -1,6 +1,7 @@
 """End-to-end transcription, with bounded inference and original timestamps."""
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
+from itertools import chain
 import math
 import time
 
@@ -77,7 +78,6 @@ def transcribe_media(source: str, config=None, *, provider_factory=make_provider
             audio = read_samples(prepared.path, chunk.start_sample, chunk.end_sample)
             return place_segments(provider.transcribe(audio), chunk, prepared.source_offset)
 
-        from itertools import chain
         segments = [segment for group in bounded_map(work, chain([first], chunks), config.workers)
                     for segment in group]
         warnings = ["No speaker diarization or source separation; overlapping speech can be missed."]

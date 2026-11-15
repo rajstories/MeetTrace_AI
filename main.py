@@ -8,12 +8,21 @@ from core.rag_engine import build_rag_chain, ask_question
 
 load_dotenv()
 
+def spoken_language(value: str) -> str | None:
+    choices = {"english": "en", "en": "en", "hindi": "hi", "hi": "hi",
+               "hinglish": None, "mixed": None, "auto": None, "en-hi": "en-hi"}
+    try:
+        return choices[value.strip().lower()]
+    except KeyError as error:
+        raise ValueError("Choose English, Hindi, en-hi, or auto") from error
+
+
 def run_pipeline(source: str, language: str = "english", *, provider: str = "faster-whisper",
                  allow_external_audio: bool = False) -> dict:
     print("starting AI Video Assistant")
 
     transcription = transcribe_media(source, TranscriptionConfig.from_env(
-        provider=provider, language="en" if language == "english" else None,
+        provider=provider, language=spoken_language(language),
         allow_external_audio=allow_external_audio,
     ))
     transcript = transcription.text
@@ -45,7 +54,7 @@ def run_pipeline(source: str, language: str = "english", *, provider: str = "fas
 if __name__ == "__main__":
     # CLI entry point
     source = input("Enter YouTube URL or local file path: ").strip()
-    language = input("Language (english/hinglish): ").strip() or "english"
+    language = input("Language (english/hindi/en-hi/auto): ").strip() or "auto"
     provider = input("Provider (faster-whisper/whisper/sarvam): ").strip() or "faster-whisper"
     external = provider == "sarvam" and input("Send speech audio to Sarvam AI? Type yes: ").strip().lower() == "yes"
     print("Analysis and chat send transcript text to Mistral; PII redaction is not yet implemented.")

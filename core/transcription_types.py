@@ -25,6 +25,10 @@ class TranscriptionConfig:
     media_timeout_seconds: float = 600.0
     allow_external_audio: bool = False
     api_attempts: int = 3
+    pack_gap_seconds: float = 0.8
+    shared_encoder: bool = False
+    compute_type: str = "int8"
+    allowed_languages: tuple[str, ...] = ()
 
     def __post_init__(self):
         if self.provider not in {"faster-whisper", "whisper", "sarvam"}:
@@ -39,7 +43,7 @@ class TranscriptionConfig:
                 raise ValueError(f"{name} must be an integer in [{low}, {high}]")
         for name, low, high in [
             ("chunk_seconds", 2, 30), ("vad_window_seconds", 30, 300),
-            ("vad_threshold", 0.01, 0.99), ("gain_db", 0, 12),
+            ("vad_threshold", 0.01, 0.99), ("gain_db", 0, 12), ("pack_gap_seconds", 0, 3),
             ("max_duration_seconds", 0.1, 86400), ("media_timeout_seconds", 1, 3600),
         ]:
             value = getattr(self, name)
@@ -49,6 +53,16 @@ class TranscriptionConfig:
             raise ValueError("Sarvam chunks must be at most 25 seconds")
         if self.provider == "whisper" and self.workers != 1:
             raise ValueError("Legacy Whisper is serial; set workers=1")
+        if self.compute_type not in {"int8", "float32"}:
+            raise ValueError("Unsupported Faster-Whisper CPU compute type")
+        if not isinstance(self.allowed_languages, (list, tuple)) or any(
+                not isinstance(code, str) or not code for code in self.allowed_languages):
+            raise ValueError("Allowed languages must be a list of language codes")
+        object.__setattr__(self, "allowed_languages", tuple(self.allowed_languages))
+        if self.allowed_languages and (self.provider != "faster-whisper" or not self.shared_encoder):
+            raise ValueError("Restricted detection requires the Faster-Whisper shared encoder")
+        if self.allowed_languages and self.language is not None:
+            raise ValueError("Select a language hint or restricted automatic detection")
 
     @classmethod
     def from_env(cls, **overrides):
@@ -59,6 +73,9 @@ class TranscriptionConfig:
             cpu_threads=int(os.getenv("MEETTRACE_CPU_THREADS", "4")),
         )
         values.update(overrides)
+        if values.get("language") == "en-hi":
+            values.update(language=None, allowed_languages=("en", "hi"),
+                          shared_encoder=True, beam_size=1)
         return cls(**values)
 
 

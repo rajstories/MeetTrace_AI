@@ -80,6 +80,26 @@ def score(reference, hypothesis):
             "reference_characters": chars.hits + chars.substitutions + chars.deletions}
 
 
+def segment_checks(transcription):
+    seen = set()
+    previous = None
+    duplicate_intervals = 0
+    timestamp_errors = 0
+    adjacent_repeated_phrases = 0
+    for segment in transcription.segments:
+        normalized = normalize(segment.text)
+        key = (segment.start, segment.end, normalized)
+        duplicate_intervals += key in seen
+        seen.add(key)
+        timestamp_errors += not 0 <= segment.start < segment.end
+        if previous is not None:
+            timestamp_errors += segment.start < previous.start
+            adjacent_repeated_phrases += len(normalized.split()) >= 3 and normalized == normalize(previous.text)
+        previous = segment
+    return {"duplicate_intervals": duplicate_intervals, "timestamp_errors": timestamp_errors,
+            "adjacent_repeated_phrases": adjacent_repeated_phrases}
+
+
 def baseline_files(items, root, model_name, threads):
     """Original main@5d526a2 algorithm: pydub whole file, 10m chunks, Whisper defaults.
 
@@ -114,7 +134,7 @@ def baseline_files(items, root, model_name, threads):
             yield " ".join(texts).strip()
 
 
-def run_worker(manifest, engine, model, threads, workers):
+def run_worker(manifest, engine, model, threads, workers, candidate=None):
     # Each worker is a new process. Model loading and imports are timed, downloads
     # are disabled for Faster-Whisper and checked for Whisper by the parent.
     started = time.perf_counter()
@@ -129,7 +149,7 @@ def run_worker(manifest, engine, model, threads, workers):
         from core.transcription import transcribe_media
         from core.transcription_types import TranscriptionConfig
         from core.providers import make_provider
-        config_object = TranscriptionConfig(model=model, cpu_threads=threads, workers=workers)
+        config_object = TranscriptionConfig(**(candidate or {"model": model, "cpu_threads": threads, "workers": workers}))
         config = asdict(config_object)
         # Match the baseline's one-model-per-trial lifecycle across recordings.
         provider = None
@@ -140,13 +160,20 @@ def run_worker(manifest, engine, model, threads, workers):
                 provider = make_provider(settings)
             return provider
 
-        texts = (transcribe_media(str(manifest.parent / item["path"]), config_object,
-                                 provider_factory=factory).text for item in items)
+        transcriptions = []
+
+        def optimized_texts():
+            for item in items:
+                result = transcribe_media(str(manifest.parent / item["path"]), config_object, provider_factory=factory)
+                transcriptions.append(result)
+                yield result.text
+
+        texts = optimized_texts()
     hypotheses = list(texts)
     elapsed = time.perf_counter() - started
     peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
     results = []
-    for item, text in zip(items, hypotheses):
+    for index, (item, text) in enumerate(zip(items, hypotheses, strict=True)):
         results.append({"id": item["id"], "hypothesis": text,
                         "language": item.get("language"),
                         "metrics": score(item.get("reference"), text),
@@ -154,6 +181,11 @@ def run_worker(manifest, engine, model, threads, workers):
                         "expect_no_speech": item.get("expect_no_speech", item.get("expect_silence", False)),
                         "hallucinated_on_silence": bool(text.strip()) if item.get("expect_silence") else None,
                         "hallucinated_on_non_speech": bool(text.strip()) if item.get("expect_no_speech", item.get("expect_silence")) else None})
+        if engine != "baseline":
+            transcription = transcriptions[index]
+            results[-1]["timings"] = transcription.timings
+            results[-1]["segments"] = [asdict(segment) for segment in transcription.segments]
+            results[-1]["segment_checks"] = segment_checks(transcription)
     return {"engine": engine, "wall_seconds": elapsed,
             "peak_process_rss_bytes": peak if sys.platform == "darwin" else peak * 1024,
             "config": config, "items": results}
@@ -188,6 +220,14 @@ def aggregate(trial, duration):
     trial["silence_hallucination_rate"] = sum(item["hallucinated_on_silence"] for item in silence) / len(silence) if silence else None
     non_speech = [item for item in trial["items"] if item.get("expect_no_speech")]
     trial["non_speech_hallucination_rate"] = sum(item["hallucinated_on_non_speech"] for item in non_speech) / len(non_speech) if non_speech else None
+    trial["by_language"] = {}
+    for language in sorted({item.get("language") for item in trial["items"] if item.get("language")}):
+        labeled = [item["metrics"] for item in trial["items"] if item.get("language") == language and item["metrics"]]
+        if labeled:
+            trial["by_language"][language] = {
+                "wer": sum(s["word_errors"] for s in labeled) / sum(s["reference_words"] for s in labeled),
+                "cer": sum(s["character_errors"] for s in labeled) / sum(s["reference_characters"] for s in labeled),
+            }
     return trial
 
 
@@ -220,8 +260,14 @@ def benchmark(args):
     import psutil
     path = Path(args.manifest).resolve()
     output = Path(args.output)
+    if args.frozen_report and output.resolve() == args.frozen_report.resolve():
+        raise ValueError("Choose a separate output path to preserve the frozen report")
     output.parent.mkdir(parents=True, exist_ok=True)
     document = validate_manifest(path)
+    if args.frozen_report:
+        frozen = json.loads(Path(args.frozen_report).read_text())
+        if file_hash(path) != frozen["dataset_sha256"]:
+            raise ValueError("Evaluation manifest differs from the frozen Phase 1 report")
     duration = sum(item["duration_seconds"] for item in document["items"])
     report = {"schema_version": 1, "timestamp_utc": datetime.now(timezone.utc).isoformat(),
               "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
@@ -231,16 +277,18 @@ def benchmark(args):
                            "total_ram_bytes": psutil.virtual_memory().total},
               "python": sys.version, "packages": {p: importlib.metadata.version(p) for p in
                          ("faster-whisper", "ctranslate2", "openai-whisper", "torch", "onnxruntime", "numpy", "jiwer")},
-              "dataset": document, "dataset_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+              "dataset": document, "dataset_sha256": file_hash(path),
+              "frozen_manifest_verified": bool(args.frozen_report),
+              "candidate": args.candidate_config,
               "duration_seconds": duration, "repeats": args.repeats, "trials": [], "failures": [],
-              "methodology": "Fresh process per engine/trial; cached weights, cold model load included. Alternating engine order. Original baseline decoding defaults vs optimized beam=5, VAD, no previous-text conditioning. Process RSS is kernel high-water mark. Process-tree RSS is a 50ms sampled sum, not physical/PSS memory. WER/CER use NFC, casefold, punctuation removal and whitespace normalization. No AWS calls."}
+              "methodology": "Fresh process per engine/trial; cached weights, cold model load included. Alternating engine order. Original baseline decoding defaults vs candidate settings recorded per trial. Process RSS is kernel high-water mark. Process-tree RSS is a 50ms sampled sum, not physical/PSS memory. WER/CER use NFC, casefold, punctuation removal and whitespace normalization. No AWS calls."}
     # Record source changes too: the commit alone does not identify uncommitted work.
     report["working_tree_diff_sha256"] = hashlib.sha256(subprocess.check_output(
         ["git", "diff", "HEAD"], cwd=ROOT)).hexdigest()
     report["source_sha256"] = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
                                for folder in ("core", "utils", "benchmarks")
                                for p in (ROOT / folder).glob("*.py")}
-    test_report = ROOT / "benchmarks/results/phase1-tests.json"
+    test_report = Path(args.test_report)
     if test_report.exists():
         checks = json.loads(test_report.read_text())
         report["tests"] = {"summary": checks.get("summary"), "provenance": checks.get("provenance"),
@@ -263,6 +311,8 @@ def benchmark(args):
                 command = [sys.executable, "-m", "benchmarks.run", str(path), "--worker", engine,
                            "--model", args.model, "--threads", str(args.threads), "--workers", str(args.workers),
                            "--output", str(result_path)]
+                if args.candidate:
+                    command.extend(["--candidate", str(Path(args.candidate).resolve())])
                 print(f"Trial {repeat + 1}/{args.repeats}: {engine}", flush=True)
                 host_before = {"available_ram_bytes": psutil.virtual_memory().available,
                                "load_average": os.getloadavg()}
@@ -312,10 +362,17 @@ if __name__ == "__main__":
     parser.add_argument("--repeats", type=int, default=2)
     parser.add_argument("--timeout", type=float, default=7200)
     parser.add_argument("--output", default="benchmarks/results/benchmark.json")
+    parser.add_argument("--candidate", type=Path, help="JSON file containing transcription settings")
+    parser.add_argument("--frozen-report", type=Path, help="Require the Phase 1 manifest hash")
+    parser.add_argument("--test-report", default="benchmarks/results/phase1-tests.json")
     args = parser.parse_args()
     if args.repeats < 1:
         parser.error("repeats must be positive")
+    args.candidate_config = json.loads(args.candidate.read_text()) if args.candidate else None
+    if args.candidate_config is not None and (args.candidate_config.get("language") is not None
+            or args.candidate_config.get("provider", "faster-whisper") != "faster-whisper"):
+        parser.error("Paired benchmark candidates must transcribe locally in multilingual auto mode")
     if args.worker:
-        Path(args.output).write_text(json.dumps(run_worker(Path(args.manifest), args.worker, args.model, args.threads, args.workers), ensure_ascii=False))
+        Path(args.output).write_text(json.dumps(run_worker(Path(args.manifest), args.worker, args.model, args.threads, args.workers, args.candidate_config), ensure_ascii=False))
     else:
         sys.exit(benchmark(args))

@@ -249,6 +249,59 @@ def test_faster_whisper_uses_int8_cpu_and_safe_decoding():
     assert options["vad_filter"] is False  # no second timestamp-remapping VAD pass
     assert result[0].text == "hello"
 
+
+def test_shared_encoder_detects_each_window_and_preserves_explicit_hindi():
+    from dataclasses import replace
+    from core.providers import LocalProvider
+
+    with patch("faster_whisper.WhisperModel") as model:
+        model.return_value.transcribe.return_value = ([], None)
+        provider = LocalProvider(TranscriptionConfig(shared_encoder=True))
+        provider.transcribe(np.zeros(SAMPLE_RATE))
+        options = model.return_value.transcribe.call_args.kwargs
+        assert options["multilingual"] is True
+        assert options["task"] == "transcribe"
+        provider.config = replace(provider.config, language="hi")
+        provider.transcribe(np.zeros(SAMPLE_RATE))
+        options = model.return_value.transcribe.call_args.kwargs
+        assert options["language"] == "hi"
+        assert not options.get("multilingual", False)
+
+
+def test_restricted_language_mode_keeps_full_rank_order_among_selected_languages():
+    from core.providers import RestrictedLanguageDetection
+
+    backend = MagicMock()
+    backend.detect_language.return_value = [
+        [("<|ur|>", .57), ("<|hi|>", .41), ("<|en|>", .02)],
+        [("<|en|>", .92), ("<|hi|>", .08)],
+    ]
+    restricted = RestrictedLanguageDetection(backend, ("en", "hi"))
+    result = restricted.detect_language("encoded batch")
+    assert [ranking[0] for ranking in result] == [("<|hi|>", .41), ("<|en|>", .92)]
+    backend.detect_language.assert_called_once_with("encoded batch")
+
+
+def test_bilingual_mode_is_explicit_and_matches_frozen_candidate():
+    import json
+    from pathlib import Path
+    from dataclasses import asdict
+
+    config = TranscriptionConfig.from_env(language="en-hi", provider="faster-whisper",
+                                          model="small", workers=1, cpu_threads=4)
+    candidate_path = Path(__file__).resolve().parents[1] / "benchmarks/phase11_candidate.json"
+    assert json.loads(json.dumps(asdict(config))) == json.loads(candidate_path.read_text())
+    assert not TranscriptionConfig().allowed_languages
+
+
+@pytest.mark.parametrize("selection, hint", [("hindi", "hi"), ("hi", "hi"), ("hinglish", None)])
+def test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto(selection, hint):
+    import main
+    with patch.object(main, "transcribe_media", return_value=MagicMock(text="")) as transcribe:
+        with pytest.raises(ValueError, match="No speech"):
+            main.run_pipeline("media.wav", selection)
+    assert transcribe.call_args.args[1].language == hint
+
 @pytest.mark.integration
 def test_video_audio_offset_preserved(wav, tmp_path):
     import subprocess

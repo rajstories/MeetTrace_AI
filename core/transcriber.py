@@ -19,8 +19,9 @@ def transcribe_chunk_sarvam(chunk_path: str, *, allow_external_audio=False) -> s
 
 def transcribe_chunk(chunk_path: str, language: str = "english", *, provider="faster-whisper",
                      allow_external_audio=False) -> str:
+    hint = {"english": "en", "en": "en", "hindi": "hi", "hi": "hi"}.get(language.strip().lower())
     return transcribe_media(chunk_path, TranscriptionConfig.from_env(
-        provider=provider, language="en" if language.lower() == "english" else None,
+        provider=provider, language=hint,
         allow_external_audio=allow_external_audio,
     )).text
 

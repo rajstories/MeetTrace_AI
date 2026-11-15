@@ -12,6 +12,23 @@ class ProviderError(RuntimeError):
     pass
 
 
+class RestrictedLanguageDetection:
+    """Limit an explicitly selected language mode before decoding tokens."""
+    def __init__(self, backend, languages):
+        self.backend = backend
+        self.tokens = frozenset(f"<|{code}|>" for code in languages)
+
+    def __getattr__(self, name):
+        return getattr(self.backend, name)
+
+    def detect_language(self, encoded_audio):
+        rankings = [[pair for pair in ranking if pair[0] in self.tokens]
+                    for ranking in self.backend.detect_language(encoded_audio)]
+        if any(not ranking for ranking in rankings):
+            raise ProviderError("The model returned no scores for the selected languages")
+        return rankings
+
+
 def accepted_segment(segment):
     text = str(segment.get("text", "")).strip()
     silence = float(segment.get("no_speech_prob", 0))
@@ -30,30 +47,44 @@ class LocalProvider:
         if config.provider == "faster-whisper":
             from faster_whisper import WhisperModel
             self.model = WhisperModel(
-                config.model, device="cpu", compute_type="int8",
+                config.model, device="cpu", compute_type=config.compute_type,
                 cpu_threads=config.cpu_threads, num_workers=config.workers,
             )
+            if config.allowed_languages:
+                if not set(config.allowed_languages) <= set(self.model.supported_languages):
+                    raise ValueError("Selected languages are unsupported by this model")
+                self.model.model = RestrictedLanguageDetection(self.model.model, config.allowed_languages)
         else:
             import torch
             import whisper
             torch.set_num_threads(config.cpu_threads)
             self.model = whisper.load_model(config.model, device="cpu")
 
-    def transcribe(self, audio):
-        options = dict(
+    def _options(self):
+        return dict(
             language=self.config.language, task="transcribe",
             condition_on_previous_text=False, beam_size=self.config.beam_size,
             temperature=0.0, no_speech_threshold=0.6,
             log_prob_threshold=-1.0, compression_ratio_threshold=2.4,
         )
+
+    def transcribe(self, audio):
+        options = self._options()
         if self.config.provider == "faster-whisper":
+            if options["language"] is None and self.config.shared_encoder:
+                # A seed language skips the separate pre-encode. Multilingual
+                # decoding overwrites the token using the actual encoded window.
+                options.update(language="en", multilingual=True)
             segments, _ = self.model.transcribe(audio, vad_filter=False, **options)
             raw = (segment._asdict() for segment in segments)
         else:
             options["logprob_threshold"] = options.pop("log_prob_threshold")
+            if options["beam_size"] == 1:
+                options.pop("beam_size")
             raw = self.model.transcribe(audio, fp16=False, **options)["segments"]
         return [TranscriptSegment(float(s["start"]), float(s["end"]), s["text"].strip())
                 for s in raw if accepted_segment(s)]
+
 
 
 class SarvamProvider:
