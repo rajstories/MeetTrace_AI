@@ -1,0 +1,33 @@
+{
+  "kind": "synthetic_vad_pipeline_smoke",
+  "not_asr_accuracy": true,
+  "results": [
+    {
+      "id": "silence",
+      "speech_detected": false,
+      "text": "",
+      "timings": {
+        "preparation_seconds": 0.09476762499980396,
+        "total_seconds": 0.5419005000003381
+      }
+    },
+    {
+      "id": "noise",
+      "speech_detected": false,
+      "text": "",
+      "timings": {
+        "preparation_seconds": 0.0642862079985207,
+        "total_seconds": 0.11878658299974632
+      }
+    },
+    {
+      "id": "music-tones",
+      "speech_detected": false,
+      "text": "",
+      "timings": {
+        "preparation_seconds": 0.0681112089951057,
+        "total_seconds": 0.12483162499847822
+      }
+    }
+  ]
+}

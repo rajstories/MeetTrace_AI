@@ -1,6 +1,6 @@
 from dotenv import load_dotenv
-from utils.audio_processor import process_input
-from core.transcriber import transcribe_all
+from core.transcription import transcribe_media
+from core.transcription_types import TranscriptionConfig
 from core.summarizer import summarize, generate_title
 from core.extractor import extract_action_items, extract_key_decisions, extract_questions
 from core.rag_engine import build_rag_chain, ask_question
@@ -8,13 +8,26 @@ from core.rag_engine import build_rag_chain, ask_question
 
 load_dotenv()
 
-def run_pipeline(source :str, language :str = "english") -> dict:
+def spoken_language(value: str) -> str | None:
+    choices = {"english": "en", "en": "en", "hindi": "hi", "hi": "hi",
+               "hinglish": None, "mixed": None, "auto": None, "en-hi": "en-hi"}
+    try:
+        return choices[value.strip().lower()]
+    except KeyError as error:
+        raise ValueError("Choose English, Hindi, en-hi, or auto") from error
+
+
+def run_pipeline(source: str, language: str = "english", *, provider: str = "faster-whisper",
+                 allow_external_audio: bool = False) -> dict:
     print("starting AI Video Assistant")
 
-    chunks = process_input(source)
-
-    transcript = transcribe_all(chunks,language)
-    print(f"raw transcription (first 300 characters ) {transcript[:300]}")
+    transcription = transcribe_media(source, TranscriptionConfig.from_env(
+        provider=provider, language=spoken_language(language),
+        allow_external_audio=allow_external_audio,
+    ))
+    transcript = transcription.text
+    if not transcript:
+        raise ValueError("No speech detected; downstream model calls were skipped")
 
     title = generate_title(transcript)
 
@@ -30,6 +43,7 @@ def run_pipeline(source :str, language :str = "english") -> dict:
     return {
         "title": title,
         "transcript": transcript,
+        "transcription": transcription.to_dict(),
         "summary": summary,
         "action_items": action_item,
         "key_decisions": decisions,
@@ -40,8 +54,11 @@ def run_pipeline(source :str, language :str = "english") -> dict:
 if __name__ == "__main__":
     # CLI entry point
     source = input("Enter YouTube URL or local file path: ").strip()
-    language = input("Language (english/hinglish): ").strip() or "english"
-    result = run_pipeline(source, language)
+    language = input("Language (english/hindi/en-hi/auto): ").strip() or "auto"
+    provider = input("Provider (faster-whisper/whisper/sarvam): ").strip() or "faster-whisper"
+    external = provider == "sarvam" and input("Send speech audio to Sarvam AI? Type yes: ").strip().lower() == "yes"
+    print("Analysis and chat send transcript text to Mistral; PII redaction is not yet implemented.")
+    result = run_pipeline(source, language, provider=provider, allow_external_audio=external)
 
     print("\n" + "=" * 60)
     print(f"📌 Title: {result['title']}")

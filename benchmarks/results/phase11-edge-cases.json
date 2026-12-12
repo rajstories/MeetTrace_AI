@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-12T10:25:21.913259+00:00",
+  "git_commit": "0d1ce767a83c1c9d0cf0c30a089ab272a7a6b1b8",
+  "git_dirty": true,
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "Apple M3",
+    "logical_cpus": 8,
+    "physical_cpus": 8,
+    "total_ram_bytes": 8589934592
+  },
+  "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.0",
+    "openai-whisper": "20250625",
+    "torch": "2.15.0",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6",
+    "jiwer": "4.0.0"
+  },
+  "dataset": {
+    "schema_version": 1,
+    "name": "edge-cases",
+    "dataset": "google/fleurs",
+    "revision": "86d16aee3bf3cff25a23a354882b8e36a721f9b1",
+    "license": "CC-BY-4.0",
+    "source": "https://huggingface.co/datasets/google/fleurs",
+    "limitations": [
+      "Synthetic or transformed fixtures; no real-world accuracy claim.",
+      "Concatenated languages do not represent natural Hinglish."
+    ],
+    "items": [
+      {
+        "id": "silence",
+        "path": "audio/edge-silence.wav",
+        "reference": "",
+        "language": null,
+        "duration_seconds": 30.0,
+        "sha256": "40abc924dc63f75aafb2400bb99fd66741e22eb9ff2450973a18db53a06286ac",
+        "synthetic": true,
+        "expect_silence": true,
+        "expect_no_speech": true
+      },
+      {
+        "id": "noise",
+        "path": "audio/edge-noise.wav",
+        "reference": "",
+        "language": null,
+        "duration_seconds": 30.0,
+        "sha256": "08a7b5232c52dc3c3ed43b4b15140cff96208ef988ddec548a3743159921c294",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": true
+      },
+      {
+        "id": "music-tones",
+        "path": "audio/edge-music-tones.wav",
+        "reference": "",
+        "language": null,
+        "duration_seconds": 30.0,
+        "sha256": "1e33f65f2b31040d302e95df63fd711f004fab1d4ac62fa92ab4d918e3f9a83e",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": true
+      },
+      {
+        "id": "quiet-speech",
+        "path": "audio/edge-quiet-speech.wav",
+        "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+        "language": null,
+        "duration_seconds": 10.56,
+        "sha256": "096b54cc4e614b09682a38aa837588d355516f1f47134b1915184443b1bdd2c6",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": false
+      },
+      {
+        "id": "noisy-speech",
+        "path": "audio/edge-noisy-speech.wav",
+        "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+        "language": null,
+        "duration_seconds": 10.56,
+        "sha256": "7af75501041eb40c4b4b5ade29d4c22a2b5d0a71d539726e2399a360822dc086",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": false
+      },
+      {
+        "id": "long-pauses",
+        "path": "audio/edge-long-pauses.wav",
+        "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+        "language": null,
+        "duration_seconds": 50.56,
+        "sha256": "075324f96dcefc52d5f186b19a4cfc8930bf779e25ff1cb1bf53a5c9a9ba549f",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": false
+      },
+      {
+        "id": "constructed-language-switch",
+        "path": "audio/edge-constructed-language-switch.wav",
+        "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year. कुछ अणुओं में अस्थिर केंद्रक होता है, जिसका मतलब यह है कि उनमें थोड़े या बिना किसी झटके से टूटने की प्रवृत्ति होती है,",
+        "language": null,
+        "duration_seconds": 19.68,
+        "sha256": "faf85581059a99c64863f5ecedafe2bd6626c38901a47302eae0dc5ec250deb9",
+        "synthetic": true,
+        "expect_silence": false,
+        "expect_no_speech": false
+      }
+    ]
+  },
+  "dataset_sha256": "f914940cbfc81936ff1fb08947361fa15e42b563ca00a882536e6f4548b53811",
+  "frozen_manifest_verified": true,
+  "candidate": {
+    "provider": "faster-whisper",
+    "model": "small",
+    "language": null,
+    "workers": 1,
+    "cpu_threads": 4,
+    "beam_size": 1,
+    "chunk_seconds": 25.0,
+    "vad_window_seconds": 120.0,
+    "vad_threshold": 0.35,
+    "speech_pad_ms": 300,
+    "min_silence_ms": 400,
+    "gain_db": 0.0,
+    "max_file_bytes": 536870912,
+    "max_duration_seconds": 7200.0,
+    "media_timeout_seconds": 600.0,
+    "allow_external_audio": false,
+    "api_attempts": 3,
+    "pack_gap_seconds": 0.8,
+    "shared_encoder": true,
+    "compute_type": "int8",
+    "allowed_languages": [
+      "en",
+      "hi"
+    ]
+  },
+  "duration_seconds": 181.36,
+  "repeats": 2,
+  "trials": [
+    {
+      "engine": "baseline",
+      "wall_seconds": 58.88800579200324,
+      "peak_process_rss_bytes": 1831616512,
+      "config": {
+        "model": "small",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "chunk_seconds": 600,
+        "decode_options": "original Whisper defaults; task=transcribe",
+        "baseline_commit": "5d526a20e0591b063b36c2922bcb4c2c40ef977c"
+      },
+      "items": [
+        {
+          "id": "silence",
+          "hypothesis": "you",
+          "language": null,
+          "metrics": null,
+          "expect_silence": true,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": true,
+          "hallucinated_on_non_speech": true
+        },
+        {
+          "id": "noise",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false
+        },
+        {
+          "id": "music-tones",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false
+        },
+        {
+          "id": "quiet-speech",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "noisy-speech",
+          "hypothesis": "",
+          "language": null,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 19,
+            "reference_words": 19,
+            "character_errors": 99,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "long-pauses",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "constructed-language-switch",
+          "hypothesis": "अग्वो में आज्धर के न्द्रक होता है जिस का मतलब यहां की उन्मे थोडे या बिना किसी जटके से तुटने कि प्रवड्ती होती है.",
+          "language": null,
+          "metrics": {
+            "wer": 0.813953488372093,
+            "cer": 0.6018518518518519,
+            "word_errors": 35,
+            "reference_words": 43,
+            "character_errors": 130,
+            "reference_characters": 216
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        }
+      ],
+      "repeat": 1,
+      "peak_sampled_process_tree_rss_bytes": 1787396096,
+      "host_before": {
+        "available_ram_bytes": 3010691072,
+        "load_average": [
+          5.04931640625,
+          5.30419921875,
+          5.24072265625
+        ]
+      },
+      "rtf": 0.32470228160566406,
+      "wer": 0.56,
+      "cer": 0.4502923976608187,
+      "silence_hallucination_rate": 1.0,
+      "non_speech_hallucination_rate": 0.3333333333333333,
+      "by_language": {}
+    },
+    {
+      "engine": "optimized",
+      "wall_seconds": 12.475080042000627,
+      "peak_process_rss_bytes": 981975040,
+      "config": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "items": [
+        {
+          "id": "silence",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": true,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": false,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.0760073330020532,
+            "total_seconds": 0.7471361670031911
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "noise",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.06457716700970195,
+            "total_seconds": 0.12112537500797771
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "music-tones",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.06419683300191537,
+            "total_seconds": 0.12183133300277404
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "quiet-speech",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.061522791991592385,
+            "initial_vad_and_model_load_seconds": 0.5681889580009738,
+            "remaining_vad_and_inference_seconds": 1.6187021250079852,
+            "total_seconds": 2.248414124987903
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 8.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "noisy-speech",
+          "hypothesis": "I love it.",
+          "language": null,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 0.9292929292929293,
+            "word_errors": 19,
+            "reference_words": 19,
+            "character_errors": 92,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08767962499405257,
+            "initial_vad_and_model_load_seconds": 0.022986915995716117,
+            "remaining_vad_and_inference_seconds": 1.630672917002812,
+            "total_seconds": 1.7413397499913117
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 1.788,
+              "text": "I love it.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "long-pauses",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09139054200204555,
+            "initial_vad_and_model_load_seconds": 0.11041199999453966,
+            "remaining_vad_and_inference_seconds": 1.9057295829989016,
+            "total_seconds": 2.107532291993266
+          },
+          "segments": [
+            {
+              "start": 20.788,
+              "end": 28.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "constructed-language-switch",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years. कुछ अडवो मे आज़स्टर केंद्रख होता है, जिसका मतलब यहां कि उन मे थोड़े या बिना किसी जठके से तुटने की प्रवत्ती होती है.",
+          "language": null,
+          "metrics": {
+            "wer": 0.27906976744186046,
+            "cer": 0.10648148148148148,
+            "word_errors": 12,
+            "reference_words": 43,
+            "character_errors": 23,
+            "reference_characters": 216
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09418558300239965,
+            "initial_vad_and_model_load_seconds": 0.043322833997081034,
+            "remaining_vad_and_inference_seconds": 5.230694333004067,
+            "total_seconds": 5.368202917001327
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 7.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.788,
+              "end": 8.788,
+              "text": "to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 11.028,
+              "end": 19.028,
+              "text": "कुछ अडवो मे आज़स्टर केंद्रख होता है, जिसका मतलब यहां कि उन मे थोड़े या बिना किसी जठके से तुटने की प्रवत्ती होती है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        }
+      ],
+      "repeat": 1,
+      "peak_sampled_process_tree_rss_bytes": 1013448704,
+      "host_before": {
+        "available_ram_bytes": 2911535104,
+        "load_average": [
+          4.52783203125,
+          5.10791015625,
+          5.1708984375
+        ]
+      },
+      "rtf": 0.06878628166078864,
+      "wer": 0.33,
+      "cer": 0.22807017543859648,
+      "silence_hallucination_rate": 0.0,
+      "non_speech_hallucination_rate": 0.0,
+      "by_language": {}
+    },
+    {
+      "engine": "optimized",
+      "wall_seconds": 13.650628167000832,
+      "peak_process_rss_bytes": 979730432,
+      "config": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "items": [
+        {
+          "id": "silence",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": true,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": false,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.07851291701081209,
+            "total_seconds": 0.31646229200123344
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "noise",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.07004529099503998,
+            "total_seconds": 0.12997712500509806
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "music-tones",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false,
+          "timings": {
+            "preparation_seconds": 0.0672212499921443,
+            "total_seconds": 0.1267162079893751
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "quiet-speech",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.07029470799898263,
+            "initial_vad_and_model_load_seconds": 0.4975742920069024,
+            "remaining_vad_and_inference_seconds": 2.015459332993487,
+            "total_seconds": 2.5833285830012755
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 8.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "noisy-speech",
+          "hypothesis": "I love it.",
+          "language": null,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 0.9292929292929293,
+            "word_errors": 19,
+            "reference_words": 19,
+            "character_errors": 92,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09217741699831095,
+            "initial_vad_and_model_load_seconds": 0.025879875000100583,
+            "remaining_vad_and_inference_seconds": 1.5982937919907272,
+            "total_seconds": 1.7163513339910423
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 1.788,
+              "text": "I love it.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "long-pauses",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08950204199936707,
+            "initial_vad_and_model_load_seconds": 0.1085810410004342,
+            "remaining_vad_and_inference_seconds": 1.9438652499957243,
+            "total_seconds": 2.141948582997429
+          },
+          "segments": [
+            {
+              "start": 20.788,
+              "end": 28.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "constructed-language-switch",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years. कुछ अडवो मे आज़स्टर केंद्रख होता है, जिसका मतलब यहां कि उन मे थोड़े या बिना किसी जठके से तुटने की प्रवत्ती होती है.",
+          "language": null,
+          "metrics": {
+            "wer": 0.27906976744186046,
+            "cer": 0.10648148148148148,
+            "word_errors": 12,
+            "reference_words": 43,
+            "character_errors": 23,
+            "reference_characters": 216
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.0953976249875268,
+            "initial_vad_and_model_load_seconds": 0.04269070801092312,
+            "remaining_vad_and_inference_seconds": 6.483178791997489,
+            "total_seconds": 6.621267374997842
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 7.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.788,
+              "end": 8.788,
+              "text": "to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 11.028,
+              "end": 19.028,
+              "text": "कुछ अडवो मे आज़स्टर केंद्रख होता है, जिसका मतलब यहां कि उन मे थोड़े या बिना किसी जठके से तुटने की प्रवत्ती होती है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        }
+      ],
+      "repeat": 2,
+      "peak_sampled_process_tree_rss_bytes": 996982784,
+      "host_before": {
+        "available_ram_bytes": 2736308224,
+        "load_average": [
+          4.8896484375,
+          5.15283203125,
+          5.1845703125
+        ]
+      },
+      "rtf": 0.07526813060763582,
+      "wer": 0.33,
+      "cer": 0.22807017543859648,
+      "silence_hallucination_rate": 0.0,
+      "non_speech_hallucination_rate": 0.0,
+      "by_language": {}
+    },
+    {
+      "engine": "baseline",
+      "wall_seconds": 60.08860620800988,
+      "peak_process_rss_bytes": 1792049152,
+      "config": {
+        "model": "small",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "chunk_seconds": 600,
+        "decode_options": "original Whisper defaults; task=transcribe",
+        "baseline_commit": "5d526a20e0591b063b36c2922bcb4c2c40ef977c"
+      },
+      "items": [
+        {
+          "id": "silence",
+          "hypothesis": "you",
+          "language": null,
+          "metrics": null,
+          "expect_silence": true,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": true,
+          "hallucinated_on_non_speech": true
+        },
+        {
+          "id": "noise",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false
+        },
+        {
+          "id": "music-tones",
+          "hypothesis": "",
+          "language": null,
+          "metrics": null,
+          "expect_silence": false,
+          "expect_no_speech": true,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": false
+        },
+        {
+          "id": "quiet-speech",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "noisy-speech",
+          "hypothesis": "",
+          "language": null,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 19,
+            "reference_words": 19,
+            "character_errors": 99,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "long-pauses",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": null,
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "constructed-language-switch",
+          "hypothesis": "अगवो में आज़त्र केंद्राख होता है जिसका मतलब यहां कि उन्मे थोडे या बिना किसी जटके से तुटने कि प्रवत्ती होती है.",
+          "language": null,
+          "metrics": {
+            "wer": 0.7209302325581395,
+            "cer": 0.5879629629629629,
+            "word_errors": 31,
+            "reference_words": 43,
+            "character_errors": 127,
+            "reference_characters": 216
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        }
+      ],
+      "repeat": 2,
+      "peak_sampled_process_tree_rss_bytes": 1792770048,
+      "host_before": {
+        "available_ram_bytes": 2625208320,
+        "load_average": [
+          5.98876953125,
+          5.3779296875,
+          5.263671875
+        ]
+      },
+      "rtf": 0.33132226625501693,
+      "wer": 0.52,
+      "cer": 0.4444444444444444,
+      "silence_hallucination_rate": 1.0,
+      "non_speech_hallucination_rate": 0.3333333333333333,
+      "by_language": {}
+    }
+  ],
+  "failures": [],
+  "methodology": "Fresh process per engine/trial; cached weights, cold model load included. Alternating engine order. Original baseline decoding defaults vs candidate settings recorded per trial. Process RSS is kernel high-water mark. Process-tree RSS is a 50ms sampled sum, not physical/PSS memory. WER/CER use NFC, casefold, punctuation removal and whitespace normalization. No AWS calls.",
+  "working_tree_diff_sha256": "abaebb7742ca65a27a5145c2eb68ada07a1f8248159cb7c7bf4334fdfe90149d",
+  "source_sha256": {
+    "core/transcription.py": "2a4895275492c5d532fbbe2508b2335e81e6ea76496429a75a25af0c8928c4e3",
+    "core/vector_store.py": "d725b2b341c2b161afa31e072ab6d12b67db3479c79a134af806bcdd6e3a202a",
+    "core/transcriber.py": "7ff398bf783a53534aa531e5635a5752b4135958830879fd2829d44199449b88",
+    "core/transcription_types.py": "ba936eff707f6cffe966aec4ca4761736ed887e339718675f585356a75cc2f76",
+    "core/extractor.py": "6fc728c5a85309607d3e4c895f4168cd51a01d8b5d7a31a60a951c13aecebc37",
+    "core/providers.py": "b23979de36bddd171ce9719dd7cf6f02522526c4de2c9be11a892f9b8990bab6",
+    "core/rag_engine.py": "d8e409072cff972935d586387449889b8b511f22c2af5dd75bed300075077b19",
+    "core/summarizer.py": "04739cf42940a6984c73d12389c1ee83969af42a8f4233e86fb492f67810a33c",
+    "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+    "utils/media.py": "035ea3cbdbbbb500d9cd53a6e74fe82a95045e60d772f28b56af9a0347cf4ba9",
+    "utils/audio_processor.py": "560ffb51c702dd88aaf94aeb292b9bead4c7c23528bd77a878959fa74af91f16",
+    "benchmarks/prepare_datasets.py": "914c0f639ba709fa81e1b98ee9ff61b775170bba936fd5ede93a05ccf8f1063c",
+    "benchmarks/warm_models.py": "e5711b053020367f986b9a071ab16f8b5e75bec0c6a838a1021f0283c7dd91f7",
+    "benchmarks/run.py": "1e2db83d7f10188e6a03e0f3deaaeb5f3505910704422f219c8a56e6c23ab820",
+    "benchmarks/phase11.py": "85cd4b9b296d9ab1a8e3b98371208f9103eb1436b967990b2ee9c08a45cc78a8",
+    "benchmarks/check.py": "a25eff7615dcec608ef12e5573ab85f943ef2ee64a9cd51cc2ddfa15e200e5a5",
+    "benchmarks/profile_inference.py": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+    "benchmarks/phase11_report.py": "2728e725f58f7528f2b9a81cacd32f70d94d8b3481271f42d78b32bf938389b1",
+    "benchmarks/prepare_development.py": "0129328eb7150bf9793211228ff2cbe869289b36c68744fe431802812d07c021"
+  },
+  "tests": {
+    "summary": {
+      "passed": 66,
+      "total": 66,
+      "collected": 66
+    },
+    "provenance": {
+      "timestamp_utc": "2026-11-15T05:31:37.882973+00:00",
+      "git_commit": "0d1ce767a83c1c9d0cf0c30a089ab272a7a6b1b8",
+      "git_dirty": true,
+      "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "logical_cpus": 8,
+      "packages": {
+        "pytest": "9.2.0",
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "onnxruntime": "1.32.0",
+        "numpy": "2.4.6",
+        "streamlit": "1.67.0"
+      },
+      "source_sha256": {
+        "core/transcription.py": "2a4895275492c5d532fbbe2508b2335e81e6ea76496429a75a25af0c8928c4e3",
+        "core/vector_store.py": "d725b2b341c2b161afa31e072ab6d12b67db3479c79a134af806bcdd6e3a202a",
+        "core/transcriber.py": "7ff398bf783a53534aa531e5635a5752b4135958830879fd2829d44199449b88",
+        "core/transcription_types.py": "ba936eff707f6cffe966aec4ca4761736ed887e339718675f585356a75cc2f76",
+        "core/extractor.py": "6fc728c5a85309607d3e4c895f4168cd51a01d8b5d7a31a60a951c13aecebc37",
+        "core/providers.py": "b23979de36bddd171ce9719dd7cf6f02522526c4de2c9be11a892f9b8990bab6",
+        "core/rag_engine.py": "d8e409072cff972935d586387449889b8b511f22c2af5dd75bed300075077b19",
+        "core/summarizer.py": "04739cf42940a6984c73d12389c1ee83969af42a8f4233e86fb492f67810a33c",
+        "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+        "utils/media.py": "035ea3cbdbbbb500d9cd53a6e74fe82a95045e60d772f28b56af9a0347cf4ba9",
+        "utils/audio_processor.py": "560ffb51c702dd88aaf94aeb292b9bead4c7c23528bd77a878959fa74af91f16",
+        "tests/test_transcription.py": "04174474714079f70c02911bd690c2e6102663fca1ad52d37ce7c64ae86bed93",
+        "tests/test_meeting_scope.py": "bd846196fad307fa194218e9b887b91c62ed45e41c6ad49baa996e19dd12b713",
+        "tests/test_benchmarks.py": "f0563995aea5db0c9f74b0aed40c33dfaa922d313ba59592ee3350b32a3214a7",
+        "tests/test_streamlit.py": "ad5339ed83f8340006c9ea5105b6523204cbba1f60ab211c3310922987cc64f5",
+        "benchmarks/prepare_datasets.py": "914c0f639ba709fa81e1b98ee9ff61b775170bba936fd5ede93a05ccf8f1063c",
+        "benchmarks/warm_models.py": "e5711b053020367f986b9a071ab16f8b5e75bec0c6a838a1021f0283c7dd91f7",
+        "benchmarks/run.py": "1e2db83d7f10188e6a03e0f3deaaeb5f3505910704422f219c8a56e6c23ab820",
+        "benchmarks/phase11.py": "85cd4b9b296d9ab1a8e3b98371208f9103eb1436b967990b2ee9c08a45cc78a8",
+        "benchmarks/check.py": "a25eff7615dcec608ef12e5573ab85f943ef2ee64a9cd51cc2ddfa15e200e5a5",
+        "benchmarks/profile_inference.py": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+        "benchmarks/prepare_development.py": "0129328eb7150bf9793211228ff2cbe869289b36c68744fe431802812d07c021"
+      }
+    },
+    "report_sha256": "7b55036c2944cb6496e96a74a25f0f7c2fafc40af0c8ba3bbaea4d33fc00ae1b"
+  },
+  "model_artifacts": {
+    "whisper_small_sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+    "faster_whisper_small_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "faster_whisper_cached_path": "/Users/lxdia/Documents/ChatGPT/AI Video & Meeting Assistant/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120/model.bin"
+  },
+  "summary": {
+    "baseline": {
+      "wall_seconds": 59.48830600000656,
+      "rtf": 0.3280122739303405,
+      "peak_process_rss_bytes": 1811832832.0,
+      "wer": 0.54,
+      "cer": 0.4473684210526315,
+      "silence_hallucination_rate": 1.0,
+      "non_speech_hallucination_rate": 0.3333333333333333
+    },
+    "optimized": {
+      "wall_seconds": 13.06285410450073,
+      "rtf": 0.07202720613421223,
+      "peak_process_rss_bytes": 980852736.0,
+      "wer": 0.33,
+      "cer": 0.22807017543859648,
+      "silence_hallucination_rate": 0.0,
+      "non_speech_hallucination_rate": 0.0
+    }
+  },
+  "targets": {
+    "speed_reduction_target": 0.3,
+    "memory_reduction_target": 0.25,
+    "eligible_30min_repeated_real_audio": false,
+    "quality_acceptance": "requires review; no universal acceptable WER regression defined",
+    "wall_time_reduction": 0.7804130764036332,
+    "peak_memory_reduction": 0.45864059935525003,
+    "speed_target_met": false,
+    "memory_target_met": false,
+    "wer_absolute_change": -0.21000000000000002
+  },
+  "completed_trials": 4,
+  "failure_count": 0
+}

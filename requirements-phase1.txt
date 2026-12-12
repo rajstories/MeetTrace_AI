@@ -1,0 +1,15 @@
+# Narrow dependencies for transcription, legacy baseline, UI and scoped-RAG tests.
+faster-whisper==1.2.1
+openai-whisper==20250625
+numpy>=1.26,<3
+requests>=2.32,<3
+pydub==0.25.1
+yt-dlp>=2024.4.9
+python-dotenv>=1,<2
+langchain-chroma>=0.2,<2
+langchain-community>=0.3,<0.5
+langchain-mistralai>=0.2,<2
+langchain-text-splitters>=0.3,<2
+streamlit>=1.35,<2
+sentence-transformers>=3,<6
+pydantic>=2.7,<3

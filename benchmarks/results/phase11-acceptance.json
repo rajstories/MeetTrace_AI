@@ -1,0 +1,110 @@
+{
+  "kind": "phase11_acceptance_summary",
+  "reports_sha256": {
+    "performance": "48b4823f0c9c9a9626687eab7dd2de32eb039c6c6d35267a0880292cc7b8dd8d",
+    "accuracy": "e9d85a2665e674109919f84489099ea8979525e75d5710a1efdccd5720978f0c",
+    "edge-cases": "7fabb5c25fcf90f706c64b989241d13a59b117206697189ea5542c73312bf071"
+  },
+  "historical_whisper": {
+    "wall_seconds": 480.6609636255016,
+    "rtf": 0.2654646774761972,
+    "peak_process_rss_bytes": 1991581696.0,
+    "wer": 0.5474516695957821,
+    "cer": 0.3947004289470043,
+    "silence_hallucination_rate": null,
+    "non_speech_hallucination_rate": null
+  },
+  "fresh_performance": {
+    "baseline": {
+      "wall_seconds": 461.3238811665069,
+      "rtf": 0.254784982750026,
+      "peak_process_rss_bytes": 1852891136.0,
+      "wer": 0.5387898568917902,
+      "cer": 0.3762741570960749,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null
+    },
+    "optimized": {
+      "wall_seconds": 384.4906504585015,
+      "rtf": 0.21235068840769095,
+      "peak_process_rss_bytes": 839532544.0,
+      "wer": 0.40145618880241024,
+      "cer": 0.25898251925649185,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null
+    }
+  },
+  "gates": {
+    "historical_wall_time_reduction": 0.2000793083790543,
+    "contemporary_wall_time_reduction": 0.16654943271899203,
+    "historical_peak_memory_reduction": 0.5784593995384862,
+    "stretch_runtime_met": false,
+    "historical_memory_met": true,
+    "minimum_runtime_met": true,
+    "no_measured_language_regression_vs_phase1": true,
+    "no_measured_language_regression_vs_original": false,
+    "timestamp_errors": 0,
+    "duplicate_intervals": 0,
+    "adjacent_repeated_phrases": 0,
+    "hindi_arabic_script_characters_each_repeat": [
+      0,
+      0
+    ]
+  },
+  "by_language": [
+    {
+      "dataset": "performance",
+      "language": "en",
+      "wer": 0.16397454723445912,
+      "phase1_wer": 0.19285364659814,
+      "whisper_wer": 0.3901125795398923,
+      "historical_whisper_wer": 0.3901125795398923,
+      "cer": 0.13221255385655148,
+      "phase1_cer": 0.16355495480273718,
+      "whisper_cer": 0.3508490326940948,
+      "historical_whisper_cer": 0.3508490326940948
+    },
+    {
+      "dataset": "performance",
+      "language": "hi",
+      "wer": 0.6515463917525773,
+      "phase1_wer": 0.7190721649484536,
+      "whisper_wer": 0.695360824742268,
+      "historical_whisper_wer": 0.7131443298969072,
+      "cer": 0.41141812271434375,
+      "phase1_cer": 0.5070093457943925,
+      "whisper_cer": 0.4068468102397399,
+      "historical_whisper_cer": 0.44742990654205606
+    },
+    {
+      "dataset": "accuracy",
+      "language": "en",
+      "wer": 0.0660377358490566,
+      "phase1_wer": 0.0660377358490566,
+      "whisper_wer": 0.0660377358490566,
+      "historical_whisper_wer": 0.0660377358490566,
+      "cer": 0.02729528535980149,
+      "phase1_cer": 0.02729528535980149,
+      "whisper_cer": 0.028949545078577336,
+      "historical_whisper_cer": 0.028949545078577336
+    },
+    {
+      "dataset": "accuracy",
+      "language": "hi",
+      "wer": 0.6367041198501873,
+      "phase1_wer": 0.6629213483146067,
+      "whisper_wer": 0.6086142322097379,
+      "historical_whisper_wer": 0.6067415730337078,
+      "cer": 0.3509293680297398,
+      "phase1_cer": 0.420817843866171,
+      "whisper_cer": 0.2977695167286245,
+      "historical_whisper_cer": 0.2921933085501859
+    }
+  ],
+  "limitations": [
+    "No predeclared numeric quality tolerance, so any WER/CER worsening is disclosed.",
+    "Phase 1 reports lack complete segments for a direct duplicate/timestamp rate comparison.",
+    "Two repetitions per engine on one host; development rows were screened once.",
+    "Natural Hinglish, meeting noise, overlapping speakers and diarization remain unverified."
+  ]
+}

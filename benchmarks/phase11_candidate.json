@@ -1,0 +1,26 @@
+{
+  "provider": "faster-whisper",
+  "model": "small",
+  "language": null,
+  "workers": 1,
+  "cpu_threads": 4,
+  "beam_size": 1,
+  "chunk_seconds": 25.0,
+  "vad_window_seconds": 120.0,
+  "vad_threshold": 0.35,
+  "speech_pad_ms": 300,
+  "min_silence_ms": 400,
+  "gain_db": 0.0,
+  "max_file_bytes": 536870912,
+  "max_duration_seconds": 7200.0,
+  "media_timeout_seconds": 600.0,
+  "allow_external_audio": false,
+  "api_attempts": 3,
+  "pack_gap_seconds": 0.8,
+  "shared_encoder": true,
+  "compute_type": "int8",
+  "allowed_languages": [
+    "en",
+    "hi"
+  ]
+}

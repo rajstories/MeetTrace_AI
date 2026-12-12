@@ -1,0 +1,5109 @@
+{
+  "timestamp_utc": "2026-11-15T05:28:38.737159+00:00",
+  "cpu": "arm",
+  "git_commit": "ec7ace70b858817ed5a1374617e6725001148ebf",
+  "dataset_sha256": "e8fcbccfa78a432a2adcd89d6cc8f45fe119ce6552284e03b0851579dd1f43ab",
+  "dataset": {
+    "name": "phase11-development",
+    "dataset": "google/fleurs",
+    "revision": "86d16aee3bf3cff25a23a354882b8e36a721f9b1",
+    "split": "dev",
+    "license": "CC-BY-4.0",
+    "selection": "First five eligible distinct clips per language in archive order, excluding Phase 1 prompts and audio hashes.",
+    "items": [
+      {
+        "id": "dev-en",
+        "path": "audio/dev/dev-en.wav",
+        "language": "en",
+        "duration_seconds": 42.4,
+        "sha256": "f898de38a70e39f3c860d4517aa092c2c507a36d4f623735899da2cc24a3c214",
+        "reference": "When you call someone who is thousands of miles away, you are using a satellite. Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices. The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts. Then, Lakkha Singh took the lead in singing the bhajans. The major religion in Moldova is Orthodox Christian.",
+        "synthetic": false,
+        "reference_spans": [
+          {
+            "id": "10010138729160973689.wav",
+            "start": 0.0,
+            "duration_seconds": 6.54,
+            "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+            "source_sha256": "048169439c0328b758349af74aeb54a82a7a476e309709eb791dced06db25d48"
+          },
+          {
+            "id": "10035998729701048400.wav",
+            "start": 7.04,
+            "duration_seconds": 16.38,
+            "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+            "source_sha256": "5fefdcd12d4c136762cc7841b084126fc60c6d6410f983cc9f82b6cfc45737a2"
+          },
+          {
+            "id": "1009709090964908274.wav",
+            "start": 23.92,
+            "duration_seconds": 7.92,
+            "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+            "source_sha256": "e5664ae10a6273fbe0009068e512f4c416cccbeff19d3d2d11e5fb8d72d03fb7"
+          },
+          {
+            "id": "10098964113747380446.wav",
+            "start": 32.34,
+            "duration_seconds": 4.14,
+            "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+            "source_sha256": "7172cc6e8a7b006a8175c57df13bb69db0c6249dc09d7b015c98722d5af9734c"
+          },
+          {
+            "id": "10146705666908229607.wav",
+            "start": 36.98,
+            "duration_seconds": 4.92,
+            "reference": "The major religion in Moldova is Orthodox Christian.",
+            "source_sha256": "a7bd6d6d116c534c0d18bfe6eacd83a5616e3024f64c68b878fd6334755e245a"
+          }
+        ]
+      },
+      {
+        "id": "dev-hi",
+        "path": "audio/dev/dev-hi.wav",
+        "language": "hi",
+        "duration_seconds": 66.4,
+        "sha256": "1b4df8767d5c62a601f5fd2c010649e7ce4a87780eabd64aef22cad1d905f00b",
+        "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है। वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे। आर्मंड वर्सास ने कहा, मैंने अपनी बहन और उसकी दोस्त को खो दिया, और रास्ते में व्हीलचेयर में दो दिव्यांग लोग थे, और लोग उनपर उछल रहे थे और उन्हें धक्का दे रहे थे”। कुतूहल गाँव में आधे घंटे टहलना समय की हानि नहीं है। जब घायलों को लड़ाई बंद होने के बाद अस्पताल ले जाया गया, तो लगभग 40 अन्य बचे हुए कैदी यार्ड में रुके और अपनी कोठरियों में लौटने से इनकार कर दिया.",
+        "synthetic": false,
+        "reference_spans": [
+          {
+            "id": "10003386135529782184.wav",
+            "start": 0.0,
+            "duration_seconds": 12.24,
+            "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है।",
+            "source_sha256": "eaf505bbf7f4ce5543af9242678b0a992f11d933a4878685b7bbfd817c4e422d"
+          },
+          {
+            "id": "10028896103651079035.wav",
+            "start": 12.74,
+            "duration_seconds": 10.26,
+            "reference": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+            "source_sha256": "f9910565cad24bb9a7a3129d1e6a171393fd041d339f961c8233ba0bd1276fef"
+          },
+          {
+            "id": "10096022508053277080.wav",
+            "start": 23.5,
+            "duration_seconds": 21.36,
+            "reference": "आर्मंड वर्सास ने कहा, मैंने अपनी बहन और उसकी दोस्त को खो दिया, और रास्ते में व्हीलचेयर में दो दिव्यांग लोग थे, और लोग उनपर उछल रहे थे और उन्हें धक्का दे रहे थे”।",
+            "source_sha256": "7fac51e140febb30d0dde7ce76b4ca9852e6eada1c94f7437fd784aa9ed4e012"
+          },
+          {
+            "id": "10211077472389368581.wav",
+            "start": 45.36,
+            "duration_seconds": 6.42,
+            "reference": "कुतूहल गाँव में आधे घंटे टहलना समय की हानि नहीं है।",
+            "source_sha256": "3dc4c17b0f92e0ec84ec084a18c1ee56f3c602e6e8def9ac3aa02bc54aaf4981"
+          },
+          {
+            "id": "10267477486953643935.wav",
+            "start": 52.28,
+            "duration_seconds": 13.62,
+            "reference": "जब घायलों को लड़ाई बंद होने के बाद अस्पताल ले जाया गया, तो लगभग 40 अन्य बचे हुए कैदी यार्ड में रुके और अपनी कोठरियों में लौटने से इनकार कर दिया.",
+            "source_sha256": "68ce2f967d758d0593e1d38abd1c2d07ceb3f9a81e56a8182317745d8cdb0d44"
+          }
+        ]
+      },
+      {
+        "id": "dev-switch",
+        "path": "audio/dev/dev-switch.wav",
+        "language": "mixed",
+        "duration_seconds": 19.98,
+        "sha256": "17245c663e625d2b7777af2ddbad25008373617d6dc978d20a5b040568f4b09d",
+        "reference": "When you call someone who is thousands of miles away, you are using a satellite. मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है।",
+        "synthetic": true
+      },
+      {
+        "id": "dev-noise",
+        "path": "audio/dev/dev-noise.wav",
+        "language": "noise",
+        "duration_seconds": 6.54,
+        "sha256": "4daf664b90853f8189b609e61b42c73bc64c399b4bcfc59c271b434a7c221088",
+        "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+        "synthetic": true,
+        "language_hint": "en"
+      }
+    ]
+  },
+  "model_artifacts": {
+    "whisper_small_sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+    "faster_whisper_small_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "faster_whisper_cached_path": "/Users/lxdia/Documents/ChatGPT/AI Video & Meeting Assistant/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120/model.bin"
+  },
+  "source_sha256": {
+    "benchmarks/phase11.py": "ecb54040d96dab5dcf0b6cfbbfca76bcf5fbea29354d68be47f5aba3d0c54f6e",
+    "core/providers.py": "af2a273682683913745d8bff6f0c6325a57cb4c1e3fe137db889ca784b6918d5",
+    "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+    "core/transcription_types.py": "3031cc8ce331787fffaa8519af5289f2b937ae1845561e8f0825e84e289e62cd"
+  },
+  "trials": [
+    {
+      "row": "en-hi-b1",
+      "settings": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "batch_size": 1,
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "hint_by_item": false,
+      "layout": "vad",
+      "initialization_seconds": 0.7800101670000004,
+      "wall_seconds": 24.399852000002284,
+      "mean_busy_cpu_cores": 3.829557695677468,
+      "peak_rss_bytes": 940539904,
+      "stage_measurements": {
+        "encoder_seconds": 11.047115458990447,
+        "encoder_calls": 13.0,
+        "language_detection_seconds": 1.323398583001108,
+        "language_detection_calls": 13.0,
+        "decoder_seconds": 10.447810248006135,
+        "decoder_calls": 13.0
+      },
+      "items": [
+        {
+          "id": "dev-en",
+          "language": "en",
+          "language_hint": null,
+          "preparation_seconds": 0.06975504200090654,
+          "partition_seconds": 0.22558866700273938,
+          "inference_seconds": 6.253161457992974,
+          "speech_seconds": 34.775999999999996,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.2207465410028817,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.284,
+                  22.54
+                ]
+              ],
+              "wall_seconds": 1.4799986660073046,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9499239325523376
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00014116725651547313
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  823,
+                  13371,
+                  2435,
+                  3710,
+                  264,
+                  1587,
+                  8036,
+                  6116,
+                  6442,
+                  11,
+                  5433,
+                  25257,
+                  4122,
+                  364,
+                  10225,
+                  295,
+                  2935,
+                  50628
+                ],
+                [
+                  50628,
+                  30111,
+                  10814,
+                  11,
+                  264,
+                  21456,
+                  394,
+                  6813,
+                  1109,
+                  11,
+                  264,
+                  5433,
+                  2294,
+                  885,
+                  19209,
+                  38002,
+                  530,
+                  11,
+                  5076,
+                  11,
+                  50914
+                ],
+                [
+                  50914,
+                  2318,
+                  5433,
+                  13551,
+                  5076,
+                  11,
+                  293,
+                  3683,
+                  45831,
+                  19608,
+                  13,
+                  51104
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.436,
+                  31.628
+                ]
+              ],
+              "wall_seconds": 1.241930834003142,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9890961050987244
+                  ],
+                  [
+                    "<|hi|>",
+                    1.855698792496696e-05
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  8229,
+                  611,
+                  13681,
+                  281,
+                  2572,
+                  1125,
+                  257,
+                  2374,
+                  281,
+                  854,
+                  3517,
+                  8028,
+                  538,
+                  4338,
+                  17983,
+                  281,
+                  22598,
+                  365,
+                  264,
+                  11606,
+                  13,
+                  50714
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  32.82,
+                  36.492
+                ]
+              ],
+              "wall_seconds": 1.1715499999991152,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.8308467864990234
+                  ],
+                  [
+                    "<|hi|>",
+                    0.041568733751773834
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1396,
+                  11,
+                  37327,
+                  296,
+                  1522,
+                  281,
+                  264,
+                  1477,
+                  293,
+                  6726,
+                  264,
+                  987,
+                  73,
+                  4070,
+                  13,
+                  50544
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  37.428,
+                  41.004
+                ]
+              ],
+              "wall_seconds": 1.1367457920132438,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9775685667991638
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00037408684147521853
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  2563,
+                  7561,
+                  294,
+                  376,
+                  2641,
+                  27924,
+                  307,
+                  32833,
+                  5778,
+                  13,
+                  50514
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10010138729160973689.wav",
+              "start": 0.0,
+              "duration_seconds": 6.54,
+              "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "source_sha256": "048169439c0328b758349af74aeb54a82a7a476e309709eb791dced06db25d48",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 15,
+                "character_errors": 0,
+                "reference_characters": 78
+              }
+            },
+            {
+              "id": "10035998729701048400.wav",
+              "start": 7.04,
+              "duration_seconds": 16.38,
+              "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+              "source_sha256": "5fefdcd12d4c136762cc7841b084126fc60c6d6410f983cc9f82b6cfc45737a2",
+              "metrics": {
+                "wer": 0.21212121212121213,
+                "cer": 0.02857142857142857,
+                "word_errors": 7,
+                "reference_words": 33,
+                "character_errors": 7,
+                "reference_characters": 245
+              }
+            },
+            {
+              "id": "1009709090964908274.wav",
+              "start": 23.92,
+              "duration_seconds": 7.92,
+              "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "source_sha256": "e5664ae10a6273fbe0009068e512f4c416cccbeff19d3d2d11e5fb8d72d03fb7",
+              "metrics": {
+                "wer": 0.09523809523809523,
+                "cer": 0.009345794392523364,
+                "word_errors": 2,
+                "reference_words": 21,
+                "character_errors": 1,
+                "reference_characters": 107
+              }
+            },
+            {
+              "id": "10098964113747380446.wav",
+              "start": 32.34,
+              "duration_seconds": 4.14,
+              "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+              "source_sha256": "7172cc6e8a7b006a8175c57df13bb69db0c6249dc09d7b015c98722d5af9734c",
+              "metrics": {
+                "wer": 0.5,
+                "cer": 0.2037037037037037,
+                "word_errors": 5,
+                "reference_words": 10,
+                "character_errors": 11,
+                "reference_characters": 54
+              }
+            },
+            {
+              "id": "10146705666908229607.wav",
+              "start": 36.98,
+              "duration_seconds": 4.92,
+              "reference": "The major religion in Moldova is Orthodox Christian.",
+              "source_sha256": "a7bd6d6d116c534c0d18bfe6eacd83a5616e3024f64c68b878fd6334755e245a",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 8,
+                "character_errors": 0,
+                "reference_characters": 51
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.284,
+              "end": 12.564,
+              "text": "Now widely available throughout the Archi Palago, Japanese cuisine features an array of simply",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 12.564,
+              "end": 18.284,
+              "text": "seasoned dishes, the predominant flavorings, the Japanese favor being peanut chilies, sugar,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 18.284,
+              "end": 22.084,
+              "text": "especially Japanese coconut sugar, and various aromatic spices.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.436,
+              "end": 31.436,
+              "text": "The UN also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 32.82,
+              "end": 36.42,
+              "text": "Then, Lakas sing to the lead and singing the basjams.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 37.428,
+              "end": 40.428,
+              "text": "The major religion in Moldova is Orthodox Christian.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.16091954022988506,
+            "cer": 0.03525046382189239,
+            "word_errors": 14,
+            "reference_words": 87,
+            "character_errors": 19,
+            "reference_characters": 539
+          }
+        },
+        {
+          "id": "dev-hi",
+          "language": "hi",
+          "language_hint": null,
+          "preparation_seconds": 0.0827636670001084,
+          "partition_seconds": 0.12188270800106693,
+          "inference_seconds": 11.592649334008456,
+          "speech_seconds": 53.60000000000001,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.212,
+                  22.988
+                ]
+              ],
+              "wall_seconds": 5.296916249993956,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9578766822814941
+                  ],
+                  [
+                    "<|en|>",
+                    0.0014455858618021011
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  31881,
+                  31945,
+                  3941,
+                  245,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  11,
+                  50654
+                ],
+                [
+                  50654,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  224,
+                  3941,
+                  105,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  11,
+                  50814
+                ],
+                [
+                  50814,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  224,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  13,
+                  50964
+                ],
+                [
+                  50364,
+                  8485,
+                  107,
+                  17937,
+                  35082,
+                  33279,
+                  41858,
+                  33926,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  35082,
+                  35082,
+                  17937,
+                  37139,
+                  43372,
+                  31970,
+                  31881,
+                  8485,
+                  231,
+                  45938,
+                  21981,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  253,
+                  27099,
+                  45938,
+                  8485,
+                  245,
+                  31945,
+                  3941,
+                  99,
+                  31970,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  120,
+                  17937,
+                  25411,
+                  17937,
+                  8485,
+                  250,
+                  17937,
+                  35082,
+                  27099,
+                  3941,
+                  113,
+                  25411,
+                  33926,
+                  31970,
+                  17937,
+                  8485,
+                  103,
+                  31881,
+                  3941,
+                  248,
+                  27099,
+                  3941,
+                  249,
+                  17937,
+                  31970,
+                  25411,
+                  36158,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  31970,
+                  17937,
+                  36158,
+                  21981,
+                  37139,
+                  43372,
+                  50704
+                ],
+                [
+                  50704,
+                  8485,
+                  107,
+                  21981,
+                  49316,
+                  8703,
+                  223,
+                  48521,
+                  36158,
+                  21981,
+                  37139,
+                  33926,
+                  3941,
+                  230,
+                  31970,
+                  33279,
+                  8485,
+                  113,
+                  21981,
+                  8485,
+                  250,
+                  48521,
+                  31881,
+                  35082,
+                  8485,
+                  103,
+                  25411,
+                  31970,
+                  44500,
+                  17937,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  37139,
+                  8703,
+                  224,
+                  31945,
+                  3941,
+                  245,
+                  21981,
+                  50879
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.884,
+                  43.948
+                ]
+              ],
+              "wall_seconds": 2.654974624994793,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9783516526222229
+                  ],
+                  [
+                    "<|en|>",
+                    0.0018207387765869498
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  228,
+                  25411,
+                  27099,
+                  48521,
+                  27099,
+                  3941,
+                  99,
+                  8485,
+                  113,
+                  25411,
+                  27099,
+                  3941,
+                  114,
+                  17937,
+                  45938,
+                  27099,
+                  3941,
+                  96,
+                  8485,
+                  101,
+                  21981,
+                  31970,
+                  44500,
+                  17937,
+                  11,
+                  48449,
+                  21981,
+                  31945,
+                  35082,
+                  21981,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  8485,
+                  105,
+                  44500,
+                  35082,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  41858,
+                  31881,
+                  8485,
+                  94,
+                  33926,
+                  45938,
+                  27099,
+                  3941,
+                  253,
+                  31970,
+                  33926,
+                  8485,
+                  244,
+                  33926,
+                  3941,
+                  94,
+                  33279,
+                  48268,
+                  17937,
+                  13,
+                  50704
+                ],
+                [
+                  50704,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  108,
+                  17937,
+                  45938,
+                  27099,
+                  36158,
+                  21981,
+                  48449,
+                  21981,
+                  31945,
+                  37139,
+                  8703,
+                  223,
+                  46758,
+                  27099,
+                  3941,
+                  248,
+                  27099,
+                  48268,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  99,
+                  33926,
+                  8485,
+                  99,
+                  33279,
+                  3941,
+                  255,
+                  27099,
+                  48268,
+                  17937,
+                  31945,
+                  3941,
+                  245,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  97,
+                  21981,
+                  11,
+                  51006
+                ],
+                [
+                  51006,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  231,
+                  35082,
+                  27099,
+                  3941,
+                  103,
+                  25411,
+                  8485,
+                  231,
+                  3941,
+                  248,
+                  46758,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  244,
+                  17937,
+                  8485,
+                  99,
+                  21981,
+                  25411,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  13,
+                  51314
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  48.724,
+                  49.58
+                ]
+              ],
+              "wall_seconds": 1.1267277079896303,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.25910377502441406
+                  ],
+                  [
+                    "<|hi|>",
+                    0.018730806186795235
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  4832,
+                  3077,
+                  6315,
+                  485,
+                  50404
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  53.108,
+                  64.012
+                ]
+              ],
+              "wall_seconds": 2.5118460829980904,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.4500865042209625
+                  ],
+                  [
+                    "<|en|>",
+                    0.004048026632517576
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  250,
+                  3941,
+                  105,
+                  8485,
+                  245,
+                  48268,
+                  46758,
+                  33926,
+                  31945,
+                  31970,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  94,
+                  3941,
+                  120,
+                  17937,
+                  3941,
+                  230,
+                  8485,
+                  105,
+                  35082,
+                  8485,
+                  99,
+                  33926,
+                  35082,
+                  21981,
+                  31970,
+                  21981,
+                  8485,
+                  105,
+                  17937,
+                  3941,
+                  99,
+                  8485,
+                  227,
+                  45938,
+                  27099,
+                  3941,
+                  103,
+                  36158,
+                  17937,
+                  46758,
+                  8485,
+                  110,
+                  21981,
+                  3941,
+                  250,
+                  8485,
+                  228,
+                  48268,
+                  17937,
+                  8485,
+                  245,
+                  48268,
+                  17937,
+                  8485,
+                  97,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  105,
+                  3941,
+                  105,
+                  3941,
+                  245,
+                  8485,
+                  248,
+                  17937,
+                  46758,
+                  33279,
+                  45938,
+                  8485,
+                  227,
+                  35082,
+                  8485,
+                  101,
+                  21981,
+                  8485,
+                  105,
+                  3941,
+                  248,
+                  27099,
+                  3941,
+                  248,
+                  21981,
+                  37139,
+                  8703,
+                  223,
+                  3941,
+                  237,
+                  31970,
+                  43372,
+                  3941,
+                  99,
+                  31881,
+                  8485,
+                  107,
+                  17937,
+                  3941,
+                  94,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  108,
+                  8703,
+                  223,
+                  41858,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  31970,
+                  33926,
+                  3941,
+                  253,
+                  27099,
+                  25411,
+                  33279,
+                  48268,
+                  33926,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  253,
+                  35082,
+                  21981,
+                  49316,
+                  21981,
+                  8485,
+                  101,
+                  41858,
+                  17937,
+                  35082,
+                  31970,
+                  25411,
+                  8485,
+                  99,
+                  33279,
+                  48268,
+                  17937,
+                  50901
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10003386135529782184.wav",
+              "start": 0.0,
+              "duration_seconds": 12.24,
+              "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है।",
+              "source_sha256": "eaf505bbf7f4ce5543af9242678b0a992f11d933a4878685b7bbfd817c4e422d",
+              "metrics": {
+                "wer": 0.5,
+                "cer": 0.16666666666666666,
+                "word_errors": 15,
+                "reference_words": 30,
+                "character_errors": 24,
+                "reference_characters": 144
+              }
+            },
+            {
+              "id": "10028896103651079035.wav",
+              "start": 12.74,
+              "duration_seconds": 10.26,
+              "reference": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+              "source_sha256": "f9910565cad24bb9a7a3129d1e6a171393fd041d339f961c8233ba0bd1276fef",
+              "metrics": {
+                "wer": 0.6296296296296297,
+                "cer": 0.25,
+                "word_errors": 17,
+                "reference_words": 27,
+                "character_errors": 33,
+                "reference_characters": 132
+              }
+            },
+            {
+              "id": "10096022508053277080.wav",
+              "start": 23.5,
+              "duration_seconds": 21.36,
+              "reference": "आर्मंड वर्सास ने कहा, मैंने अपनी बहन और उसकी दोस्त को खो दिया, और रास्ते में व्हीलचेयर में दो दिव्यांग लोग थे, और लोग उनपर उछल रहे थे और उन्हें धक्का दे रहे थे”।",
+              "source_sha256": "7fac51e140febb30d0dde7ce76b4ca9852e6eada1c94f7437fd784aa9ed4e012",
+              "metrics": {
+                "wer": 0.47058823529411764,
+                "cer": 0.1858974358974359,
+                "word_errors": 16,
+                "reference_words": 34,
+                "character_errors": 29,
+                "reference_characters": 156
+              }
+            },
+            {
+              "id": "10211077472389368581.wav",
+              "start": 45.36,
+              "duration_seconds": 6.42,
+              "reference": "कुतूहल गाँव में आधे घंटे टहलना समय की हानि नहीं है।",
+              "source_sha256": "3dc4c17b0f92e0ec84ec084a18c1ee56f3c602e6e8def9ac3aa02bc54aaf4981",
+              "metrics": {
+                "wer": 1.0,
+                "cer": 0.98,
+                "word_errors": 11,
+                "reference_words": 11,
+                "character_errors": 49,
+                "reference_characters": 50
+              }
+            },
+            {
+              "id": "10267477486953643935.wav",
+              "start": 52.28,
+              "duration_seconds": 13.62,
+              "reference": "जब घायलों को लड़ाई बंद होने के बाद अस्पताल ले जाया गया, तो लगभग 40 अन्य बचे हुए कैदी यार्ड में रुके और अपनी कोठरियों में लौटने से इनकार कर दिया.",
+              "source_sha256": "68ce2f967d758d0593e1d38abd1c2d07ceb3f9a81e56a8182317745d8cdb0d44",
+              "metrics": {
+                "wer": 0.45161290322580644,
+                "cer": 0.19718309859154928,
+                "word_errors": 14,
+                "reference_words": 31,
+                "character_errors": 28,
+                "reference_characters": 142
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.212,
+              "end": 6.012,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजींगों और मास,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 6.012,
+              "end": 9.212,
+              "text": "विशेश रूब से सूर का मास पर आदारित है,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 9.212,
+              "end": 12.212,
+              "text": "और जैतून के तेल का उप्योग करता है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 12.212,
+              "end": 19.012,
+              "text": "यानिको का मानना है की उसे लोट्स गंद के द़ारा जान्वरो का पीच्छा करते और काते है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 19.012,
+              "end": 22.512,
+              "text": "ये सुमते होई कि वे जमीन पर कहा रहे हूंगे",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.884,
+              "end": 31.684,
+              "text": "आर्म्द वर्शास्ण ने कहा, मेंने अपनी बहन और उनकी डोस्ट को खोडिया.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 31.684,
+              "end": 37.724000000000004,
+              "text": "और रास्ते में हुल्च्यर में दो दिभ्यांग लोग ते,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 37.724000000000004,
+              "end": 43.884,
+              "text": "और लोग उन्पर उचल रहे थे और उने दखा देरे थे.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 48.724,
+              "end": 49.523999999999994,
+              "text": "Samui ki...",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 53.108,
+              "end": 63.848,
+              "text": "जब गयलों को लड़ाई बन दोने के बाद अस्पताल लेज आया गया तो लबबग चालिस अन ने बच्चे हुए कैदी याड में रुके और अपनी कोट्रियो में लोटने से नकान कर दिया",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.5488721804511278,
+            "cer": 0.25955414012738853,
+            "word_errors": 73,
+            "reference_words": 133,
+            "character_errors": 163,
+            "reference_characters": 628
+          }
+        },
+        {
+          "id": "dev-switch",
+          "language": "mixed",
+          "language_hint": null,
+          "preparation_seconds": 0.10418845800450072,
+          "partition_seconds": 0.03694770799484104,
+          "inference_seconds": 3.712819833002868,
+          "speech_seconds": 16.848,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.248602916006348,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.956,
+                  19.724
+                ]
+              ],
+              "wall_seconds": 2.463478000005125,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.838636577129364
+                  ],
+                  [
+                    "<|en|>",
+                    0.0028135336469858885
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  31881,
+                  3941,
+                  245,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  11,
+                  50662
+                ],
+                [
+                  50662,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  224,
+                  3941,
+                  103,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  11,
+                  50822
+                ],
+                [
+                  50822,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  224,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  13,
+                  50946
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.956,
+              "end": 13.916,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजीगों और मास,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 13.916,
+              "end": 17.116,
+              "text": "विशेश रूप से सूर का मास पर आदारित है,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 17.116,
+              "end": 19.596,
+              "text": "और जैतून के तेल का उप्योग करता है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.3111111111111111,
+            "cer": 0.09865470852017937,
+            "word_errors": 14,
+            "reference_words": 45,
+            "character_errors": 22,
+            "reference_characters": 223
+          }
+        },
+        {
+          "id": "dev-noise",
+          "language": "noise",
+          "language_hint": null,
+          "preparation_seconds": 0.06815170899790246,
+          "partition_seconds": 0.012471708003431559,
+          "inference_seconds": 1.3089871249976568,
+          "speech_seconds": 5.048,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.932
+                ]
+              ],
+              "wall_seconds": 1.3084713330026716,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.19534078240394592
+                  ],
+                  [
+                    "<|hi|>",
+                    0.004016711376607418
+                  ]
+                ]
+              ],
+              "tokens": []
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 15,
+            "reference_words": 15,
+            "character_errors": 78,
+            "reference_characters": 78
+          }
+        }
+      ]
+    },
+    {
+      "row": "en-hi-b1-6threads",
+      "settings": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 6,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "batch_size": 1,
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "hint_by_item": false,
+      "layout": "vad",
+      "initialization_seconds": 0.7768731249962002,
+      "wall_seconds": 86.95747933301027,
+      "mean_busy_cpu_cores": 3.8431097309088846,
+      "peak_rss_bytes": 760545280,
+      "stage_measurements": {
+        "encoder_seconds": 12.18307874900347,
+        "encoder_calls": 13.0,
+        "language_detection_seconds": 2.1464671249996172,
+        "language_detection_calls": 13.0,
+        "decoder_seconds": 70.93109087600897,
+        "decoder_calls": 13.0
+      },
+      "items": [
+        {
+          "id": "dev-en",
+          "language": "en",
+          "language_hint": null,
+          "preparation_seconds": 0.08420054199814331,
+          "partition_seconds": 0.22639454099407885,
+          "inference_seconds": 7.505250457994407,
+          "speech_seconds": 34.775999999999996,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.3801497499953257,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.284,
+                  22.54
+                ]
+              ],
+              "wall_seconds": 1.6615022080077324,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9499239325523376
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00014116725651547313
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  823,
+                  13371,
+                  2435,
+                  3710,
+                  264,
+                  1587,
+                  8036,
+                  6116,
+                  6442,
+                  11,
+                  5433,
+                  25257,
+                  4122,
+                  364,
+                  10225,
+                  295,
+                  2935,
+                  50628
+                ],
+                [
+                  50628,
+                  30111,
+                  10814,
+                  11,
+                  264,
+                  21456,
+                  394,
+                  6813,
+                  1109,
+                  11,
+                  264,
+                  5433,
+                  2294,
+                  885,
+                  19209,
+                  38002,
+                  530,
+                  11,
+                  5076,
+                  11,
+                  50914
+                ],
+                [
+                  50914,
+                  2318,
+                  5433,
+                  13551,
+                  5076,
+                  11,
+                  293,
+                  3683,
+                  45831,
+                  19608,
+                  13,
+                  51104
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.436,
+                  31.628
+                ]
+              ],
+              "wall_seconds": 1.2815177080046851,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9890961050987244
+                  ],
+                  [
+                    "<|hi|>",
+                    1.855698792496696e-05
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  8229,
+                  611,
+                  13681,
+                  281,
+                  2572,
+                  1125,
+                  257,
+                  2374,
+                  281,
+                  854,
+                  3517,
+                  8028,
+                  538,
+                  4338,
+                  17983,
+                  281,
+                  22598,
+                  365,
+                  264,
+                  11606,
+                  13,
+                  50714
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  32.82,
+                  36.492
+                ]
+              ],
+              "wall_seconds": 1.9800229999964358,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.8308467864990234
+                  ],
+                  [
+                    "<|hi|>",
+                    0.041568733751773834
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1396,
+                  11,
+                  37327,
+                  296,
+                  1522,
+                  281,
+                  264,
+                  1477,
+                  293,
+                  6726,
+                  264,
+                  987,
+                  73,
+                  4070,
+                  13,
+                  50544
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  37.428,
+                  41.004
+                ]
+              ],
+              "wall_seconds": 1.1986241249978775,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9775685667991638
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00037408684147521853
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  2563,
+                  7561,
+                  294,
+                  376,
+                  2641,
+                  27924,
+                  307,
+                  32833,
+                  5778,
+                  13,
+                  50514
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10010138729160973689.wav",
+              "start": 0.0,
+              "duration_seconds": 6.54,
+              "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "source_sha256": "048169439c0328b758349af74aeb54a82a7a476e309709eb791dced06db25d48",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 15,
+                "character_errors": 0,
+                "reference_characters": 78
+              }
+            },
+            {
+              "id": "10035998729701048400.wav",
+              "start": 7.04,
+              "duration_seconds": 16.38,
+              "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+              "source_sha256": "5fefdcd12d4c136762cc7841b084126fc60c6d6410f983cc9f82b6cfc45737a2",
+              "metrics": {
+                "wer": 0.21212121212121213,
+                "cer": 0.02857142857142857,
+                "word_errors": 7,
+                "reference_words": 33,
+                "character_errors": 7,
+                "reference_characters": 245
+              }
+            },
+            {
+              "id": "1009709090964908274.wav",
+              "start": 23.92,
+              "duration_seconds": 7.92,
+              "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "source_sha256": "e5664ae10a6273fbe0009068e512f4c416cccbeff19d3d2d11e5fb8d72d03fb7",
+              "metrics": {
+                "wer": 0.09523809523809523,
+                "cer": 0.009345794392523364,
+                "word_errors": 2,
+                "reference_words": 21,
+                "character_errors": 1,
+                "reference_characters": 107
+              }
+            },
+            {
+              "id": "10098964113747380446.wav",
+              "start": 32.34,
+              "duration_seconds": 4.14,
+              "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+              "source_sha256": "7172cc6e8a7b006a8175c57df13bb69db0c6249dc09d7b015c98722d5af9734c",
+              "metrics": {
+                "wer": 0.5,
+                "cer": 0.2037037037037037,
+                "word_errors": 5,
+                "reference_words": 10,
+                "character_errors": 11,
+                "reference_characters": 54
+              }
+            },
+            {
+              "id": "10146705666908229607.wav",
+              "start": 36.98,
+              "duration_seconds": 4.92,
+              "reference": "The major religion in Moldova is Orthodox Christian.",
+              "source_sha256": "a7bd6d6d116c534c0d18bfe6eacd83a5616e3024f64c68b878fd6334755e245a",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 8,
+                "character_errors": 0,
+                "reference_characters": 51
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.284,
+              "end": 12.564,
+              "text": "Now widely available throughout the Archi Palago, Japanese cuisine features an array of simply",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 12.564,
+              "end": 18.284,
+              "text": "seasoned dishes, the predominant flavorings, the Japanese favor being peanut chilies, sugar,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 18.284,
+              "end": 22.084,
+              "text": "especially Japanese coconut sugar, and various aromatic spices.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.436,
+              "end": 31.436,
+              "text": "The UN also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 32.82,
+              "end": 36.42,
+              "text": "Then, Lakas sing to the lead and singing the basjams.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 37.428,
+              "end": 40.428,
+              "text": "The major religion in Moldova is Orthodox Christian.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.16091954022988506,
+            "cer": 0.03525046382189239,
+            "word_errors": 14,
+            "reference_words": 87,
+            "character_errors": 19,
+            "reference_characters": 539
+          }
+        },
+        {
+          "id": "dev-hi",
+          "language": "hi",
+          "language_hint": null,
+          "preparation_seconds": 0.079499166997266,
+          "partition_seconds": 0.13854183300281875,
+          "inference_seconds": 72.78444104100345,
+          "speech_seconds": 53.60000000000001,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.212,
+                  22.988
+                ]
+              ],
+              "wall_seconds": 65.13880712499667,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9578766822814941
+                  ],
+                  [
+                    "<|en|>",
+                    0.0014455858618021011
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  31881,
+                  31945,
+                  3941,
+                  245,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  11,
+                  50654
+                ],
+                [
+                  50654,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  224,
+                  3941,
+                  105,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  11,
+                  50814
+                ],
+                [
+                  50814,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  224,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  13,
+                  50964
+                ],
+                [
+                  50364,
+                  8485,
+                  107,
+                  17937,
+                  35082,
+                  33279,
+                  41858,
+                  33926,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  35082,
+                  35082,
+                  17937,
+                  37139,
+                  43372,
+                  31970,
+                  31881,
+                  8485,
+                  231,
+                  45938,
+                  21981,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  253,
+                  27099,
+                  45938,
+                  8485,
+                  245,
+                  31945,
+                  3941,
+                  99,
+                  31970,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  120,
+                  17937,
+                  25411,
+                  17937,
+                  8485,
+                  250,
+                  17937,
+                  35082,
+                  27099,
+                  3941,
+                  113,
+                  25411,
+                  33926,
+                  31970,
+                  17937,
+                  8485,
+                  103,
+                  31881,
+                  3941,
+                  248,
+                  27099,
+                  3941,
+                  249,
+                  17937,
+                  31970,
+                  25411,
+                  36158,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  31970,
+                  17937,
+                  36158,
+                  21981,
+                  37139,
+                  43372,
+                  50704
+                ],
+                [
+                  50704,
+                  8485,
+                  107,
+                  21981,
+                  49316,
+                  8703,
+                  223,
+                  48521,
+                  36158,
+                  21981,
+                  37139,
+                  33926,
+                  3941,
+                  230,
+                  31970,
+                  33279,
+                  8485,
+                  113,
+                  21981,
+                  8485,
+                  250,
+                  48521,
+                  31881,
+                  35082,
+                  8485,
+                  103,
+                  25411,
+                  31970,
+                  44500,
+                  17937,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  37139,
+                  8703,
+                  224,
+                  31945,
+                  3941,
+                  245,
+                  21981,
+                  50879
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.884,
+                  43.948
+                ]
+              ],
+              "wall_seconds": 3.7333290000096895,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9783516526222229
+                  ],
+                  [
+                    "<|en|>",
+                    0.0018207387765869498
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  228,
+                  25411,
+                  27099,
+                  48521,
+                  27099,
+                  3941,
+                  99,
+                  8485,
+                  113,
+                  25411,
+                  27099,
+                  3941,
+                  114,
+                  17937,
+                  45938,
+                  27099,
+                  3941,
+                  96,
+                  8485,
+                  101,
+                  21981,
+                  31970,
+                  44500,
+                  17937,
+                  11,
+                  48449,
+                  21981,
+                  31945,
+                  35082,
+                  21981,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  8485,
+                  105,
+                  44500,
+                  35082,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  41858,
+                  31881,
+                  8485,
+                  94,
+                  33926,
+                  45938,
+                  27099,
+                  3941,
+                  253,
+                  31970,
+                  33926,
+                  8485,
+                  244,
+                  33926,
+                  3941,
+                  94,
+                  33279,
+                  48268,
+                  17937,
+                  13,
+                  50704
+                ],
+                [
+                  50704,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  108,
+                  17937,
+                  45938,
+                  27099,
+                  36158,
+                  21981,
+                  48449,
+                  21981,
+                  31945,
+                  37139,
+                  8703,
+                  223,
+                  46758,
+                  27099,
+                  3941,
+                  248,
+                  27099,
+                  48268,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  99,
+                  33926,
+                  8485,
+                  99,
+                  33279,
+                  3941,
+                  255,
+                  27099,
+                  48268,
+                  17937,
+                  31945,
+                  3941,
+                  245,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  97,
+                  21981,
+                  11,
+                  51006
+                ],
+                [
+                  51006,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  231,
+                  35082,
+                  27099,
+                  3941,
+                  103,
+                  25411,
+                  8485,
+                  231,
+                  3941,
+                  248,
+                  46758,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  244,
+                  17937,
+                  8485,
+                  99,
+                  21981,
+                  25411,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  13,
+                  51314
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  48.724,
+                  49.58
+                ]
+              ],
+              "wall_seconds": 1.081513167009689,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.25910377502441406
+                  ],
+                  [
+                    "<|hi|>",
+                    0.018730806186795235
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  4832,
+                  3077,
+                  6315,
+                  485,
+                  50404
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  53.108,
+                  64.012
+                ]
+              ],
+              "wall_seconds": 2.818058041011682,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.4500865042209625
+                  ],
+                  [
+                    "<|en|>",
+                    0.004048026632517576
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  250,
+                  3941,
+                  105,
+                  8485,
+                  245,
+                  48268,
+                  46758,
+                  33926,
+                  31945,
+                  31970,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  94,
+                  3941,
+                  120,
+                  17937,
+                  3941,
+                  230,
+                  8485,
+                  105,
+                  35082,
+                  8485,
+                  99,
+                  33926,
+                  35082,
+                  21981,
+                  31970,
+                  21981,
+                  8485,
+                  105,
+                  17937,
+                  3941,
+                  99,
+                  8485,
+                  227,
+                  45938,
+                  27099,
+                  3941,
+                  103,
+                  36158,
+                  17937,
+                  46758,
+                  8485,
+                  110,
+                  21981,
+                  3941,
+                  250,
+                  8485,
+                  228,
+                  48268,
+                  17937,
+                  8485,
+                  245,
+                  48268,
+                  17937,
+                  8485,
+                  97,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  105,
+                  3941,
+                  105,
+                  3941,
+                  245,
+                  8485,
+                  248,
+                  17937,
+                  46758,
+                  33279,
+                  45938,
+                  8485,
+                  227,
+                  35082,
+                  8485,
+                  101,
+                  21981,
+                  8485,
+                  105,
+                  3941,
+                  248,
+                  27099,
+                  3941,
+                  248,
+                  21981,
+                  37139,
+                  8703,
+                  223,
+                  3941,
+                  237,
+                  31970,
+                  43372,
+                  3941,
+                  99,
+                  31881,
+                  8485,
+                  107,
+                  17937,
+                  3941,
+                  94,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  108,
+                  8703,
+                  223,
+                  41858,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  31970,
+                  33926,
+                  3941,
+                  253,
+                  27099,
+                  25411,
+                  33279,
+                  48268,
+                  33926,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  253,
+                  35082,
+                  21981,
+                  49316,
+                  21981,
+                  8485,
+                  101,
+                  41858,
+                  17937,
+                  35082,
+                  31970,
+                  25411,
+                  8485,
+                  99,
+                  33279,
+                  48268,
+                  17937,
+                  50901
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10003386135529782184.wav",
+              "start": 0.0,
+              "duration_seconds": 12.24,
+              "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है।",
+              "source_sha256": "eaf505bbf7f4ce5543af9242678b0a992f11d933a4878685b7bbfd817c4e422d",
+              "metrics": {
+                "wer": 0.5,
+                "cer": 0.16666666666666666,
+                "word_errors": 15,
+                "reference_words": 30,
+                "character_errors": 24,
+                "reference_characters": 144
+              }
+            },
+            {
+              "id": "10028896103651079035.wav",
+              "start": 12.74,
+              "duration_seconds": 10.26,
+              "reference": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+              "source_sha256": "f9910565cad24bb9a7a3129d1e6a171393fd041d339f961c8233ba0bd1276fef",
+              "metrics": {
+                "wer": 0.6296296296296297,
+                "cer": 0.25,
+                "word_errors": 17,
+                "reference_words": 27,
+                "character_errors": 33,
+                "reference_characters": 132
+              }
+            },
+            {
+              "id": "10096022508053277080.wav",
+              "start": 23.5,
+              "duration_seconds": 21.36,
+              "reference": "आर्मंड वर्सास ने कहा, मैंने अपनी बहन और उसकी दोस्त को खो दिया, और रास्ते में व्हीलचेयर में दो दिव्यांग लोग थे, और लोग उनपर उछल रहे थे और उन्हें धक्का दे रहे थे”।",
+              "source_sha256": "7fac51e140febb30d0dde7ce76b4ca9852e6eada1c94f7437fd784aa9ed4e012",
+              "metrics": {
+                "wer": 0.47058823529411764,
+                "cer": 0.1858974358974359,
+                "word_errors": 16,
+                "reference_words": 34,
+                "character_errors": 29,
+                "reference_characters": 156
+              }
+            },
+            {
+              "id": "10211077472389368581.wav",
+              "start": 45.36,
+              "duration_seconds": 6.42,
+              "reference": "कुतूहल गाँव में आधे घंटे टहलना समय की हानि नहीं है।",
+              "source_sha256": "3dc4c17b0f92e0ec84ec084a18c1ee56f3c602e6e8def9ac3aa02bc54aaf4981",
+              "metrics": {
+                "wer": 1.0,
+                "cer": 0.98,
+                "word_errors": 11,
+                "reference_words": 11,
+                "character_errors": 49,
+                "reference_characters": 50
+              }
+            },
+            {
+              "id": "10267477486953643935.wav",
+              "start": 52.28,
+              "duration_seconds": 13.62,
+              "reference": "जब घायलों को लड़ाई बंद होने के बाद अस्पताल ले जाया गया, तो लगभग 40 अन्य बचे हुए कैदी यार्ड में रुके और अपनी कोठरियों में लौटने से इनकार कर दिया.",
+              "source_sha256": "68ce2f967d758d0593e1d38abd1c2d07ceb3f9a81e56a8182317745d8cdb0d44",
+              "metrics": {
+                "wer": 0.45161290322580644,
+                "cer": 0.19718309859154928,
+                "word_errors": 14,
+                "reference_words": 31,
+                "character_errors": 28,
+                "reference_characters": 142
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.212,
+              "end": 6.012,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजींगों और मास,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 6.012,
+              "end": 9.212,
+              "text": "विशेश रूब से सूर का मास पर आदारित है,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 9.212,
+              "end": 12.212,
+              "text": "और जैतून के तेल का उप्योग करता है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 12.212,
+              "end": 19.012,
+              "text": "यानिको का मानना है की उसे लोट्स गंद के द़ारा जान्वरो का पीच्छा करते और काते है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 19.012,
+              "end": 22.512,
+              "text": "ये सुमते होई कि वे जमीन पर कहा रहे हूंगे",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.884,
+              "end": 31.684,
+              "text": "आर्म्द वर्शास्ण ने कहा, मेंने अपनी बहन और उनकी डोस्ट को खोडिया.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 31.684,
+              "end": 37.724000000000004,
+              "text": "और रास्ते में हुल्च्यर में दो दिभ्यांग लोग ते,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 37.724000000000004,
+              "end": 43.884,
+              "text": "और लोग उन्पर उचल रहे थे और उने दखा देरे थे.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 48.724,
+              "end": 49.523999999999994,
+              "text": "Samui ki...",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 53.108,
+              "end": 63.848,
+              "text": "जब गयलों को लड़ाई बन दोने के बाद अस्पताल लेज आया गया तो लबबग चालिस अन ने बच्चे हुए कैदी याड में रुके और अपनी कोट्रियो में लोटने से नकान कर दिया",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.5488721804511278,
+            "cer": 0.25955414012738853,
+            "word_errors": 73,
+            "reference_words": 133,
+            "character_errors": 163,
+            "reference_characters": 628
+          }
+        },
+        {
+          "id": "dev-switch",
+          "language": "mixed",
+          "language_hint": null,
+          "preparation_seconds": 0.11238687500008382,
+          "partition_seconds": 0.05349570901307743,
+          "inference_seconds": 3.9660423750028713,
+          "speech_seconds": 16.848,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.175199875011458,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.956,
+                  19.724
+                ]
+              ],
+              "wall_seconds": 2.7896708750049584,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.838636577129364
+                  ],
+                  [
+                    "<|en|>",
+                    0.0028135336469858885
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  31881,
+                  3941,
+                  245,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  11,
+                  50662
+                ],
+                [
+                  50662,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  224,
+                  3941,
+                  103,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  11,
+                  50822
+                ],
+                [
+                  50822,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  224,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  13,
+                  50946
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.956,
+              "end": 13.916,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजीगों और मास,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 13.916,
+              "end": 17.116,
+              "text": "विशेश रूप से सूर का मास पर आदारित है,",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 17.116,
+              "end": 19.596,
+              "text": "और जैतून के तेल का उप्योग करता है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.3111111111111111,
+            "cer": 0.09865470852017937,
+            "word_errors": 14,
+            "reference_words": 45,
+            "character_errors": 22,
+            "reference_characters": 223
+          }
+        },
+        {
+          "id": "dev-noise",
+          "language": "noise",
+          "language_hint": null,
+          "preparation_seconds": 0.06917849999445025,
+          "partition_seconds": 0.012733583003864624,
+          "inference_seconds": 1.1055659999983618,
+          "speech_seconds": 5.048,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.932
+                ]
+              ],
+              "wall_seconds": 1.105199375000666,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.19534078240394592
+                  ],
+                  [
+                    "<|hi|>",
+                    0.004016711376607418
+                  ]
+                ]
+              ],
+              "tokens": []
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 15,
+            "reference_words": 15,
+            "character_errors": 78,
+            "reference_characters": 78
+          }
+        }
+      ]
+    },
+    {
+      "row": "en-hi-b2",
+      "settings": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 2,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "allowed_languages": [
+          "en",
+          "hi"
+        ],
+        "batch_size": 1
+      },
+      "hint_by_item": false,
+      "layout": "vad",
+      "initialization_seconds": 0.8816354579903418,
+      "wall_seconds": 28.907739207992563,
+      "mean_busy_cpu_cores": 3.888255155177368,
+      "peak_rss_bytes": 813006848,
+      "stage_measurements": {
+        "encoder_seconds": 11.453083583997795,
+        "encoder_calls": 13.0,
+        "language_detection_seconds": 1.3925103329820558,
+        "language_detection_calls": 13.0,
+        "decoder_seconds": 14.443145874000038,
+        "decoder_calls": 13.0
+      },
+      "items": [
+        {
+          "id": "dev-en",
+          "language": "en",
+          "language_hint": null,
+          "preparation_seconds": 0.07952512499468867,
+          "partition_seconds": 0.18822745900251903,
+          "inference_seconds": 7.463829208005336,
+          "speech_seconds": 34.775999999999996,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.3232756670040544,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.284,
+                  22.54
+                ]
+              ],
+              "wall_seconds": 1.9918146660056664,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9499239325523376
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00014116725651547313
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  823,
+                  11,
+                  13371,
+                  2435,
+                  3710,
+                  264,
+                  1587,
+                  8036,
+                  6116,
+                  6442,
+                  11,
+                  5433,
+                  25257,
+                  4122,
+                  364,
+                  10225,
+                  50598
+                ],
+                [
+                  50598,
+                  295,
+                  2935,
+                  30111,
+                  10814,
+                  11,
+                  264,
+                  21456,
+                  394,
+                  6813,
+                  1109,
+                  11,
+                  264,
+                  5433,
+                  2294,
+                  885,
+                  19209,
+                  50836
+                ],
+                [
+                  50836,
+                  38002,
+                  530,
+                  11,
+                  5076,
+                  11,
+                  2318,
+                  5433,
+                  13551,
+                  5076,
+                  11,
+                  293,
+                  3683,
+                  45831,
+                  19608,
+                  13,
+                  51104
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.436,
+                  31.628
+                ]
+              ],
+              "wall_seconds": 1.5660262909950688,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9890961050987244
+                  ],
+                  [
+                    "<|hi|>",
+                    1.855698792496696e-05
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  8229,
+                  611,
+                  13681,
+                  281,
+                  2572,
+                  1125,
+                  257,
+                  2374,
+                  281,
+                  854,
+                  3517,
+                  8028,
+                  538,
+                  4338,
+                  17983,
+                  281,
+                  22598,
+                  365,
+                  264,
+                  11606,
+                  13,
+                  50714
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  32.82,
+                  36.492
+                ]
+              ],
+              "wall_seconds": 1.347888124990277,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.8308467864990234
+                  ],
+                  [
+                    "<|hi|>",
+                    0.041568733751773834
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1396,
+                  11,
+                  37327,
+                  296,
+                  1522,
+                  281,
+                  264,
+                  1477,
+                  293,
+                  6726,
+                  264,
+                  987,
+                  73,
+                  4070,
+                  13,
+                  50544
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  37.428,
+                  41.004
+                ]
+              ],
+              "wall_seconds": 1.2328069579962175,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9775685667991638
+                  ],
+                  [
+                    "<|hi|>",
+                    0.00037408684147521853
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  440,
+                  2563,
+                  7561,
+                  294,
+                  376,
+                  2641,
+                  27924,
+                  307,
+                  32833,
+                  5778,
+                  13,
+                  50514
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10010138729160973689.wav",
+              "start": 0.0,
+              "duration_seconds": 6.54,
+              "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "source_sha256": "048169439c0328b758349af74aeb54a82a7a476e309709eb791dced06db25d48",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 15,
+                "character_errors": 0,
+                "reference_characters": 78
+              }
+            },
+            {
+              "id": "10035998729701048400.wav",
+              "start": 7.04,
+              "duration_seconds": 16.38,
+              "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+              "source_sha256": "5fefdcd12d4c136762cc7841b084126fc60c6d6410f983cc9f82b6cfc45737a2",
+              "metrics": {
+                "wer": 0.21212121212121213,
+                "cer": 0.02857142857142857,
+                "word_errors": 7,
+                "reference_words": 33,
+                "character_errors": 7,
+                "reference_characters": 245
+              }
+            },
+            {
+              "id": "1009709090964908274.wav",
+              "start": 23.92,
+              "duration_seconds": 7.92,
+              "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "source_sha256": "e5664ae10a6273fbe0009068e512f4c416cccbeff19d3d2d11e5fb8d72d03fb7",
+              "metrics": {
+                "wer": 0.09523809523809523,
+                "cer": 0.009345794392523364,
+                "word_errors": 2,
+                "reference_words": 21,
+                "character_errors": 1,
+                "reference_characters": 107
+              }
+            },
+            {
+              "id": "10098964113747380446.wav",
+              "start": 32.34,
+              "duration_seconds": 4.14,
+              "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+              "source_sha256": "7172cc6e8a7b006a8175c57df13bb69db0c6249dc09d7b015c98722d5af9734c",
+              "metrics": {
+                "wer": 0.5,
+                "cer": 0.2037037037037037,
+                "word_errors": 5,
+                "reference_words": 10,
+                "character_errors": 11,
+                "reference_characters": 54
+              }
+            },
+            {
+              "id": "10146705666908229607.wav",
+              "start": 36.98,
+              "duration_seconds": 4.92,
+              "reference": "The major religion in Moldova is Orthodox Christian.",
+              "source_sha256": "a7bd6d6d116c534c0d18bfe6eacd83a5616e3024f64c68b878fd6334755e245a",
+              "metrics": {
+                "wer": 0.0,
+                "cer": 0.0,
+                "word_errors": 0,
+                "reference_words": 8,
+                "character_errors": 0,
+                "reference_characters": 51
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.284,
+              "end": 11.963999999999999,
+              "text": "Now, widely available throughout the Archi Palago, Japanese cuisine features an array",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 11.963999999999999,
+              "end": 16.724,
+              "text": "of simply seasoned dishes, the predominant flavorings, the Japanese favor being peanut",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 16.724,
+              "end": 22.084,
+              "text": "chilies, sugar, especially Japanese coconut sugar, and various aromatic spices.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.436,
+              "end": 31.436,
+              "text": "The UN also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 32.82,
+              "end": 36.42,
+              "text": "Then, Lakas sing to the lead and singing the basjams.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 37.428,
+              "end": 40.428,
+              "text": "The major religion in Moldova is Orthodox Christian.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.16091954022988506,
+            "cer": 0.03525046382189239,
+            "word_errors": 14,
+            "reference_words": 87,
+            "character_errors": 19,
+            "reference_characters": 539
+          }
+        },
+        {
+          "id": "dev-hi",
+          "language": "hi",
+          "language_hint": null,
+          "preparation_seconds": 0.06744883299688809,
+          "partition_seconds": 0.1233875000034459,
+          "inference_seconds": 14.145509541995125,
+          "speech_seconds": 53.60000000000001,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.212,
+                  22.988
+                ]
+              ],
+              "wall_seconds": 6.494842208005139,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9564176201820374
+                  ],
+                  [
+                    "<|en|>",
+                    0.0013527382398024201
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  31881,
+                  31945,
+                  3941,
+                  245,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  50662
+                ],
+                [
+                  50662,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  224,
+                  3941,
+                  105,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  31945,
+                  50820
+                ],
+                [
+                  50820,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  224,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  31945,
+                  50956
+                ],
+                [
+                  50364,
+                  8485,
+                  107,
+                  17937,
+                  35082,
+                  33279,
+                  41858,
+                  33926,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  35082,
+                  35082,
+                  17937,
+                  37139,
+                  43372,
+                  31970,
+                  31881,
+                  8485,
+                  113,
+                  33926,
+                  49316,
+                  21981,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  94,
+                  3941,
+                  120,
+                  49316,
+                  41858,
+                  35082,
+                  27099,
+                  3941,
+                  99,
+                  31970,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  120,
+                  17937,
+                  25411,
+                  17937,
+                  8485,
+                  250,
+                  17937,
+                  35082,
+                  27099,
+                  3941,
+                  113,
+                  25411,
+                  33926,
+                  31970,
+                  17937,
+                  8485,
+                  103,
+                  31881,
+                  3941,
+                  248,
+                  17937,
+                  31970,
+                  25411,
+                  36158,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  244,
+                  17937,
+                  36158,
+                  21981,
+                  37139,
+                  43372,
+                  8485,
+                  107,
+                  21981,
+                  49316,
+                  8703,
+                  223,
+                  48521,
+                  27099,
+                  36158,
+                  21981,
+                  37139,
+                  33926,
+                  3941,
+                  230,
+                  31970,
+                  33279,
+                  8485,
+                  113,
+                  21981,
+                  8485,
+                  250,
+                  48521,
+                  31881,
+                  35082,
+                  8485,
+                  103,
+                  25411,
+                  31970,
+                  44500,
+                  17937,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  37139,
+                  8703,
+                  224,
+                  31945,
+                  3941,
+                  245,
+                  21981,
+                  50864
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  24.884,
+                  43.948
+                ]
+              ],
+              "wall_seconds": 3.3454807909874944,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.9783516526222229
+                  ],
+                  [
+                    "<|en|>",
+                    0.0018207387765869498
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  228,
+                  25411,
+                  27099,
+                  48521,
+                  27099,
+                  3941,
+                  99,
+                  8485,
+                  113,
+                  25411,
+                  27099,
+                  3941,
+                  114,
+                  17937,
+                  45938,
+                  27099,
+                  35082,
+                  21981,
+                  31970,
+                  44500,
+                  17937,
+                  11,
+                  48449,
+                  21981,
+                  31945,
+                  35082,
+                  21981,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  8485,
+                  105,
+                  44500,
+                  35082,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  41858,
+                  31881,
+                  8485,
+                  94,
+                  33926,
+                  45938,
+                  27099,
+                  36158,
+                  31970,
+                  33926,
+                  8485,
+                  244,
+                  33926,
+                  3941,
+                  94,
+                  33279,
+                  48268,
+                  17937,
+                  13,
+                  50705
+                ],
+                [
+                  50705,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  108,
+                  17937,
+                  45938,
+                  27099,
+                  36158,
+                  21981,
+                  48449,
+                  21981,
+                  31945,
+                  37139,
+                  8703,
+                  223,
+                  46758,
+                  27099,
+                  3941,
+                  248,
+                  27099,
+                  48268,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  97,
+                  33926,
+                  8485,
+                  99,
+                  33279,
+                  3941,
+                  255,
+                  27099,
+                  48268,
+                  17937,
+                  31945,
+                  3941,
+                  245,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  97,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  245,
+                  8485,
+                  231,
+                  35082,
+                  3941,
+                  103,
+                  25411,
+                  8485,
+                  231,
+                  3941,
+                  248,
+                  46758,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  231,
+                  35082,
+                  21981,
+                  8485,
+                  99,
+                  3941,
+                  244,
+                  17937,
+                  8485,
+                  99,
+                  21981,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  8485,
+                  108,
+                  44500,
+                  21981,
+                  8485,
+                  98,
+                  21981,
+                  13,
+                  51311
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  48.724,
+                  49.58
+                ]
+              ],
+              "wall_seconds": 1.1778168339951662,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.25910377502441406
+                  ],
+                  [
+                    "<|hi|>",
+                    0.018730806186795235
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  4832,
+                  3077,
+                  6315,
+                  485,
+                  50404
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  53.108,
+                  64.012
+                ]
+              ],
+              "wall_seconds": 3.1255118750123074,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.4500865042209625
+                  ],
+                  [
+                    "<|en|>",
+                    0.004048026632517576
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  8485,
+                  250,
+                  3941,
+                  105,
+                  8485,
+                  245,
+                  48268,
+                  46758,
+                  33926,
+                  31945,
+                  31970,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  94,
+                  3941,
+                  120,
+                  17937,
+                  3941,
+                  230,
+                  8485,
+                  105,
+                  31945,
+                  3941,
+                  99,
+                  37139,
+                  8703,
+                  223,
+                  35082,
+                  21981,
+                  31970,
+                  21981,
+                  8485,
+                  105,
+                  17937,
+                  3941,
+                  99,
+                  8485,
+                  227,
+                  45938,
+                  27099,
+                  3941,
+                  103,
+                  36158,
+                  17937,
+                  46758,
+                  8485,
+                  110,
+                  21981,
+                  3941,
+                  250,
+                  8485,
+                  228,
+                  48268,
+                  17937,
+                  8485,
+                  245,
+                  48268,
+                  17937,
+                  8485,
+                  97,
+                  33926,
+                  8485,
+                  110,
+                  3941,
+                  105,
+                  3941,
+                  105,
+                  41858,
+                  8485,
+                  248,
+                  17937,
+                  46758,
+                  33279,
+                  45938,
+                  8485,
+                  227,
+                  35082,
+                  8485,
+                  101,
+                  21981,
+                  8485,
+                  105,
+                  3941,
+                  248,
+                  27099,
+                  3941,
+                  249,
+                  21981,
+                  37139,
+                  8703,
+                  223,
+                  3941,
+                  237,
+                  31970,
+                  43372,
+                  3941,
+                  99,
+                  31881,
+                  8485,
+                  107,
+                  17937,
+                  3941,
+                  94,
+                  48449,
+                  21981,
+                  8485,
+                  108,
+                  8703,
+                  223,
+                  41858,
+                  21981,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  227,
+                  3941,
+                  103,
+                  35082,
+                  31881,
+                  31970,
+                  33926,
+                  3941,
+                  253,
+                  27099,
+                  25411,
+                  33279,
+                  48268,
+                  33926,
+                  48449,
+                  21981,
+                  31945,
+                  8485,
+                  110,
+                  33926,
+                  3941,
+                  253,
+                  35082,
+                  21981,
+                  49316,
+                  21981,
+                  8485,
+                  229,
+                  31945,
+                  3941,
+                  244,
+                  17937,
+                  35082,
+                  31970,
+                  25411,
+                  8485,
+                  99,
+                  33279,
+                  48268,
+                  17937,
+                  50901
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [
+            {
+              "id": "10003386135529782184.wav",
+              "start": 0.0,
+              "duration_seconds": 12.24,
+              "reference": "मेजरकेन खाना, भूमध्य सागर में समान क्षेत्रों की तरह, रोटी, सब्जियों और मांस (विशेष रूप से सूअर का मांस) पर आधारित है, और जैतून के तेल का उपयोग करता है।",
+              "source_sha256": "eaf505bbf7f4ce5543af9242678b0a992f11d933a4878685b7bbfd817c4e422d",
+              "metrics": {
+                "wer": 0.5666666666666667,
+                "cer": 0.18055555555555555,
+                "word_errors": 17,
+                "reference_words": 30,
+                "character_errors": 26,
+                "reference_characters": 144
+              }
+            },
+            {
+              "id": "10028896103651079035.wav",
+              "start": 12.74,
+              "duration_seconds": 10.26,
+              "reference": "वैज्ञानिकों का मानना है कि ओसेलोट्स गंध के द्वारा जानवरों का पीछा करते और खाते (शिकार) हैं, यह सूँघते हुए कि वे ज़मीन पर कहाँ रहे होंगे।",
+              "source_sha256": "f9910565cad24bb9a7a3129d1e6a171393fd041d339f961c8233ba0bd1276fef",
+              "metrics": {
+                "wer": 0.6296296296296297,
+                "cer": 0.29545454545454547,
+                "word_errors": 17,
+                "reference_words": 27,
+                "character_errors": 39,
+                "reference_characters": 132
+              }
+            },
+            {
+              "id": "10096022508053277080.wav",
+              "start": 23.5,
+              "duration_seconds": 21.36,
+              "reference": "आर्मंड वर्सास ने कहा, मैंने अपनी बहन और उसकी दोस्त को खो दिया, और रास्ते में व्हीलचेयर में दो दिव्यांग लोग थे, और लोग उनपर उछल रहे थे और उन्हें धक्का दे रहे थे”।",
+              "source_sha256": "7fac51e140febb30d0dde7ce76b4ca9852e6eada1c94f7437fd784aa9ed4e012",
+              "metrics": {
+                "wer": 0.47058823529411764,
+                "cer": 0.1858974358974359,
+                "word_errors": 16,
+                "reference_words": 34,
+                "character_errors": 29,
+                "reference_characters": 156
+              }
+            },
+            {
+              "id": "10211077472389368581.wav",
+              "start": 45.36,
+              "duration_seconds": 6.42,
+              "reference": "कुतूहल गाँव में आधे घंटे टहलना समय की हानि नहीं है।",
+              "source_sha256": "3dc4c17b0f92e0ec84ec084a18c1ee56f3c602e6e8def9ac3aa02bc54aaf4981",
+              "metrics": {
+                "wer": 1.0,
+                "cer": 0.98,
+                "word_errors": 11,
+                "reference_words": 11,
+                "character_errors": 49,
+                "reference_characters": 50
+              }
+            },
+            {
+              "id": "10267477486953643935.wav",
+              "start": 52.28,
+              "duration_seconds": 13.62,
+              "reference": "जब घायलों को लड़ाई बंद होने के बाद अस्पताल ले जाया गया, तो लगभग 40 अन्य बचे हुए कैदी यार्ड में रुके और अपनी कोठरियों में लौटने से इनकार कर दिया.",
+              "source_sha256": "68ce2f967d758d0593e1d38abd1c2d07ceb3f9a81e56a8182317745d8cdb0d44",
+              "metrics": {
+                "wer": 0.45161290322580644,
+                "cer": 0.20422535211267606,
+                "word_errors": 14,
+                "reference_words": 31,
+                "character_errors": 29,
+                "reference_characters": 142
+              }
+            }
+          ],
+          "segments": [
+            {
+              "start": 0.212,
+              "end": 6.172,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजींगों और मास",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 6.172,
+              "end": 9.332,
+              "text": "विशेश रूब से सूर का मास पर आदारित हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 9.332,
+              "end": 12.052,
+              "text": "और जैतून के तेल का उप्योग करता हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 12.052,
+              "end": 22.052,
+              "text": "यानिको का मानना है की वो से लोड़ सकन्द के द़ारा जान्वरो का पीचा करते और खाते है ये सुम्ते होई कि वे जमीन पर कहा रहे हूंगे",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 24.884,
+              "end": 31.704,
+              "text": "आर्म्द वर्शास्ने कहा, मेंने अपनी बहन और उनकी डोस्त को खोडिया.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 31.704,
+              "end": 43.824,
+              "text": "और रास्ते में हुल्च्यर में तो दिभ्यांग लोग ते और लोग उनपर उचल रहे थे और उने दखा दे रहे रहे थे.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 48.724,
+              "end": 49.523999999999994,
+              "text": "Samui ki...",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 53.108,
+              "end": 63.848,
+              "text": "जब गयलों को लड़ाई बंद हुने के बाद अस्पताल लेज आया गया तो लबबक चालिस अन ने बच्छे हुए कैदी याड मे रुके और अपनी कोट्रियो में लोटने से इंखान कर दिया",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.5639097744360902,
+            "cer": 0.2643312101910828,
+            "word_errors": 75,
+            "reference_words": 133,
+            "character_errors": 166,
+            "reference_characters": 628
+          }
+        },
+        {
+          "id": "dev-switch",
+          "language": "mixed",
+          "language_hint": null,
+          "preparation_seconds": 0.10091658300370909,
+          "partition_seconds": 0.03686050001124386,
+          "inference_seconds": 4.2354412080021575,
+          "speech_seconds": 16.848,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.964
+                ]
+              ],
+              "wall_seconds": 1.3306295840011444,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.9827316403388977
+                  ],
+                  [
+                    "<|hi|>",
+                    9.672617125033867e-06
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  1133,
+                  291,
+                  818,
+                  1580,
+                  567,
+                  307,
+                  5383,
+                  295,
+                  6193,
+                  1314,
+                  11,
+                  291,
+                  366,
+                  1228,
+                  257,
+                  16016,
+                  13,
+                  50614
+                ]
+              ]
+            },
+            {
+              "bounds_seconds": [
+                [
+                  7.956,
+                  19.724
+                ]
+              ],
+              "wall_seconds": 2.90411466700607,
+              "languages": [
+                [
+                  [
+                    "<|hi|>",
+                    0.838636577129364
+                  ],
+                  [
+                    "<|en|>",
+                    0.0028135336469858885
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  48449,
+                  21981,
+                  3941,
+                  250,
+                  25411,
+                  31970,
+                  33279,
+                  35082,
+                  8485,
+                  244,
+                  17937,
+                  35082,
+                  17937,
+                  8485,
+                  255,
+                  8703,
+                  224,
+                  48521,
+                  8485,
+                  99,
+                  33279,
+                  45938,
+                  17937,
+                  3941,
+                  245,
+                  25411,
+                  48449,
+                  21981,
+                  31945,
+                  49316,
+                  48521,
+                  17937,
+                  3941,
+                  250,
+                  8485,
+                  114,
+                  21981,
+                  3941,
+                  253,
+                  25411,
+                  33926,
+                  31945,
+                  31970,
+                  31881,
+                  8485,
+                  97,
+                  25411,
+                  17937,
+                  8485,
+                  108,
+                  33926,
+                  3941,
+                  253,
+                  31881,
+                  49316,
+                  3941,
+                  105,
+                  3941,
+                  250,
+                  33279,
+                  48268,
+                  33926,
+                  31945,
+                  8485,
+                  242,
+                  25411,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  113,
+                  33279,
+                  3941,
+                  114,
+                  21981,
+                  3941,
+                  114,
+                  8485,
+                  108,
+                  8703,
+                  223,
+                  3941,
+                  105,
+                  49316,
+                  21981,
+                  49316,
+                  8703,
+                  224,
+                  25411,
+                  31970,
+                  17937,
+                  48449,
+                  17937,
+                  45938,
+                  8485,
+                  103,
+                  25411,
+                  8485,
+                  228,
+                  3941,
+                  99,
+                  17937,
+                  25411,
+                  33279,
+                  36158,
+                  37139,
+                  43372,
+                  8485,
+                  242,
+                  25411,
+                  8485,
+                  250,
+                  43372,
+                  36158,
+                  8703,
+                  223,
+                  35082,
+                  31970,
+                  21981,
+                  8485,
+                  97,
+                  21981,
+                  46758,
+                  31970,
+                  17937,
+                  8485,
+                  231,
+                  3941,
+                  103,
+                  27099,
+                  48268,
+                  33926,
+                  3941,
+                  245,
+                  31970,
+                  25411,
+                  36158,
+                  17937,
+                  37139,
+                  43372,
+                  50936
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 5.884,
+              "text": "When you call someone who is thousands of miles away, you are using a satellite.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.956,
+              "end": 19.396,
+              "text": "मेजर किन खाना भूम दिसागर में समाज शेटरों की तरा रोटी सबजियों और मास विशेश रुब से सूर का मास पर आदारित है और जैतुन के तेल का उप्योग करता है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 0.35555555555555557,
+            "cer": 0.1031390134529148,
+            "word_errors": 16,
+            "reference_words": 45,
+            "character_errors": 23,
+            "reference_characters": 223
+          }
+        },
+        {
+          "id": "dev-noise",
+          "language": "noise",
+          "language_hint": null,
+          "preparation_seconds": 0.06810795799538027,
+          "partition_seconds": 0.012953083001775667,
+          "inference_seconds": 1.4872104590031086,
+          "speech_seconds": 5.048,
+          "groups": [
+            {
+              "bounds_seconds": [
+                [
+                  0.884,
+                  5.932
+                ]
+              ],
+              "wall_seconds": 1.4868484170001466,
+              "languages": [
+                [
+                  [
+                    "<|en|>",
+                    0.19534078240394592
+                  ],
+                  [
+                    "<|hi|>",
+                    0.004016711376607418
+                  ]
+                ]
+              ],
+              "tokens": [
+                [
+                  50364,
+                  509,
+                  393,
+                  380,
+                  808,
+                  484,
+                  295,
+                  510,
+                  13,
+                  50464
+                ],
+                [
+                  50464,
+                  509,
+                  393,
+                  380,
+                  808,
+                  484,
+                  295,
+                  510,
+                  13,
+                  50514
+                ],
+                [
+                  50514,
+                  509,
+                  393,
+                  380,
+                  808,
+                  484,
+                  295,
+                  510,
+                  13,
+                  50614
+                ]
+              ]
+            }
+          ],
+          "aligned_reference_spans": [],
+          "segments": [
+            {
+              "start": 0.884,
+              "end": 2.884,
+              "text": "You can't come out of here.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 2.884,
+              "end": 3.884,
+              "text": "You can't come out of here.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 3.884,
+              "end": 5.884,
+              "text": "You can't come out of here.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "arabic_script_characters": 0,
+          "metrics": {
+            "wer": 1.3333333333333333,
+            "cer": 0.7307692307692307,
+            "word_errors": 20,
+            "reference_words": 15,
+            "character_errors": 57,
+            "reference_characters": 78
+          }
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "methodology": "One fresh process per row; model reused across four items. Matched fixed windows use explicit language where known, beam 5, CPU INT8 versus FP32. Library instrumentation measures inclusive time; language detection may contain encoder time. CPU cores are process CPU seconds divided by wall time."
+}
