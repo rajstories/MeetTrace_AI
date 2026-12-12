@@ -1,0 +1,2956 @@
+{
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-12T10:21:08.288480+00:00",
+  "git_commit": "0d1ce767a83c1c9d0cf0c30a089ab272a7a6b1b8",
+  "git_dirty": true,
+  "hardware": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "processor": "Apple M3",
+    "logical_cpus": 8,
+    "physical_cpus": 8,
+    "total_ram_bytes": 8589934592
+  },
+  "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+  "packages": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.0",
+    "openai-whisper": "20250625",
+    "torch": "2.15.0",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6",
+    "jiwer": "4.0.0"
+  },
+  "dataset": {
+    "schema_version": 1,
+    "name": "accuracy",
+    "dataset": "google/fleurs",
+    "revision": "86d16aee3bf3cff25a23a354882b8e36a721f9b1",
+    "license": "CC-BY-4.0",
+    "source": "https://huggingface.co/datasets/google/fleurs",
+    "limitations": [
+      "Public read speech; concatenated clips are not natural meetings.",
+      "No speaker identifiers in selected TSV; gender labels do not prove speaker/accent coverage.",
+      "English and Hindi are separate; no verified naturally code-switched Hinglish corpus.",
+      "References are publisher annotations, not independently manually verified.",
+      "Accuracy subset overlaps performance source clips; this is evaluation, not a train/test split."
+    ],
+    "items": [
+      {
+        "id": "en_us-1003119935936341070.wav",
+        "path": "audio/en_us-1003119935936341070.wav",
+        "reference": "However, due to the slow communication channels, styles in the west could lag behind by 25 to 30 year.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 10.56,
+        "sha256": "bebf6634878d53d6c4987845194fc0fa7aa04e8267cf65ba9a630fe52ff1fc13",
+        "source_sha256": "33aca50159ec2e3cbcc894eb26faa916d6badb1b49fb75994973561540a7f012",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10052240106321793346.wav",
+        "path": "audio/en_us-10052240106321793346.wav",
+        "reference": "All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 8.76,
+        "sha256": "dba65a1b942ac09e2fdb6c4a3c9f7d53ab83f7d39a8b17a8384e05af2ef5decb",
+        "source_sha256": "7603cae3294309ef70d234180cefccc3b13865ee525262228a636069b9b62841",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10167324587744183095.wav",
+        "path": "audio/en_us-10167324587744183095.wav",
+        "reference": "To the north and within easy reach is the romantic and fascinating town of Sintra and which was made famous to foreigners after a glowing account of its splendours recorded by Lord Byron.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 11.46,
+        "sha256": "7bc8cba56ecdd7c76186afa54a91d793385ea4fbd63474bcd103f4217b1a65da",
+        "source_sha256": "260bdd1a15e1d35bcc5d91667516ca3bc659285e10f94872182715bcd7880398",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10197164397713068203.wav",
+        "path": "audio/en_us-10197164397713068203.wav",
+        "reference": "The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 5.76,
+        "sha256": "d4dc372114ee22d3721b7daa97eb48d0a2a7bca8adb483ed58cb61fa9050a65b",
+        "source_sha256": "b174be7730f0aab6a26762130b66f2125392b50550645727bd057d8479fb6219",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10233995782544396174.wav",
+        "path": "audio/en_us-10233995782544396174.wav",
+        "reference": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 4.32,
+        "sha256": "088339022bb7396785d35e56bed007dba68227f0f71e4bd55b33c83593140db5",
+        "source_sha256": "bfa2f3fb72a05cbcb7c0000a460435f2d0eedca7c5cc90f01aacc89127df7f63",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10235738076911595987.wav",
+        "path": "audio/en_us-10235738076911595987.wav",
+        "reference": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 11.42,
+        "sha256": "b0ef4f4b9eeab7560f1ccfa332067f1fde2da8753a69dfed4c46d86c244b2930",
+        "source_sha256": "3802ffc3e69c66e0d2e66652015bff0c6b1b8498bfb8670623eb4e34bc9e008d",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10323357556845456822.wav",
+        "path": "audio/en_us-10323357556845456822.wav",
+        "reference": "The Northern Marianas emergency management office said that there were no damages reported in the nation.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 10.8,
+        "sha256": "35dc568e27d1c33cee8240a999b3e24a95c8f15ba2255275429ccd60797ab9c5",
+        "source_sha256": "6b3081a29a5bb6fc6434e8525690edc26b23844841e119c916183f4ba1863372",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10335587906469246566.wav",
+        "path": "audio/en_us-10335587906469246566.wav",
+        "reference": "Twentieth century research has shown that there are two pools of genetic variation: hidden and expressed.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 6.96,
+        "sha256": "c15194c46ad2a6887eb981c211c9714fecf5edca8c7679bcdafbe4dc991e4ca5",
+        "source_sha256": "14c9f40d7087ed487823917a9bc1838a037d78d315a694f7ace632651c612a61",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-10344335557154974057.wav",
+        "path": "audio/en_us-10344335557154974057.wav",
+        "reference": "The aspect ratio of this format (dividing by twelve to obtain the simplest whole-number ratio) is therefore said to be 3:2.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 11.04,
+        "sha256": "557e28051147ca93ed25e314a6c376262dea861e257753195b7eb6e0d703042f",
+        "source_sha256": "8152d901627ad1bb88fee68b1f3adb706e33d2292bca02ef4d92465e2db4c84f",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "en_us-1036771894648013441.wav",
+        "path": "audio/en_us-1036771894648013441.wav",
+        "reference": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "en",
+        "duration_seconds": 9.9,
+        "sha256": "c70223916945dd60cc16552eb9bdd8473177aa428c35880f0068a854f21fc9fb",
+        "source_sha256": "9514bffb9e0bd3397f2cf90041eff51b87e68293335f7ff904515a19f8d416e3",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10011266027513218401.wav",
+        "path": "audio/hi_in-10011266027513218401.wav",
+        "reference": "कुछ अणुओं में अस्थिर केंद्रक होता है, जिसका मतलब यह है कि उनमें थोड़े या बिना किसी झटके से टूटने की प्रवृत्ति होती है,",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 9.12,
+        "sha256": "5f2c89e8689a98fca78c350df08b22f56e5aec8a947d22ec183152efef62dd70",
+        "source_sha256": "217f3abbd8e9cd3767d6e8b87d49fbf82421fc920a103de026b4586d7e644dc5",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10014385262415025488.wav",
+        "path": "audio/hi_in-10014385262415025488.wav",
+        "reference": "ग्रीनलैंड को बहुत कम जगह बसाया गया था. नॉर्स सगास में वे कहते हैं कि एरिक रेड हत्या के लिए आइसलैंड से निर्वासित किया गया था, और आगे पश्चिम की यात्रा करते समय, ग्रीनलैंड मिला जिसे ग्रीनलैंड नाम दिया गया.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 13.8,
+        "sha256": "ee23bdde9d10994776ff18bf4b38d88a13c9d9d783285e60f304da8793f86d81",
+        "source_sha256": "b63e6ae5a8a5b53fcd5b60c467790baca13ca0c8490d35418d692ef7751a5459",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10015817292782645020.wav",
+        "path": "audio/hi_in-10015817292782645020.wav",
+        "reference": "ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 15.0,
+        "sha256": "359a9f93411baf528a19d80d3256ae8dc1846bbb274cb159418224ac64dee4da",
+        "source_sha256": "6c1e02d23469dcb2717843a2f4db5f363841a4967376fb587a902fea992c8868",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10027305580492162464.wav",
+        "path": "audio/hi_in-10027305580492162464.wav",
+        "reference": "टेलीविजन रिपोर्टों में प्लांट से निकलने वाला सफेद धुआँ दिखाया गया है।",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 5.1,
+        "sha256": "5a664ab500b276b7049f4b3c2e4984cc8154ec3cf7ce66bbd63b9be409e8965f",
+        "source_sha256": "e15385240ea707ea4edfce9db06808efc73658090d132015b8baee99514e2f30",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10069289676238419279.wav",
+        "path": "audio/hi_in-10069289676238419279.wav",
+        "reference": "इंटरनेट पर यह खोज 'शत्रुतापूर्ण पर्यावरण पाठ्यक्रम' के लिए अक्सर आपको एक स्थानीय कंपनी का पता प्रदान करेगी।",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 13.2,
+        "sha256": "8cdfcf59d2cdf41f90f18a48036150a67f0d7224ea213f145fe6b9a3ae205ef7",
+        "source_sha256": "ebe88dec83ef1fc371bb3b5f6343cd8920d275a8a281b9976977d71a838bc2f4",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10107687492910459268.wav",
+        "path": "audio/hi_in-10107687492910459268.wav",
+        "reference": "अपनी सरकार के अलावा आप अन्य देशों की सरकारों की सलाह ले सकते हैं. हालाँकि, उनकी सलाह उनके नागरिकों को ध्यान में रखकर दी जाती हैं.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 10.62,
+        "sha256": "79279018148942f7ecc5baa78ca28e6cbe51d7e00484026f2e9720e79e7625e7",
+        "source_sha256": "b853e4f4cc9e2c0e312a8ae0ce59bc3637319866de1a674045e0de3f5d240693",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10128382631186456345.wav",
+        "path": "audio/hi_in-10128382631186456345.wav",
+        "reference": "प्राचीनकाल से ही लोग सोने, चाँदी, और तांबे जैसे रासायनिक तत्वों के बारे में ही जानकारी रखते हैं, क्योंकि इन्हें प्रकृति में मूल स्वरूप में ढूँढा जा सकता है और इन्हें प्राथमिक उपकरणों के ज़रिए ढूँढना अपेक्षाकृत आसान है.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 17.1,
+        "sha256": "552532c5f40fb0194a78b1e4a1f7a43bc1b374cd0bcb02a985a2de2f72c2b81a",
+        "source_sha256": "c1c970d98d4ac10c9fe8e5eb7e22779945ff8fb75c71bf384ba2709261210c65",
+        "gender_label": "FEMALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10135688561274120767.wav",
+        "path": "audio/hi_in-10135688561274120767.wav",
+        "reference": "इसे केमिकल का pH कहा जाता है. आप लाल गोभी के जूस का इस्तेमाल करके एक संकेतक बना सकते हैं.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 8.22,
+        "sha256": "3610153a49d5b67d66dd290b5affdafaf9feee166c1b45359d525bbbd1a95ca4",
+        "source_sha256": "1627aac0f973d5bf25cbfe47cd0185538858b76c88a944fe9e7d7d89e068b932",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10200643191519059428.wav",
+        "path": "audio/hi_in-10200643191519059428.wav",
+        "reference": "सबसे नज़दीकी सिरे पर क्रस्ट की मोटाई करीब 70 किलोमीटर है और सबसे दूर के सिरे पर यह 100 किलोमीटर है.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 7.8,
+        "sha256": "716721c9096006904da63dc8460c9b053773360897eb2d0f892892556f99e3ee",
+        "source_sha256": "a8e30e9bf7c9e9ece854275692c8ca7d0a2e4045e09197220ce1bda41fc6fb09",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      },
+      {
+        "id": "hi_in-10245365873747218908.wav",
+        "path": "audio/hi_in-10245365873747218908.wav",
+        "reference": "यह संबंधित है, लेकिन आम तौर पर इसमें अल्पाइन शैली की स्की टूरिंग या माउंटेनीयरिंग शामिल नहीं होती है, जिसे खड़े इलाकों में किया जाता है और जिसके लिए बहुत कड़ी स्की और बूट की ज़रूरत होती है.",
+        "reference_provenance": "FLEURS test.tsv raw transcription; not independently audited",
+        "language": "hi",
+        "duration_seconds": 13.68,
+        "sha256": "2bba9e3e8b187efd242d59f5a435dda775ea64bb53745c604a90a2ce721a8c3f",
+        "source_sha256": "4cbdfdd0d2e1e986955475152cffa0c28a85792873c6ffa47504842a490c3111",
+        "gender_label": "MALE",
+        "speaker_id": null,
+        "synthetic": false,
+        "expect_silence": false
+      }
+    ]
+  },
+  "dataset_sha256": "d78d0d08b2a1da1ce65ba092ee70208a2ff1037bffbbae7268d729df90c9be7a",
+  "frozen_manifest_verified": true,
+  "candidate": {
+    "provider": "faster-whisper",
+    "model": "small",
+    "language": null,
+    "workers": 1,
+    "cpu_threads": 4,
+    "beam_size": 1,
+    "chunk_seconds": 25.0,
+    "vad_window_seconds": 120.0,
+    "vad_threshold": 0.35,
+    "speech_pad_ms": 300,
+    "min_silence_ms": 400,
+    "gain_db": 0.0,
+    "max_file_bytes": 536870912,
+    "max_duration_seconds": 7200.0,
+    "media_timeout_seconds": 600.0,
+    "allow_external_audio": false,
+    "api_attempts": 3,
+    "pack_gap_seconds": 0.8,
+    "shared_encoder": true,
+    "compute_type": "int8",
+    "allowed_languages": [
+      "en",
+      "hi"
+    ]
+  },
+  "duration_seconds": 204.61999999999998,
+  "repeats": 2,
+  "trials": [
+    {
+      "engine": "baseline",
+      "wall_seconds": 62.504720500000985,
+      "peak_process_rss_bytes": 1760198656,
+      "config": {
+        "model": "small",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "chunk_seconds": 600,
+        "decode_options": "original Whisper defaults; task=transcribe",
+        "baseline_commit": "5d526a20e0591b063b36c2922bcb4c2c40ef977c"
+      },
+      "items": [
+        {
+          "id": "en_us-1003119935936341070.wav",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10052240106321793346.wav",
+          "hypothesis": "All nouns alongside the words say for you always begin with a capital letter even in the middle of a sentence.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.09523809523809523,
+            "cer": 0.027777777777777776,
+            "word_errors": 2,
+            "reference_words": 21,
+            "character_errors": 3,
+            "reference_characters": 108
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10167324587744183095.wav",
+          "hypothesis": "To the north and within easy reach is a romantic and fascinating town of Cintra and which was made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.12121212121212122,
+            "cer": 0.03763440860215054,
+            "word_errors": 4,
+            "reference_words": 33,
+            "character_errors": 7,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10197164397713068203.wav",
+          "hypothesis": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.06666666666666667,
+            "cer": 0.033707865168539325,
+            "word_errors": 1,
+            "reference_words": 15,
+            "character_errors": 3,
+            "reference_characters": 89
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10233995782544396174.wav",
+          "hypothesis": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 16,
+            "character_errors": 0,
+            "reference_characters": 86
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10235738076911595987.wav",
+          "hypothesis": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 20,
+            "character_errors": 0,
+            "reference_characters": 141
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10323357556845456822.wav",
+          "hypothesis": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.125,
+            "cer": 0.009615384615384616,
+            "word_errors": 2,
+            "reference_words": 16,
+            "character_errors": 1,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10335587906469246566.wav",
+          "hypothesis": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0625,
+            "cer": 0.06796116504854369,
+            "word_errors": 1,
+            "reference_words": 16,
+            "character_errors": 7,
+            "reference_characters": 103
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10344335557154974057.wav",
+          "hypothesis": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be free to 2.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.13043478260869565,
+            "cer": 0.10833333333333334,
+            "word_errors": 3,
+            "reference_words": 23,
+            "character_errors": 13,
+            "reference_characters": 120
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-1036771894648013441.wav",
+          "hypothesis": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 33,
+            "character_errors": 0,
+            "reference_characters": 173
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10011266027513218401.wav",
+          "hypothesis": "अग्वो में आज्द्टर केंद्रख होता है, जिसका मतला भी आजा की उन्में थोडे या बिना किसी जटके से तुटनें की प्रवत्ती होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5416666666666666,
+            "cer": 0.25,
+            "word_errors": 13,
+            "reference_words": 24,
+            "character_errors": 29,
+            "reference_characters": 116
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10014385262415025488.wav",
+          "hypothesis": "गरीन लेंड़ को बहुत कम जग़़ बसाया गया ता, नोर्ष शगास में भे कहते हैं, कि एरेक रेड रेड हत्या कि लिए आइस लेंड़ से निर्वासित की आप या आप और अगे पश्च्ट्म की याप्र करते समए,",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.675,
+            "cer": 0.3888888888888889,
+            "word_errors": 27,
+            "reference_words": 40,
+            "character_errors": 77,
+            "reference_characters": 198
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10015817292782645020.wav",
+          "hypothesis": "ایسی کوئی وہ ایسپک پریواشہ نہیں ہے جس کے لیے نرمت سمان انٹک ہوتے ہیں کچھ کر ایجنشیا شاو سال سے پرانے سمان کو انٹک کے طور پر پریواشت کرتی ہے",
+          "language": "hi",
+          "metrics": {
+            "wer": 1.0689655172413792,
+            "cer": 0.831081081081081,
+            "word_errors": 31,
+            "reference_words": 29,
+            "character_errors": 123,
+            "reference_characters": 148
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10027305580492162464.wav",
+          "hypothesis": "तेलीविशन रिपोटो में प्लाँट से निकलने वाला सबे दूए दूए गया हैर।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5833333333333334,
+            "cer": 0.2647058823529412,
+            "word_errors": 7,
+            "reference_words": 12,
+            "character_errors": 18,
+            "reference_characters": 68
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10069289676238419279.wav",
+          "hypothesis": "अंटरनेट पर ये खोज सत्रुता पुर्न पर्यावरं पाटक्रम के लिये अकसर आपको एक इस तान्ने कमपनी का पता प्रदान करेगी",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6111111111111112,
+            "cer": 0.19230769230769232,
+            "word_errors": 11,
+            "reference_words": 18,
+            "character_errors": 20,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10107687492910459268.wav",
+          "hypothesis": "अपनी सर्कार के लावाब अन्यदेशो की सर्कारो की सला ले सकते हैं हलाकी उनकी सला उनके नागरिको को दियान में रक्कल दी जाती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5,
+            "cer": 0.16666666666666666,
+            "word_errors": 13,
+            "reference_words": 26,
+            "character_errors": 21,
+            "reference_characters": 126
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10128382631186456345.wav",
+          "hypothesis": "प्राछीन काल से ही लोग सोने चार्दी और तामभेज़ से रासायनिक तत्पोगे बारे में ही जानकारी रकते हैं, कि इने प्रक्रिती में मूल स्वरिएप में दूना चासकता है, और इने प्रात्मिक उपकरनो के जर ये दूना अपेख्षा क्रित आसान है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5897435897435898,
+            "cer": 0.24299065420560748,
+            "word_errors": 23,
+            "reference_words": 39,
+            "character_errors": 52,
+            "reference_characters": 214
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10135688561274120767.wav",
+          "hypothesis": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को इस्तमाल करके एक संकेत बना सकते हैं.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.2,
+            "cer": 0.06896551724137931,
+            "word_errors": 4,
+            "reference_words": 20,
+            "character_errors": 6,
+            "reference_characters": 87
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10200643191519059428.wav",
+          "hypothesis": "सब से नज्दी किसरे पर क्रस्ट की मोटाए करिव सथटर किलोमिटर है और सब से दूर किसरे पर या सो किलोमिटर है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.7142857142857143,
+            "cer": 0.23469387755102042,
+            "word_errors": 15,
+            "reference_words": 21,
+            "character_errors": 23,
+            "reference_characters": 98
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10245365873747218908.wav",
+          "hypothesis": "यह सम्मन्द थे लेकिन आम तोर पर यस में आल्पाईच यह लिए की तूरिंग यह मांटे नियरंग सामिल नहीं होती है, जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवध करी यसकी और बूट की जरुरत होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5,
+            "cer": 0.23118279569892472,
+            "word_errors": 19,
+            "reference_words": 38,
+            "character_errors": 43,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        }
+      ],
+      "repeat": 1,
+      "peak_sampled_process_tree_rss_bytes": 1719205888,
+      "host_before": {
+        "available_ram_bytes": 1870790656,
+        "load_average": [
+          3.26171875,
+          5.00341796875,
+          5.1337890625
+        ]
+      },
+      "rtf": 0.30546730769231256,
+      "wer": 0.3695198329853862,
+      "cer": 0.1750195771339076,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null,
+      "by_language": {
+        "en": {
+          "wer": 0.0660377358490566,
+          "cer": 0.028949545078577336
+        },
+        "hi": {
+          "wer": 0.6104868913857678,
+          "cer": 0.30631970260223046
+        }
+      }
+    },
+    {
+      "engine": "optimized",
+      "wall_seconds": 59.91006729200308,
+      "peak_process_rss_bytes": 890994688,
+      "config": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "items": [
+        {
+          "id": "en_us-1003119935936341070.wav",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.07479558400518727,
+            "initial_vad_and_model_load_seconds": 1.250887000001967,
+            "remaining_vad_and_inference_seconds": 1.7239044580055634,
+            "total_seconds": 3.0495872090104967
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 7.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.788,
+              "end": 8.788,
+              "text": "to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10052240106321793346.wav",
+          "hypothesis": "All nouns alongside the world's say for you always begin with a capital letter even in the middle of a sentence.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.14285714285714285,
+            "cer": 0.046296296296296294,
+            "word_errors": 3,
+            "reference_words": 21,
+            "character_errors": 5,
+            "reference_characters": 108
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08386216600774787,
+            "initial_vad_and_model_load_seconds": 0.019357333992957138,
+            "remaining_vad_and_inference_seconds": 1.6999987910094205,
+            "total_seconds": 1.8032184580079047
+          },
+          "segments": [
+            {
+              "start": 0.308,
+              "end": 8.3,
+              "text": "All nouns alongside the world's say for you always begin with a capital letter even in the middle of a sentence.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10167324587744183095.wav",
+          "hypothesis": "To the north and within Easy Reach is a romantic and fascinating town of Cintra and which was made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.12121212121212122,
+            "cer": 0.03763440860215054,
+            "word_errors": 4,
+            "reference_words": 33,
+            "character_errors": 7,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08137816599628422,
+            "initial_vad_and_model_load_seconds": 0.02513679199910257,
+            "remaining_vad_and_inference_seconds": 1.945042833001935,
+            "total_seconds": 2.0515580409992253
+          },
+          "segments": [
+            {
+              "start": 0.116,
+              "end": 5.236,
+              "text": "To the north and within Easy Reach is a romantic and fascinating town of Cintra and which was",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 5.236,
+              "end": 11.212,
+              "text": "made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10197164397713068203.wav",
+          "hypothesis": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.06666666666666667,
+            "cer": 0.033707865168539325,
+            "word_errors": 1,
+            "reference_words": 15,
+            "character_errors": 3,
+            "reference_characters": 89
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09003216700511985,
+            "initial_vad_and_model_load_seconds": 0.012684041997999884,
+            "remaining_vad_and_inference_seconds": 1.656900832997053,
+            "total_seconds": 1.7596172089979518
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 5.524,
+              "text": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10233995782544396174.wav",
+          "hypothesis": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 16,
+            "character_errors": 0,
+            "reference_characters": 86
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.0807104999985313,
+            "initial_vad_and_model_load_seconds": 0.00974487500207033,
+            "remaining_vad_and_inference_seconds": 1.6896905000030529,
+            "total_seconds": 1.7801461670023855
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 4.084,
+              "text": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10235738076911595987.wav",
+          "hypothesis": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 20,
+            "character_errors": 0,
+            "reference_characters": 141
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10615904199949,
+            "initial_vad_and_model_load_seconds": 0.023222832998726517,
+            "remaining_vad_and_inference_seconds": 1.6523386670014588,
+            "total_seconds": 1.7817206670006271
+          },
+          "segments": [
+            {
+              "start": 0.628,
+              "end": 6.588,
+              "text": "The hospital has followed protocol for infection control, including separating the patient from",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 6.588,
+              "end": 10.188,
+              "text": "others to prevent possible infection of others.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10323357556845456822.wav",
+          "hypothesis": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.125,
+            "cer": 0.009615384615384616,
+            "word_errors": 2,
+            "reference_words": 16,
+            "character_errors": 1,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08286500000394881,
+            "initial_vad_and_model_load_seconds": 0.02325633299187757,
+            "remaining_vad_and_inference_seconds": 1.7102900419995422,
+            "total_seconds": 1.8164115830004448
+          },
+          "segments": [
+            {
+              "start": 0.564,
+              "end": 7.564,
+              "text": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10335587906469246566.wav",
+          "hypothesis": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0625,
+            "cer": 0.06796116504854369,
+            "word_errors": 1,
+            "reference_words": 16,
+            "character_errors": 7,
+            "reference_characters": 103
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.14972950000083074,
+            "initial_vad_and_model_load_seconds": 0.013505958995665424,
+            "remaining_vad_and_inference_seconds": 1.5750831659970572,
+            "total_seconds": 1.7383189169922844
+          },
+          "segments": [
+            {
+              "start": 0.948,
+              "end": 5.948,
+              "text": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10344335557154974057.wav",
+          "hypothesis": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.08695652173913043,
+            "cer": 0.075,
+            "word_errors": 2,
+            "reference_words": 23,
+            "character_errors": 9,
+            "reference_characters": 120
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10324670901172794,
+            "initial_vad_and_model_load_seconds": 0.02492799999890849,
+            "remaining_vad_and_inference_seconds": 2.0033080829889514,
+            "total_seconds": 2.131482959011919
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 9.788,
+              "text": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-1036771894648013441.wav",
+          "hypothesis": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 33,
+            "character_errors": 0,
+            "reference_characters": 173
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08287333299813326,
+            "initial_vad_and_model_load_seconds": 0.02155329199740663,
+            "remaining_vad_and_inference_seconds": 1.908667499999865,
+            "total_seconds": 2.0130942499963567
+          },
+          "segments": [
+            {
+              "start": 0.532,
+              "end": 8.532,
+              "text": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10011266027513218401.wav",
+          "hypothesis": "कुछ अडवो मे आज़स्तर केंद्रख होता है, जिस का मतलब यहां की उन मे थोड़े, या बिना किसी जटके से तुटने की प्रवड्ती होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5416666666666666,
+            "cer": 0.20689655172413793,
+            "word_errors": 13,
+            "reference_words": 24,
+            "character_errors": 24,
+            "reference_characters": 116
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.0836763749975944,
+            "initial_vad_and_model_load_seconds": 0.019715624992386438,
+            "remaining_vad_and_inference_seconds": 3.1504348750022473,
+            "total_seconds": 3.25382699999318
+          },
+          "segments": [
+            {
+              "start": 0.468,
+              "end": 8.468,
+              "text": "कुछ अडवो मे आज़स्तर केंद्रख होता है, जिस का मतलब यहां की उन मे थोड़े, या बिना किसी जटके से तुटने की प्रवड्ती होती है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10014385262415025488.wav",
+          "hypothesis": "ग्रीन लेंड़ को बोड़कम जग़़ बसाया गया ता नोर्ष शगास में भे कहते हैं के एरेक रेड रेड अथ्या के लिए आइस लेंच से निरवासित की आप आप आप और अगे पश्च्छम की आप्ट्र करते समय ग्रील लेंड मिला जिसे ग्रील लेंड नाम दिया गया",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.675,
+            "cer": 0.2474747474747475,
+            "word_errors": 27,
+            "reference_words": 40,
+            "character_errors": 49,
+            "reference_characters": 198
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09096070899977349,
+            "initial_vad_and_model_load_seconds": 0.031008458012365736,
+            "remaining_vad_and_inference_seconds": 7.029102541986504,
+            "total_seconds": 7.151071917003719
+          },
+          "segments": [
+            {
+              "start": 0.628,
+              "end": 2.968,
+              "text": "ग्रीन लेंड़ को बोड़कम जग़़ बसाया गया ता",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 2.968,
+              "end": 4.968,
+              "text": "नोर्ष शगास में भे कहते हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.968,
+              "end": 10.568,
+              "text": "के एरेक रेड रेड अथ्या के लिए आइस लेंच से निरवासित की आप आप आप और अगे पश्च्छम की आप्ट्र करते समय",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 10.568,
+              "end": 13.228,
+              "text": "ग्रील लेंड मिला जिसे ग्रील लेंड नाम दिया गया",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10015817292782645020.wav",
+          "hypothesis": "अईसी कोई वैस्पिक परिवाशा नहीं जिसके लिए निरमिध समान अंटिक होते है पुचकर अजन्शिया सव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5862068965517241,
+            "cer": 0.22297297297297297,
+            "word_errors": 17,
+            "reference_words": 29,
+            "character_errors": 33,
+            "reference_characters": 148
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10371125000528991,
+            "initial_vad_and_model_load_seconds": 0.033776208001654595,
+            "remaining_vad_and_inference_seconds": 3.7813042499910807,
+            "total_seconds": 3.918791832998977
+          },
+          "segments": [
+            {
+              "start": 1.076,
+              "end": 4.0760000000000005,
+              "text": "अईसी कोई वैस्पिक परिवाशा नहीं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.0760000000000005,
+              "end": 8.076,
+              "text": "जिसके लिए निरमिध समान अंटिक होते है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 8.076,
+              "end": 14.076,
+              "text": "पुचकर अजन्शिया सव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10027305580492162464.wav",
+          "hypothesis": "तेलीविशन लिपोटो में प्लाँट से निकलनेवाला सबे दूए दूँआ दिखाया गया है।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5833333333333334,
+            "cer": 0.23529411764705882,
+            "word_errors": 7,
+            "reference_words": 12,
+            "character_errors": 16,
+            "reference_characters": 68
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09411849999742117,
+            "initial_vad_and_model_load_seconds": 0.012580209004227072,
+            "remaining_vad_and_inference_seconds": 2.7460060000012163,
+            "total_seconds": 2.852704916993389
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 5.084,
+              "text": "तेलीविशन लिपोटो में प्लाँट से निकलनेवाला सबे दूए दूँआ दिखाया गया है।",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10069289676238419279.wav",
+          "hypothesis": "अंटरनेट पर ये खोज, सत्रुता पुर्न पर्यावरन पाटक्रम, के लिया अकसर आपको एक इस्ठान ने कमपनी का पता प्रदान करेगी.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6111111111111112,
+            "cer": 0.18269230769230768,
+            "word_errors": 11,
+            "reference_words": 18,
+            "character_errors": 19,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10207112500211224,
+            "initial_vad_and_model_load_seconds": 0.0302183750027325,
+            "remaining_vad_and_inference_seconds": 3.2786287079943577,
+            "total_seconds": 3.4109183330001542
+          },
+          "segments": [
+            {
+              "start": 1.428,
+              "end": 11.428,
+              "text": "अंटरनेट पर ये खोज, सत्रुता पुर्न पर्यावरन पाटक्रम, के लिया अकसर आपको एक इस्ठान ने कमपनी का पता प्रदान करेगी.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10107687492910459268.wav",
+          "hypothesis": "अब आब आब आब अप अन्यदेशो की सर्खारो की सला ले सकते हैं अलाकी उनकी सला उनके नागरिको को दियान में रख्ड लडी जाती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6153846153846154,
+            "cer": 0.2777777777777778,
+            "word_errors": 16,
+            "reference_words": 26,
+            "character_errors": 35,
+            "reference_characters": 126
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09742754200124182,
+            "initial_vad_and_model_load_seconds": 0.024555083000450395,
+            "remaining_vad_and_inference_seconds": 3.226990167007898,
+            "total_seconds": 3.348972917010542
+          },
+          "segments": [
+            {
+              "start": 0.276,
+              "end": 5.276,
+              "text": "अब आब आब आब अप अन्यदेशो की सर्खारो की सला ले सकते हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 5.276,
+              "end": 10.06,
+              "text": "अलाकी उनकी सला उनके नागरिको को दियान में रख्ड लडी जाती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10128382631186456345.wav",
+          "hypothesis": "",
+          "language": "hi",
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 39,
+            "reference_words": 39,
+            "character_errors": 214,
+            "reference_characters": 214
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09624879198963754,
+            "initial_vad_and_model_load_seconds": 0.04098716600856278,
+            "remaining_vad_and_inference_seconds": 4.680335875003948,
+            "total_seconds": 4.817571999999927
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10135688561274120767.wav",
+          "hypothesis": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को अच्तमाल कर के एक संके तक बना सकते हैं।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.35,
+            "cer": 0.10344827586206896,
+            "word_errors": 7,
+            "reference_words": 20,
+            "character_errors": 9,
+            "reference_characters": 87
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.11312670799088664,
+            "initial_vad_and_model_load_seconds": 0.020969125005649403,
+            "remaining_vad_and_inference_seconds": 2.9331006669963244,
+            "total_seconds": 3.0671967079979368
+          },
+          "segments": [
+            {
+              "start": 0.66,
+              "end": 7.66,
+              "text": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को अच्तमाल कर के एक संके तक बना सकते हैं।",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10200643191519059428.wav",
+          "hypothesis": "सबसे नज्दी किसरेपर क्रस्ट की मोटाए करिव सबतर किलोमिटर है और सबसे दूर किसरेपर या सो किलोमिटर है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6190476190476191,
+            "cer": 0.23469387755102042,
+            "word_errors": 13,
+            "reference_words": 21,
+            "character_errors": 23,
+            "reference_characters": 98
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09031658399908338,
+            "initial_vad_and_model_load_seconds": 0.017837457999121398,
+            "remaining_vad_and_inference_seconds": 3.280710833001649,
+            "total_seconds": 3.388865041997633
+          },
+          "segments": [
+            {
+              "start": 0.66,
+              "end": 4.18,
+              "text": "सबसे नज्दी किसरेपर क्रस्ट की मोटाए करिव सबतर किलोमिटर है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.34,
+              "end": 6.98,
+              "text": "और सबसे दूर किसरेपर या सो किलोमिटर है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10245365873747218908.wav",
+          "hypothesis": "यह सम्मन्द थे है लेकिन आम तोर पर इस में आल्पाईन्च है लेकिन तूरिंग यह मांटेन यह रन्च शामिल नहीं होती है जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवोट्करी इस की और भूट की जब्रद होती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5263157894736842,
+            "cer": 0.26881720430107525,
+            "word_errors": 20,
+            "reference_words": 38,
+            "character_errors": 50,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10101162499631755,
+            "initial_vad_and_model_load_seconds": 0.032353250004234724,
+            "remaining_vad_and_inference_seconds": 4.620462916005636,
+            "total_seconds": 4.753827958003967
+          },
+          "segments": [
+            {
+              "start": 0.692,
+              "end": 7.212000000000001,
+              "text": "यह सम्मन्द थे है लेकिन आम तोर पर इस में आल्पाईन्च है लेकिन तूरिंग यह मांटेन यह रन्च शामिल नहीं होती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.212000000000001,
+              "end": 13.012,
+              "text": "जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवोट्करी इस की और भूट की जब्रद होती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        }
+      ],
+      "repeat": 1,
+      "peak_sampled_process_tree_rss_bytes": 894369792,
+      "host_before": {
+        "available_ram_bytes": 2808332288,
+        "load_average": [
+          4.13427734375,
+          5.02490234375,
+          5.13623046875
+        ]
+      },
+      "rtf": 0.29278695773630675,
+      "wer": 0.38413361169102295,
+      "cer": 0.19772905246671887,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null,
+      "by_language": {
+        "en": {
+          "wer": 0.0660377358490566,
+          "cer": 0.02729528535980149
+        },
+        "hi": {
+          "wer": 0.6367041198501873,
+          "cer": 0.3509293680297398
+        }
+      }
+    },
+    {
+      "engine": "optimized",
+      "wall_seconds": 61.99042620800901,
+      "peak_process_rss_bytes": 908902400,
+      "config": {
+        "provider": "faster-whisper",
+        "model": "small",
+        "language": null,
+        "workers": 1,
+        "cpu_threads": 4,
+        "beam_size": 1,
+        "chunk_seconds": 25.0,
+        "vad_window_seconds": 120.0,
+        "vad_threshold": 0.35,
+        "speech_pad_ms": 300,
+        "min_silence_ms": 400,
+        "gain_db": 0.0,
+        "max_file_bytes": 536870912,
+        "max_duration_seconds": 7200.0,
+        "media_timeout_seconds": 600.0,
+        "allow_external_audio": false,
+        "api_attempts": 3,
+        "pack_gap_seconds": 0.8,
+        "shared_encoder": true,
+        "compute_type": "int8",
+        "allowed_languages": [
+          "en",
+          "hi"
+        ]
+      },
+      "items": [
+        {
+          "id": "en_us-1003119935936341070.wav",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.07427900000766385,
+            "initial_vad_and_model_load_seconds": 0.9396154580026632,
+            "remaining_vad_and_inference_seconds": 1.9847342079883674,
+            "total_seconds": 2.998628875007853
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 7.788,
+              "text": "However, due to the slow communication channels, styles in the West could lag behind by 25",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.788,
+              "end": 8.788,
+              "text": "to 30 years.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10052240106321793346.wav",
+          "hypothesis": "All nouns alongside the world's say for you always begin with a capital letter even in the middle of a sentence.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.14285714285714285,
+            "cer": 0.046296296296296294,
+            "word_errors": 3,
+            "reference_words": 21,
+            "character_errors": 5,
+            "reference_characters": 108
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.1025484999991022,
+            "initial_vad_and_model_load_seconds": 0.021206166988122277,
+            "remaining_vad_and_inference_seconds": 1.9788509580102982,
+            "total_seconds": 2.1026058749994263
+          },
+          "segments": [
+            {
+              "start": 0.308,
+              "end": 8.3,
+              "text": "All nouns alongside the world's say for you always begin with a capital letter even in the middle of a sentence.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10167324587744183095.wav",
+          "hypothesis": "To the north and within Easy Reach is a romantic and fascinating town of Cintra and which was made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.12121212121212122,
+            "cer": 0.03763440860215054,
+            "word_errors": 4,
+            "reference_words": 33,
+            "character_errors": 7,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09557870900607668,
+            "initial_vad_and_model_load_seconds": 0.027081958003691398,
+            "remaining_vad_and_inference_seconds": 2.9746377499977825,
+            "total_seconds": 3.097298667009454
+          },
+          "segments": [
+            {
+              "start": 0.116,
+              "end": 5.236,
+              "text": "To the north and within Easy Reach is a romantic and fascinating town of Cintra and which was",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 5.236,
+              "end": 11.212,
+              "text": "made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10197164397713068203.wav",
+          "hypothesis": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.06666666666666667,
+            "cer": 0.033707865168539325,
+            "word_errors": 1,
+            "reference_words": 15,
+            "character_errors": 3,
+            "reference_characters": 89
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.089696166003705,
+            "initial_vad_and_model_load_seconds": 0.01511604200641159,
+            "remaining_vad_and_inference_seconds": 1.9793482079985552,
+            "total_seconds": 2.08416075000423
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 5.524,
+              "text": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10233995782544396174.wav",
+          "hypothesis": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 16,
+            "character_errors": 0,
+            "reference_characters": 86
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09950791600567754,
+            "initial_vad_and_model_load_seconds": 0.012200541998026893,
+            "remaining_vad_and_inference_seconds": 1.792220625007758,
+            "total_seconds": 1.9039299160067458
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 4.084,
+              "text": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10235738076911595987.wav",
+          "hypothesis": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 20,
+            "character_errors": 0,
+            "reference_characters": 141
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08476787499967031,
+            "initial_vad_and_model_load_seconds": 0.025847750002867542,
+            "remaining_vad_and_inference_seconds": 1.8896711249981308,
+            "total_seconds": 2.0002874579950003
+          },
+          "segments": [
+            {
+              "start": 0.628,
+              "end": 6.588,
+              "text": "The hospital has followed protocol for infection control, including separating the patient from",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 6.588,
+              "end": 10.188,
+              "text": "others to prevent possible infection of others.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10323357556845456822.wav",
+          "hypothesis": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.125,
+            "cer": 0.009615384615384616,
+            "word_errors": 2,
+            "reference_words": 16,
+            "character_errors": 1,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09626295800262596,
+            "initial_vad_and_model_load_seconds": 0.02430616700439714,
+            "remaining_vad_and_inference_seconds": 1.9889353329926962,
+            "total_seconds": 2.1095046250120504
+          },
+          "segments": [
+            {
+              "start": 0.564,
+              "end": 7.564,
+              "text": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10335587906469246566.wav",
+          "hypothesis": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0625,
+            "cer": 0.06796116504854369,
+            "word_errors": 1,
+            "reference_words": 16,
+            "character_errors": 7,
+            "reference_characters": 103
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10146550000354182,
+            "initial_vad_and_model_load_seconds": 0.018521624995628372,
+            "remaining_vad_and_inference_seconds": 1.917201666001347,
+            "total_seconds": 2.0371890000096755
+          },
+          "segments": [
+            {
+              "start": 0.948,
+              "end": 5.948,
+              "text": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-10344335557154974057.wav",
+          "hypothesis": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.08695652173913043,
+            "cer": 0.075,
+            "word_errors": 2,
+            "reference_words": 23,
+            "character_errors": 9,
+            "reference_characters": 120
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.0860417090007104,
+            "initial_vad_and_model_load_seconds": 0.024844625004334375,
+            "remaining_vad_and_inference_seconds": 1.817766499996651,
+            "total_seconds": 1.9286529170058202
+          },
+          "segments": [
+            {
+              "start": 0.788,
+              "end": 9.788,
+              "text": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be 3 to 2.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "en_us-1036771894648013441.wav",
+          "hypothesis": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 33,
+            "character_errors": 0,
+            "reference_characters": 173
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08149770800082479,
+            "initial_vad_and_model_load_seconds": 0.02143554200301878,
+            "remaining_vad_and_inference_seconds": 1.9100473750004312,
+            "total_seconds": 2.012980792002054
+          },
+          "segments": [
+            {
+              "start": 0.532,
+              "end": 8.532,
+              "text": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10011266027513218401.wav",
+          "hypothesis": "कुछ अडवो मे आज़स्तर केंद्रख होता है, जिस का मतलब यहां की उन मे थोड़े, या बिना किसी जटके से तुटने की प्रवड्ती होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5416666666666666,
+            "cer": 0.20689655172413793,
+            "word_errors": 13,
+            "reference_words": 24,
+            "character_errors": 24,
+            "reference_characters": 116
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.0873643329978222,
+            "initial_vad_and_model_load_seconds": 0.020746624999446794,
+            "remaining_vad_and_inference_seconds": 3.1055462500080466,
+            "total_seconds": 3.2136572919989703
+          },
+          "segments": [
+            {
+              "start": 0.468,
+              "end": 8.468,
+              "text": "कुछ अडवो मे आज़स्तर केंद्रख होता है, जिस का मतलब यहां की उन मे थोड़े, या बिना किसी जटके से तुटने की प्रवड्ती होती है.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10014385262415025488.wav",
+          "hypothesis": "ग्रीन लेंड़ को बोड़कम जग़़ बसाया गया ता नोर्ष शगास में भे कहते हैं के एरेक रेड रेड अथ्या के लिए आइस लेंच से निरवासित की आप आप आप और अगे पश्च्छम की आप्ट्र करते समय ग्रील लेंड मिला जिसे ग्रील लेंड नाम दिया गया",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.675,
+            "cer": 0.2474747474747475,
+            "word_errors": 27,
+            "reference_words": 40,
+            "character_errors": 49,
+            "reference_characters": 198
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09023483299824875,
+            "initial_vad_and_model_load_seconds": 0.030996625006082468,
+            "remaining_vad_and_inference_seconds": 6.848134999992908,
+            "total_seconds": 6.96936662500957
+          },
+          "segments": [
+            {
+              "start": 0.628,
+              "end": 2.968,
+              "text": "ग्रीन लेंड़ को बोड़कम जग़़ बसाया गया ता",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 2.968,
+              "end": 4.968,
+              "text": "नोर्ष शगास में भे कहते हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.968,
+              "end": 10.568,
+              "text": "के एरेक रेड रेड अथ्या के लिए आइस लेंच से निरवासित की आप आप आप और अगे पश्च्छम की आप्ट्र करते समय",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 10.568,
+              "end": 13.228,
+              "text": "ग्रील लेंड मिला जिसे ग्रील लेंड नाम दिया गया",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10015817292782645020.wav",
+          "hypothesis": "अईसी कोई वैस्पिक परिवाशा नहीं जिसके लिए निरमिध समान अंटिक होते है पुचकर अजन्शिया सव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5862068965517241,
+            "cer": 0.22297297297297297,
+            "word_errors": 17,
+            "reference_words": 29,
+            "character_errors": 33,
+            "reference_characters": 148
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09858383299433626,
+            "initial_vad_and_model_load_seconds": 0.03246391699940432,
+            "remaining_vad_and_inference_seconds": 3.2873387910076417,
+            "total_seconds": 3.418386665987782
+          },
+          "segments": [
+            {
+              "start": 1.076,
+              "end": 4.0760000000000005,
+              "text": "अईसी कोई वैस्पिक परिवाशा नहीं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.0760000000000005,
+              "end": 8.076,
+              "text": "जिसके लिए निरमिध समान अंटिक होते है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 8.076,
+              "end": 14.076,
+              "text": "पुचकर अजन्शिया सव साल से पुराने समान को अंटिक के तोर पर परिवाशित करती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10027305580492162464.wav",
+          "hypothesis": "तेलीविशन लिपोटो में प्लाँट से निकलनेवाला सबे दूए दूँआ दिखाया गया है।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5833333333333334,
+            "cer": 0.23529411764705882,
+            "word_errors": 7,
+            "reference_words": 12,
+            "character_errors": 16,
+            "reference_characters": 68
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08094254101160914,
+            "initial_vad_and_model_load_seconds": 0.01132491699536331,
+            "remaining_vad_and_inference_seconds": 2.5210496249928838,
+            "total_seconds": 2.613317208000808
+          },
+          "segments": [
+            {
+              "start": 0.084,
+              "end": 5.084,
+              "text": "तेलीविशन लिपोटो में प्लाँट से निकलनेवाला सबे दूए दूँआ दिखाया गया है।",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10069289676238419279.wav",
+          "hypothesis": "अंटरनेट पर ये खोज, सत्रुता पुर्न पर्यावरन पाटक्रम, के लिया अकसर आपको एक इस्ठान ने कमपनी का पता प्रदान करेगी.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6111111111111112,
+            "cer": 0.18269230769230768,
+            "word_errors": 11,
+            "reference_words": 18,
+            "character_errors": 19,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09009462500398513,
+            "initial_vad_and_model_load_seconds": 0.028413166000973433,
+            "remaining_vad_and_inference_seconds": 2.9363068749953527,
+            "total_seconds": 3.0548147080116905
+          },
+          "segments": [
+            {
+              "start": 1.428,
+              "end": 11.428,
+              "text": "अंटरनेट पर ये खोज, सत्रुता पुर्न पर्यावरन पाटक्रम, के लिया अकसर आपको एक इस्ठान ने कमपनी का पता प्रदान करेगी.",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10107687492910459268.wav",
+          "hypothesis": "अब आब आब आब अप अन्यदेशो की सर्खारो की सला ले सकते हैं अलाकी उनकी सला उनके नागरिको को दियान में रख्ड लडी जाती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6153846153846154,
+            "cer": 0.2777777777777778,
+            "word_errors": 16,
+            "reference_words": 26,
+            "character_errors": 35,
+            "reference_characters": 126
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08360270800767466,
+            "initial_vad_and_model_load_seconds": 0.022740458996850066,
+            "remaining_vad_and_inference_seconds": 2.9196002910030074,
+            "total_seconds": 3.025943583008484
+          },
+          "segments": [
+            {
+              "start": 0.276,
+              "end": 5.276,
+              "text": "अब आब आब आब अप अन्यदेशो की सर्खारो की सला ले सकते हैं",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 5.276,
+              "end": 10.06,
+              "text": "अलाकी उनकी सला उनके नागरिको को दियान में रख्ड लडी जाती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10128382631186456345.wav",
+          "hypothesis": "",
+          "language": "hi",
+          "metrics": {
+            "wer": 1.0,
+            "cer": 1.0,
+            "word_errors": 39,
+            "reference_words": 39,
+            "character_errors": 214,
+            "reference_characters": 214
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08534420900105033,
+            "initial_vad_and_model_load_seconds": 0.037238333010463975,
+            "remaining_vad_and_inference_seconds": 6.129847374992096,
+            "total_seconds": 6.252430167005514
+          },
+          "segments": [],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10135688561274120767.wav",
+          "hypothesis": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को अच्तमाल कर के एक संके तक बना सकते हैं।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.35,
+            "cer": 0.10344827586206896,
+            "word_errors": 7,
+            "reference_words": 20,
+            "character_errors": 9,
+            "reference_characters": 87
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.09587845799978822,
+            "initial_vad_and_model_load_seconds": 0.03886437499022577,
+            "remaining_vad_and_inference_seconds": 2.777364250010578,
+            "total_seconds": 2.912107249998371
+          },
+          "segments": [
+            {
+              "start": 0.66,
+              "end": 7.66,
+              "text": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को अच्तमाल कर के एक संके तक बना सकते हैं।",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10200643191519059428.wav",
+          "hypothesis": "सबसे नज्दी किसरेपर क्रस्ट की मोटाए करिव सबतर किलोमिटर है और सबसे दूर किसरेपर या सो किलोमिटर है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6190476190476191,
+            "cer": 0.23469387755102042,
+            "word_errors": 13,
+            "reference_words": 21,
+            "character_errors": 23,
+            "reference_characters": 98
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.08288254200306255,
+            "initial_vad_and_model_load_seconds": 0.01730333300656639,
+            "remaining_vad_and_inference_seconds": 3.3403189579985337,
+            "total_seconds": 3.4405049580091145
+          },
+          "segments": [
+            {
+              "start": 0.66,
+              "end": 4.18,
+              "text": "सबसे नज्दी किसरेपर क्रस्ट की मोटाए करिव सबतर किलोमिटर है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 4.34,
+              "end": 6.98,
+              "text": "और सबसे दूर किसरेपर या सो किलोमिटर है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        },
+        {
+          "id": "hi_in-10245365873747218908.wav",
+          "hypothesis": "यह सम्मन्द थे है लेकिन आम तोर पर इस में आल्पाईन्च है लेकिन तूरिंग यह मांटेन यह रन्च शामिल नहीं होती है जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवोट्करी इस की और भूट की जब्रद होती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5263157894736842,
+            "cer": 0.26881720430107525,
+            "word_errors": 20,
+            "reference_words": 38,
+            "character_errors": 50,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null,
+          "timings": {
+            "preparation_seconds": 0.10262158299155999,
+            "initial_vad_and_model_load_seconds": 0.032736000008299015,
+            "remaining_vad_and_inference_seconds": 4.653934457994183,
+            "total_seconds": 4.789292207991821
+          },
+          "segments": [
+            {
+              "start": 0.692,
+              "end": 7.212000000000001,
+              "text": "यह सम्मन्द थे है लेकिन आम तोर पर इस में आल्पाईन्च है लेकिन तूरिंग यह मांटेन यह रन्च शामिल नहीं होती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            },
+            {
+              "start": 7.212000000000001,
+              "end": 13.012,
+              "text": "जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवोट्करी इस की और भूट की जब्रद होती है",
+              "speaker": null,
+              "timestamp_precision": "segment"
+            }
+          ],
+          "segment_checks": {
+            "duplicate_intervals": 0,
+            "timestamp_errors": 0,
+            "adjacent_repeated_phrases": 0
+          }
+        }
+      ],
+      "repeat": 2,
+      "peak_sampled_process_tree_rss_bytes": 936345600,
+      "host_before": {
+        "available_ram_bytes": 2482470912,
+        "load_average": [
+          5.38232421875,
+          5.18115234375,
+          5.18212890625
+        ]
+      },
+      "rtf": 0.30295389604148676,
+      "wer": 0.38413361169102295,
+      "cer": 0.19772905246671887,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null,
+      "by_language": {
+        "en": {
+          "wer": 0.0660377358490566,
+          "cer": 0.02729528535980149
+        },
+        "hi": {
+          "wer": 0.6367041198501873,
+          "cer": 0.3509293680297398
+        }
+      }
+    },
+    {
+      "engine": "baseline",
+      "wall_seconds": 66.21118970900716,
+      "peak_process_rss_bytes": 1760870400,
+      "config": {
+        "model": "small",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "chunk_seconds": 600,
+        "decode_options": "original Whisper defaults; task=transcribe",
+        "baseline_commit": "5d526a20e0591b063b36c2922bcb4c2c40ef977c"
+      },
+      "items": [
+        {
+          "id": "en_us-1003119935936341070.wav",
+          "hypothesis": "However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.05263157894736842,
+            "cer": 0.010101010101010102,
+            "word_errors": 1,
+            "reference_words": 19,
+            "character_errors": 1,
+            "reference_characters": 99
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10052240106321793346.wav",
+          "hypothesis": "All nouns alongside the words say for you always begin with a capital letter even in the middle of a sentence.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.09523809523809523,
+            "cer": 0.027777777777777776,
+            "word_errors": 2,
+            "reference_words": 21,
+            "character_errors": 3,
+            "reference_characters": 108
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10167324587744183095.wav",
+          "hypothesis": "To the north and within easy reach is a romantic and fascinating town of Cintra and which was made famous to foreigners after a glowing account of its splendor as recorded by Lord Byron.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.12121212121212122,
+            "cer": 0.03763440860215054,
+            "word_errors": 4,
+            "reference_words": 33,
+            "character_errors": 7,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10197164397713068203.wav",
+          "hypothesis": "The cabbage juice changes color depending on how acidic, basic alkaline the chemical is.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.06666666666666667,
+            "cer": 0.033707865168539325,
+            "word_errors": 1,
+            "reference_words": 15,
+            "character_errors": 3,
+            "reference_characters": 89
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10233995782544396174.wav",
+          "hypothesis": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 16,
+            "character_errors": 0,
+            "reference_characters": 86
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10235738076911595987.wav",
+          "hypothesis": "The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 20,
+            "character_errors": 0,
+            "reference_characters": 141
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10323357556845456822.wav",
+          "hypothesis": "The Northern Mariana's Emergency Management Office said that there were no damages reported in the nation.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.125,
+            "cer": 0.009615384615384616,
+            "word_errors": 2,
+            "reference_words": 16,
+            "character_errors": 1,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10335587906469246566.wav",
+          "hypothesis": "20th century research has shown that there are two pools of genetic variation hidden and expressed.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0625,
+            "cer": 0.06796116504854369,
+            "word_errors": 1,
+            "reference_words": 16,
+            "character_errors": 7,
+            "reference_characters": 103
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-10344335557154974057.wav",
+          "hypothesis": "The aspect ratio of this format, dividing by 12 to obtain the simplest whole number ratio, is therefore said to be free to 2.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.13043478260869565,
+            "cer": 0.10833333333333334,
+            "word_errors": 3,
+            "reference_words": 23,
+            "character_errors": 13,
+            "reference_characters": 120
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "en_us-1036771894648013441.wav",
+          "hypothesis": "As light pollution in their heyday was not the kind of problem it is today, they are usually located in cities or at campuses, easier to reach than those built in modern times.",
+          "language": "en",
+          "metrics": {
+            "wer": 0.0,
+            "cer": 0.0,
+            "word_errors": 0,
+            "reference_words": 33,
+            "character_errors": 0,
+            "reference_characters": 173
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10011266027513218401.wav",
+          "hypothesis": "अग्वो में आज्द्टर केंद्रख होता है, जिसका मतला भी आजा की उन्में थोडे या बिना किसी जटके से तुटनें की प्रवत्ती होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5416666666666666,
+            "cer": 0.25,
+            "word_errors": 13,
+            "reference_words": 24,
+            "character_errors": 29,
+            "reference_characters": 116
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10014385262415025488.wav",
+          "hypothesis": "गरीन लेंड़ को बहुत कम जग़़ बसाया गया ता, नोर्ष शगास में भे कहते हैं, कि एरेक रेड रेड हत्या कि लिए आइस लेंड़ से निर्वासित की आप या आप और अगे पश्च्ट्म की याप्र करते समए, अप अप बढ़ेंड़ लेंड़ मिला जिसे गरीन लेंड़ नाम दिया गया,",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.65,
+            "cer": 0.2727272727272727,
+            "word_errors": 26,
+            "reference_words": 40,
+            "character_errors": 54,
+            "reference_characters": 198
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10015817292782645020.wav",
+          "hypothesis": "ایسی کوئی وہ ایسپک پریواشہ نہیں ہے جس کے لیے نرمت سمان انٹک ہوتے ہیں کچھ کر ایجنشیا شاو سال سے پرانے سمان کو انٹک کے طور پر پریواشت کرتی ہے",
+          "language": "hi",
+          "metrics": {
+            "wer": 1.0689655172413792,
+            "cer": 0.831081081081081,
+            "word_errors": 31,
+            "reference_words": 29,
+            "character_errors": 123,
+            "reference_characters": 148
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10027305580492162464.wav",
+          "hypothesis": "तेलीविशन रिपोटो में प्लाँट से निकलने वाला सबे दूए दूए गया हैर।",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5833333333333334,
+            "cer": 0.2647058823529412,
+            "word_errors": 7,
+            "reference_words": 12,
+            "character_errors": 18,
+            "reference_characters": 68
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10069289676238419279.wav",
+          "hypothesis": "अंटरनेट पर ये खोज सत्रुता पुर्न पर्यावरं पाटक्रम के लिये अकसर आपको एक इस तान्ने कमपनी का पता प्रदान करेगी",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.6111111111111112,
+            "cer": 0.19230769230769232,
+            "word_errors": 11,
+            "reference_words": 18,
+            "character_errors": 20,
+            "reference_characters": 104
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10107687492910459268.wav",
+          "hypothesis": "अपनी सर्कार के लावाब अन्यदेशो की सर्कारो की सला ले सकते हैं हलाकी उनकी सला उनके नागरिको को दियान में रक्कल दी जाती है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5,
+            "cer": 0.16666666666666666,
+            "word_errors": 13,
+            "reference_words": 26,
+            "character_errors": 21,
+            "reference_characters": 126
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10128382631186456345.wav",
+          "hypothesis": "प्राछीन काल से ही लोग सोने चार्दी और तामभेज़ से रासायनिक तत्पोगे बारे में ही जानकारी रकते हैं, कि इने प्रक्रिती में मूल स्वरिएप में दूना चासकता है, और इने प्रात्मिक उपकरनो के जर ये दूना अपेख्षा क्रित आसान है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5897435897435898,
+            "cer": 0.24299065420560748,
+            "word_errors": 23,
+            "reference_words": 39,
+            "character_errors": 52,
+            "reference_characters": 214
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10135688561274120767.wav",
+          "hypothesis": "इसे केमिकल का पीज कहा जाता है, आप लाल गोभी के जूस को इस्तमाल करके एक संकेत बना सकते हैं.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.2,
+            "cer": 0.06896551724137931,
+            "word_errors": 4,
+            "reference_words": 20,
+            "character_errors": 6,
+            "reference_characters": 87
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10200643191519059428.wav",
+          "hypothesis": "सब से नज्दी किसरे पर क्रस्ट की मोटाए करिव सथटर किलोमिटर है और सब से दूर किसरे पर या सो किलोमिटर है",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.7142857142857143,
+            "cer": 0.23469387755102042,
+            "word_errors": 15,
+            "reference_words": 21,
+            "character_errors": 23,
+            "reference_characters": 98
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        },
+        {
+          "id": "hi_in-10245365873747218908.wav",
+          "hypothesis": "यह सम्मन्द थे लेकिन आम तोर पर यस में आल्पाईच यह लिए की तूरिंग यह मांटे नियरंग सामिल नहीं होती है, जिसे खडे अलाक्पों में किया जाता है और जिसके लिए बवध करी यसकी और बूट की जरुरत होती है.",
+          "language": "hi",
+          "metrics": {
+            "wer": 0.5,
+            "cer": 0.23118279569892472,
+            "word_errors": 19,
+            "reference_words": 38,
+            "character_errors": 43,
+            "reference_characters": 186
+          },
+          "expect_silence": false,
+          "expect_no_speech": false,
+          "hallucinated_on_silence": null,
+          "hallucinated_on_non_speech": null
+        }
+      ],
+      "repeat": 2,
+      "peak_sampled_process_tree_rss_bytes": 1776500736,
+      "host_before": {
+        "available_ram_bytes": 2327396352,
+        "load_average": [
+          6.22998046875,
+          5.48291015625,
+          5.29541015625
+        ]
+      },
+      "rtf": 0.32358122230968217,
+      "wer": 0.3674321503131524,
+      "cer": 0.16601409553641347,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null,
+      "by_language": {
+        "en": {
+          "wer": 0.0660377358490566,
+          "cer": 0.028949545078577336
+        },
+        "hi": {
+          "wer": 0.6067415730337079,
+          "cer": 0.2892193308550186
+        }
+      }
+    }
+  ],
+  "failures": [],
+  "methodology": "Fresh process per engine/trial; cached weights, cold model load included. Alternating engine order. Original baseline decoding defaults vs candidate settings recorded per trial. Process RSS is kernel high-water mark. Process-tree RSS is a 50ms sampled sum, not physical/PSS memory. WER/CER use NFC, casefold, punctuation removal and whitespace normalization. No AWS calls.",
+  "working_tree_diff_sha256": "abaebb7742ca65a27a5145c2eb68ada07a1f8248159cb7c7bf4334fdfe90149d",
+  "source_sha256": {
+    "core/transcription.py": "2a4895275492c5d532fbbe2508b2335e81e6ea76496429a75a25af0c8928c4e3",
+    "core/vector_store.py": "d725b2b341c2b161afa31e072ab6d12b67db3479c79a134af806bcdd6e3a202a",
+    "core/transcriber.py": "7ff398bf783a53534aa531e5635a5752b4135958830879fd2829d44199449b88",
+    "core/transcription_types.py": "ba936eff707f6cffe966aec4ca4761736ed887e339718675f585356a75cc2f76",
+    "core/extractor.py": "6fc728c5a85309607d3e4c895f4168cd51a01d8b5d7a31a60a951c13aecebc37",
+    "core/providers.py": "b23979de36bddd171ce9719dd7cf6f02522526c4de2c9be11a892f9b8990bab6",
+    "core/rag_engine.py": "d8e409072cff972935d586387449889b8b511f22c2af5dd75bed300075077b19",
+    "core/summarizer.py": "04739cf42940a6984c73d12389c1ee83969af42a8f4233e86fb492f67810a33c",
+    "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+    "utils/media.py": "035ea3cbdbbbb500d9cd53a6e74fe82a95045e60d772f28b56af9a0347cf4ba9",
+    "utils/audio_processor.py": "560ffb51c702dd88aaf94aeb292b9bead4c7c23528bd77a878959fa74af91f16",
+    "benchmarks/prepare_datasets.py": "914c0f639ba709fa81e1b98ee9ff61b775170bba936fd5ede93a05ccf8f1063c",
+    "benchmarks/warm_models.py": "e5711b053020367f986b9a071ab16f8b5e75bec0c6a838a1021f0283c7dd91f7",
+    "benchmarks/run.py": "1e2db83d7f10188e6a03e0f3deaaeb5f3505910704422f219c8a56e6c23ab820",
+    "benchmarks/phase11.py": "85cd4b9b296d9ab1a8e3b98371208f9103eb1436b967990b2ee9c08a45cc78a8",
+    "benchmarks/check.py": "a25eff7615dcec608ef12e5573ab85f943ef2ee64a9cd51cc2ddfa15e200e5a5",
+    "benchmarks/profile_inference.py": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+    "benchmarks/phase11_report.py": "ad674b118c6a8658710a0d4b222790d59aef9d9b25b4a3c5e773f1aced016635",
+    "benchmarks/prepare_development.py": "0129328eb7150bf9793211228ff2cbe869289b36c68744fe431802812d07c021"
+  },
+  "tests": {
+    "summary": {
+      "passed": 66,
+      "total": 66,
+      "collected": 66
+    },
+    "provenance": {
+      "timestamp_utc": "2026-11-15T05:31:37.882973+00:00",
+      "git_commit": "0d1ce767a83c1c9d0cf0c30a089ab272a7a6b1b8",
+      "git_dirty": true,
+      "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+      "platform": "macOS-27.0.1-arm64-arm-64bit",
+      "logical_cpus": 8,
+      "packages": {
+        "pytest": "9.2.0",
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "onnxruntime": "1.32.0",
+        "numpy": "2.4.6",
+        "streamlit": "1.67.0"
+      },
+      "source_sha256": {
+        "core/transcription.py": "2a4895275492c5d532fbbe2508b2335e81e6ea76496429a75a25af0c8928c4e3",
+        "core/vector_store.py": "d725b2b341c2b161afa31e072ab6d12b67db3479c79a134af806bcdd6e3a202a",
+        "core/transcriber.py": "7ff398bf783a53534aa531e5635a5752b4135958830879fd2829d44199449b88",
+        "core/transcription_types.py": "ba936eff707f6cffe966aec4ca4761736ed887e339718675f585356a75cc2f76",
+        "core/extractor.py": "6fc728c5a85309607d3e4c895f4168cd51a01d8b5d7a31a60a951c13aecebc37",
+        "core/providers.py": "b23979de36bddd171ce9719dd7cf6f02522526c4de2c9be11a892f9b8990bab6",
+        "core/rag_engine.py": "d8e409072cff972935d586387449889b8b511f22c2af5dd75bed300075077b19",
+        "core/summarizer.py": "04739cf42940a6984c73d12389c1ee83969af42a8f4233e86fb492f67810a33c",
+        "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+        "utils/media.py": "035ea3cbdbbbb500d9cd53a6e74fe82a95045e60d772f28b56af9a0347cf4ba9",
+        "utils/audio_processor.py": "560ffb51c702dd88aaf94aeb292b9bead4c7c23528bd77a878959fa74af91f16",
+        "tests/test_transcription.py": "04174474714079f70c02911bd690c2e6102663fca1ad52d37ce7c64ae86bed93",
+        "tests/test_meeting_scope.py": "bd846196fad307fa194218e9b887b91c62ed45e41c6ad49baa996e19dd12b713",
+        "tests/test_benchmarks.py": "f0563995aea5db0c9f74b0aed40c33dfaa922d313ba59592ee3350b32a3214a7",
+        "tests/test_streamlit.py": "ad5339ed83f8340006c9ea5105b6523204cbba1f60ab211c3310922987cc64f5",
+        "benchmarks/prepare_datasets.py": "914c0f639ba709fa81e1b98ee9ff61b775170bba936fd5ede93a05ccf8f1063c",
+        "benchmarks/warm_models.py": "e5711b053020367f986b9a071ab16f8b5e75bec0c6a838a1021f0283c7dd91f7",
+        "benchmarks/run.py": "1e2db83d7f10188e6a03e0f3deaaeb5f3505910704422f219c8a56e6c23ab820",
+        "benchmarks/phase11.py": "85cd4b9b296d9ab1a8e3b98371208f9103eb1436b967990b2ee9c08a45cc78a8",
+        "benchmarks/check.py": "a25eff7615dcec608ef12e5573ab85f943ef2ee64a9cd51cc2ddfa15e200e5a5",
+        "benchmarks/profile_inference.py": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+        "benchmarks/prepare_development.py": "0129328eb7150bf9793211228ff2cbe869289b36c68744fe431802812d07c021"
+      }
+    },
+    "report_sha256": "7b55036c2944cb6496e96a74a25f0f7c2fafc40af0c8ba3bbaea4d33fc00ae1b"
+  },
+  "model_artifacts": {
+    "whisper_small_sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+    "faster_whisper_small_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "faster_whisper_cached_path": "/Users/lxdia/Documents/ChatGPT/AI Video & Meeting Assistant/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120/model.bin"
+  },
+  "summary": {
+    "baseline": {
+      "wall_seconds": 64.35795510450407,
+      "rtf": 0.3145242650009974,
+      "peak_process_rss_bytes": 1760534528.0,
+      "wer": 0.3684759916492693,
+      "cer": 0.17051683633516052,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null
+    },
+    "optimized": {
+      "wall_seconds": 60.950246750006045,
+      "rtf": 0.29787042688889676,
+      "peak_process_rss_bytes": 899948544.0,
+      "wer": 0.38413361169102295,
+      "cer": 0.19772905246671887,
+      "silence_hallucination_rate": null,
+      "non_speech_hallucination_rate": null
+    }
+  },
+  "targets": {
+    "speed_reduction_target": 0.3,
+    "memory_reduction_target": 0.25,
+    "eligible_30min_repeated_real_audio": false,
+    "quality_acceptance": "requires review; no universal acceptable WER regression defined",
+    "wall_time_reduction": 0.05294929506328483,
+    "peak_memory_reduction": 0.4888208497550126,
+    "speed_target_met": false,
+    "memory_target_met": false,
+    "wer_absolute_change": 0.01565762004175364
+  },
+  "completed_trials": 4,
+  "failure_count": 0
+}

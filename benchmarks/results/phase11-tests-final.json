@@ -1,0 +1,2156 @@
+{
+  "created": 1797071288.1035159,
+  "duration": 3.3941638469696045,
+  "exitcode": 0,
+  "root": "/Users/lxdia/Documents/ChatGPT/AI Video & Meeting Assistant",
+  "environment": {},
+  "summary": {
+    "passed": 66,
+    "total": 66,
+    "collected": 66
+  },
+  "collectors": [
+    {
+      "nodeid": "",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests",
+          "type": "Dir"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_benchmarks.py::test_multilingual_scoring_and_empty_hypothesis",
+          "type": "Function",
+          "lineno": 5
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_silence_metric_separate_from_wer",
+          "type": "Function",
+          "lineno": 13
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_music_and_noise_do_not_pollute_pure_silence_metric",
+          "type": "Function",
+          "lineno": 24
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1799-2-False]",
+          "type": "Function",
+          "lineno": 36
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1800-1-False]",
+          "type": "Function",
+          "lineno": 36
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1800-2-True]",
+          "type": "Function",
+          "lineno": 36
+        },
+        {
+          "nodeid": "tests/test_benchmarks.py::test_missing_weights_fail_before_benchmark_downloads",
+          "type": "Function",
+          "lineno": 46
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_empty_index_rejected",
+          "type": "Function",
+          "lineno": 7
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_meetings_get_distinct_names",
+          "type": "Function",
+          "lineno": 12
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_explicit_store_required",
+          "type": "Function",
+          "lineno": 25
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_untrusted_context_marked",
+          "type": "Function",
+          "lineno": 32
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_blank_question_does_not_call_llm",
+          "type": "Function",
+          "lineno": 39
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_repeated_meeting_id_still_gets_new_collection",
+          "type": "Function",
+          "lineno": 45
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py::test_real_chroma_collections_do_not_reuse_meeting_content",
+          "type": "Function",
+          "lineno": 55
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_streamlit.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_streamlit.py::test_streamlit_analysis_and_html_escaping",
+          "type": "Function",
+          "lineno": 6
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_transcription.py",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs0]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs1]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs2]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs3]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs4]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs5]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs6]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs7]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs8]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs9]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs10]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs11]",
+          "type": "Function",
+          "lineno": 26
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_real_silero_silence_skips_model_and_cleans",
+          "type": "Function",
+          "lineno": 37
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_preparation_cleanup_on_success_and_failure",
+          "type": "Function",
+          "lineno": 48
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_malformed_and_over_limit_media",
+          "type": "Function",
+          "lineno": 63
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[http://youtube.com/watch?v=abcdefghijk]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[https://127.0.0.1/x]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com.evil.test/watch?v=abcdefghijk]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com/playlist?list=x]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[https://user:pass@youtube.com/watch?v=abcdefghijk]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com:443/watch?v=abcdefghijk]",
+          "type": "Function",
+          "lineno": 75
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_youtube_canonicalization",
+          "type": "Function",
+          "lineno": 83
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_window_context_has_disjoint_ownership_and_bounded_reads",
+          "type": "Function",
+          "lineno": 87
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_vad_gaps_and_duplicate_intervals_are_not_redecoded",
+          "type": "Function",
+          "lineno": 105
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_source_timestamps_clipping_and_time_aware_deduplication",
+          "type": "Function",
+          "lineno": 113
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_bounded_parallelism_and_order",
+          "type": "Function",
+          "lineno": 121
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_worker_failure_propagates_without_partial_success",
+          "type": "Function",
+          "lineno": 146
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment0-False]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment1-False]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment2-True]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment3-False]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment4-True]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment5-False]",
+          "type": "Function",
+          "lineno": 153
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_external_audio_requires_explicit_opt_in_before_io",
+          "type": "Function",
+          "lineno": 165
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_retries_timeout_and_429_reads_key_at_call_time",
+          "type": "Function",
+          "lineno": 178
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[400]",
+          "type": "Function",
+          "lineno": 193
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[401]",
+          "type": "Function",
+          "lineno": 193
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[403]",
+          "type": "Function",
+          "lineno": 193
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[302]",
+          "type": "Function",
+          "lineno": 193
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_sarvam_retry_exhaustion_and_bad_payload",
+          "type": "Function",
+          "lineno": 204
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_pipeline_mock_asr_preserves_offset_and_cleans",
+          "type": "Function",
+          "lineno": 213
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_empty_transcript_never_reaches_llm",
+          "type": "Function",
+          "lineno": 227
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_faster_whisper_uses_int8_cpu_and_safe_decoding",
+          "type": "Function",
+          "lineno": 236
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_shared_encoder_detects_each_window_and_preserves_explicit_hindi",
+          "type": "Function",
+          "lineno": 252
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_restricted_language_mode_keeps_full_rank_order_among_selected_languages",
+          "type": "Function",
+          "lineno": 270
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_bilingual_mode_is_explicit_and_matches_frozen_candidate",
+          "type": "Function",
+          "lineno": 284
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hindi-hi]",
+          "type": "Function",
+          "lineno": 296
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hi-hi]",
+          "type": "Function",
+          "lineno": 296
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hinglish-None]",
+          "type": "Function",
+          "lineno": 296
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_video_audio_offset_preserved",
+          "type": "Function",
+          "lineno": 304
+        },
+        {
+          "nodeid": "tests/test_transcription.py::test_noisy_mock_input_not_a_real_accuracy_claim",
+          "type": "Function",
+          "lineno": 315
+        }
+      ]
+    },
+    {
+      "nodeid": "tests",
+      "outcome": "passed",
+      "result": [
+        {
+          "nodeid": "tests/test_benchmarks.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_meeting_scope.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_streamlit.py",
+          "type": "Module"
+        },
+        {
+          "nodeid": "tests/test_transcription.py",
+          "type": "Module"
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "nodeid": "tests/test_benchmarks.py::test_multilingual_scoring_and_empty_hypothesis",
+      "lineno": 5,
+      "outcome": "passed",
+      "keywords": [
+        "test_multilingual_scoring_and_empty_hypothesis",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 5.987500480841845e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.009015624993480742,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 4.7707988414913416e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_silence_metric_separate_from_wer",
+      "lineno": 13,
+      "outcome": "passed",
+      "keywords": [
+        "test_silence_metric_separate_from_wer",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 4.104200343135744e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 4.6792003558948636e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.270800516474992e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_music_and_noise_do_not_pollute_pure_silence_metric",
+      "lineno": 24,
+      "outcome": "passed",
+      "keywords": [
+        "test_music_and_noise_do_not_pollute_pure_silence_metric",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 7.283299055416137e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 6.833299994468689e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 4.6833010856062174e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1799-2-False]",
+      "lineno": 36,
+      "outcome": "passed",
+      "keywords": [
+        "test_targets_never_accepted_for_insufficient_benchmark[1799-2-False]",
+        "parametrize",
+        "pytestmark",
+        "1799-2-False",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00015987499500624835,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 6.641600339207798e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 4.220899427309632e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1800-1-False]",
+      "lineno": 36,
+      "outcome": "passed",
+      "keywords": [
+        "test_targets_never_accepted_for_insufficient_benchmark[1800-1-False]",
+        "parametrize",
+        "pytestmark",
+        "1800-1-False",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00013604199921246618,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 5.1042006816715e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.641701187007129e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_targets_never_accepted_for_insufficient_benchmark[1800-2-True]",
+      "lineno": 36,
+      "outcome": "passed",
+      "keywords": [
+        "test_targets_never_accepted_for_insufficient_benchmark[1800-2-True]",
+        "parametrize",
+        "pytestmark",
+        "1800-2-True",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00010358300642110407,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 5.149999924469739e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.933400148525834e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_benchmarks.py::test_missing_weights_fail_before_benchmark_downloads",
+      "lineno": 46,
+      "outcome": "passed",
+      "keywords": [
+        "test_missing_weights_fail_before_benchmark_downloads",
+        "test_benchmarks.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0019288330076960847,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00010841700714081526,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 4.6415996621362865e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_empty_index_rejected",
+      "lineno": 7,
+      "outcome": "passed",
+      "keywords": [
+        "test_empty_index_rejected",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 3.2916999771259725e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.676077832991723,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 6.683399260509759e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_meetings_get_distinct_names",
+      "lineno": 12,
+      "outcome": "passed",
+      "keywords": [
+        "test_meetings_get_distinct_names",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 4.5374996261671185e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.003348915997776203,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.870901127811521e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_explicit_store_required",
+      "lineno": 25,
+      "outcome": "passed",
+      "keywords": [
+        "test_explicit_store_required",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 3.679200017359108e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 7.566699059680104e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.9417005609720945e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_untrusted_context_marked",
+      "lineno": 32,
+      "outcome": "passed",
+      "keywords": [
+        "test_untrusted_context_marked",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 3.791700873989612e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.10088591599196661,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 6.737500370945781e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_blank_question_does_not_call_llm",
+      "lineno": 39,
+      "outcome": "passed",
+      "keywords": [
+        "test_blank_question_does_not_call_llm",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 4.762499884236604e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002405419945716858,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.649998689070344e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_repeated_meeting_id_still_gets_new_collection",
+      "lineno": 45,
+      "outcome": "passed",
+      "keywords": [
+        "test_repeated_meeting_id_still_gets_new_collection",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 4.299999272916466e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.003283250000094995,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 3.995800216216594e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_meeting_scope.py::test_real_chroma_collections_do_not_reuse_meeting_content",
+      "lineno": 55,
+      "outcome": "passed",
+      "keywords": [
+        "test_real_chroma_collections_do_not_reuse_meeting_content",
+        "integration",
+        "pytestmark",
+        "test_meeting_scope.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 3.766600275412202e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.4965022499964107,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.841700037010014e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_streamlit.py::test_streamlit_analysis_and_html_escaping",
+      "lineno": 6,
+      "outcome": "passed",
+      "keywords": [
+        "test_streamlit_analysis_and_html_escaping",
+        "test_streamlit.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 4.512499435804784e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.8848675830085995,
+        "outcome": "passed",
+        "stderr": "2026-12-12 15:58:06.206 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n"
+      },
+      "teardown": {
+        "duration": 0.0002527920005377382,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs0]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs0]",
+        "parametrize",
+        "pytestmark",
+        "kwargs0",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00028320901037659496,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00020308300736360252,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.000153290995513089,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs1]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs1]",
+        "parametrize",
+        "pytestmark",
+        "kwargs1",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00019612499454524368,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00015583299682475626,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00012749999586958438,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs2]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs2]",
+        "parametrize",
+        "pytestmark",
+        "kwargs2",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016983300156425685,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014324999938253313,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001320409937761724,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs3]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs3]",
+        "parametrize",
+        "pytestmark",
+        "kwargs3",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001756249985191971,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00015974999405443668,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00012904100003652275,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs4]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs4]",
+        "parametrize",
+        "pytestmark",
+        "kwargs4",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016250000044237822,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0001392499980283901,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001478750054957345,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs5]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs5]",
+        "parametrize",
+        "pytestmark",
+        "kwargs5",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001646250020712614,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014658299915026873,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00012683299428317696,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs6]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs6]",
+        "parametrize",
+        "pytestmark",
+        "kwargs6",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016687500465195626,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014208399807102978,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00012833299115300179,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs7]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs7]",
+        "parametrize",
+        "pytestmark",
+        "kwargs7",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016095800674520433,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0001381250040140003,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001527079875813797,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs8]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs8]",
+        "parametrize",
+        "pytestmark",
+        "kwargs8",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00019283399160485715,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00015062499733176082,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00013150001177564263,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs9]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs9]",
+        "parametrize",
+        "pytestmark",
+        "kwargs9",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001703750021988526,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0001414580037817359,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00012804199650418013,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs10]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs10]",
+        "parametrize",
+        "pytestmark",
+        "kwargs10",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016599999798927456,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014370799181051552,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00015062499733176082,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_config_rejects_invalid_limits[kwargs11]",
+      "lineno": 26,
+      "outcome": "passed",
+      "keywords": [
+        "test_config_rejects_invalid_limits[kwargs11]",
+        "parametrize",
+        "pytestmark",
+        "kwargs11",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00022116699256002903,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00016387499636039138,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00013512499572243541,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_real_silero_silence_skips_model_and_cleans",
+      "lineno": 37,
+      "outcome": "passed",
+      "keywords": [
+        "test_real_silero_silence_skips_model_and_cleans",
+        "integration",
+        "pytestmark",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0012391660129651427,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.7512716660130536,
+        "outcome": "passed",
+        "stderr": "2026-12-12 15:58:07.226 python[26815:1436550] 2026-12-12 15:58:07.226180 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier\n"
+      },
+      "teardown": {
+        "duration": 0.00015375000657513738,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_preparation_cleanup_on_success_and_failure",
+      "lineno": 48,
+      "outcome": "passed",
+      "keywords": [
+        "test_preparation_cleanup_on_success_and_failure",
+        "integration",
+        "pytestmark",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0008845420088618994,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.12426279200008139,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0003554579889168963,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_malformed_and_over_limit_media",
+      "lineno": 63,
+      "outcome": "passed",
+      "keywords": [
+        "test_malformed_and_over_limit_media",
+        "integration",
+        "pytestmark",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0008686669898452237,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.05789174999517854,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00026274999254383147,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[http://youtube.com/watch?v=abcdefghijk]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[http://youtube.com/watch?v=abcdefghijk]",
+        "parametrize",
+        "pytestmark",
+        "http://youtube.com/watch?v=abcdefghijk",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00022008300584275275,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00014029198791831732,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.191699791699648e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[https://127.0.0.1/x]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[https://127.0.0.1/x]",
+        "parametrize",
+        "pytestmark",
+        "https://127.0.0.1/x",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012154200521763414,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00010679200931917876,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.495900303591043e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com.evil.test/watch?v=abcdefghijk]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[https://youtube.com.evil.test/watch?v=abcdefghijk]",
+        "parametrize",
+        "pytestmark",
+        "https://youtube.com.evil.test/watch?v=abcdefghijk",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012108401278965175,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00010487499821465462,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.095801215153188e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com/playlist?list=x]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[https://youtube.com/playlist?list=x]",
+        "parametrize",
+        "pytestmark",
+        "https://youtube.com/playlist?list=x",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001345830096397549,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00019029100076295435,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00011120799172203988,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[https://user:pass@youtube.com/watch?v=abcdefghijk]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[https://user:pass@youtube.com/watch?v=abcdefghijk]",
+        "parametrize",
+        "pytestmark",
+        "https://user:pass@youtube.com/watch?v=abcdefghijk",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012208300177007914,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00010558299254626036,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.25839995034039e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_url_restrictions[https://youtube.com:443/watch?v=abcdefghijk]",
+      "lineno": 75,
+      "outcome": "passed",
+      "keywords": [
+        "test_url_restrictions[https://youtube.com:443/watch?v=abcdefghijk]",
+        "parametrize",
+        "pytestmark",
+        "https://youtube.com:443/watch?v=abcdefghijk",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00011470800382085145,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 9.912499808706343e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.195799066219479e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_youtube_canonicalization",
+      "lineno": 83,
+      "outcome": "passed",
+      "keywords": [
+        "test_youtube_canonicalization",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 7.89580080891028e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 9.92920104181394e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.933301432989538e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_window_context_has_disjoint_ownership_and_bounded_reads",
+      "lineno": 87,
+      "outcome": "passed",
+      "keywords": [
+        "test_window_context_has_disjoint_ownership_and_bounded_reads",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 7.80420086812228e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00042312500590924174,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010279200796503574,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_vad_gaps_and_duplicate_intervals_are_not_redecoded",
+      "lineno": 105,
+      "outcome": "passed",
+      "keywords": [
+        "test_vad_gaps_and_duplicate_intervals_are_not_redecoded",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.001105582996387966,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00023341699852608144,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.683299867901951e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_source_timestamps_clipping_and_time_aware_deduplication",
+      "lineno": 113,
+      "outcome": "passed",
+      "keywords": [
+        "test_source_timestamps_clipping_and_time_aware_deduplication",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 8.666700159665197e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00011124998854938895,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.187499770428985e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_bounded_parallelism_and_order",
+      "lineno": 121,
+      "outcome": "passed",
+      "keywords": [
+        "test_bounded_parallelism_and_order",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 8.20829882286489e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.012946125003509223,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010437500895932317,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_worker_failure_propagates_without_partial_success",
+      "lineno": 146,
+      "outcome": "passed",
+      "keywords": [
+        "test_worker_failure_propagates_without_partial_success",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 9.124999633058906e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002275000006193295,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00011245800124015659,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment0-False]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment0-False]",
+        "parametrize",
+        "pytestmark",
+        "segment0-False",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00016079099441412836,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 9.845900058280677e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001033750013448298,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment1-False]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment1-False]",
+        "parametrize",
+        "pytestmark",
+        "segment1-False",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00013800000306218863,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 9.029200009535998e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.554200758226216e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment2-True]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment2-True]",
+        "parametrize",
+        "pytestmark",
+        "segment2-True",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00013154199405107647,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 8.700000762473792e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.983300697058439e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment3-False]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment3-False]",
+        "parametrize",
+        "pytestmark",
+        "segment3-False",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00013745800242759287,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 8.995798998512328e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.637498831376433e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment4-True]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment4-True]",
+        "parametrize",
+        "pytestmark",
+        "segment4-True",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012916700507048517,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 8.508299652021378e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010070900316350162,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_hallucination_filter[segment5-False]",
+      "lineno": 153,
+      "outcome": "passed",
+      "keywords": [
+        "test_hallucination_filter[segment5-False]",
+        "parametrize",
+        "pytestmark",
+        "segment5-False",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001372909900965169,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 9.104100172407925e-05,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010520800424274057,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_external_audio_requires_explicit_opt_in_before_io",
+      "lineno": 165,
+      "outcome": "passed",
+      "keywords": [
+        "test_external_audio_requires_explicit_opt_in_before_io",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0009528750088065863,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00016358400171156973,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.879098797682673e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_retries_timeout_and_429_reads_key_at_call_time",
+      "lineno": 178,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_retries_timeout_and_429_reads_key_at_call_time",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00010641699191182852,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0008913750061765313,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.0001293340028496459,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[400]",
+      "lineno": 193,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_permanent_errors_not_retried_or_logged[400]",
+        "parametrize",
+        "pytestmark",
+        "400",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00013374999980442226,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00040195800829678774,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.408299229107797e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[401]",
+      "lineno": 193,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_permanent_errors_not_retried_or_logged[401]",
+        "parametrize",
+        "pytestmark",
+        "401",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001269169879378751,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00043400000140536577,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.525001223664731e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[403]",
+      "lineno": 193,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_permanent_errors_not_retried_or_logged[403]",
+        "parametrize",
+        "pytestmark",
+        "403",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.00012437500117812306,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0004144160047871992,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.437500557396561e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_permanent_errors_not_retried_or_logged[302]",
+      "lineno": 193,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_permanent_errors_not_retried_or_logged[302]",
+        "parametrize",
+        "pytestmark",
+        "302",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001235000090673566,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0004236249951645732,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.316699288319796e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_sarvam_retry_exhaustion_and_bad_payload",
+      "lineno": 204,
+      "outcome": "passed",
+      "keywords": [
+        "test_sarvam_retry_exhaustion_and_bad_payload",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 9.779199899639934e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0007034579903120175,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.029200009535998e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_pipeline_mock_asr_preserves_offset_and_cleans",
+      "lineno": 213,
+      "outcome": "passed",
+      "keywords": [
+        "test_pipeline_mock_asr_preserves_offset_and_cleans",
+        "integration",
+        "pytestmark",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0008347499970113859,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.06416354099928867,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00029162500868551433,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_empty_transcript_never_reaches_llm",
+      "lineno": 227,
+      "outcome": "passed",
+      "keywords": [
+        "test_empty_transcript_never_reaches_llm",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 9.462499292567372e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.002864249996491708,
+        "outcome": "passed",
+        "stdout": "starting AI Video Assistant\n"
+      },
+      "teardown": {
+        "duration": 8.6499989265576e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_faster_whisper_uses_int8_cpu_and_safe_decoding",
+      "lineno": 236,
+      "outcome": "passed",
+      "keywords": [
+        "test_faster_whisper_uses_int8_cpu_and_safe_decoding",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 8.691700350027531e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0004995000053895637,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 9.48750093812123e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_shared_encoder_detects_each_window_and_preserves_explicit_hindi",
+      "lineno": 252,
+      "outcome": "passed",
+      "keywords": [
+        "test_shared_encoder_detects_each_window_and_preserves_explicit_hindi",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 8.766699465923011e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.000338084006216377,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010570800804998726,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_restricted_language_mode_keeps_full_rank_order_among_selected_languages",
+      "lineno": 270,
+      "outcome": "passed",
+      "keywords": [
+        "test_restricted_language_mode_keeps_full_rank_order_among_selected_languages",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 9.595800656825304e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002548339980421588,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00010212499182671309,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_bilingual_mode_is_explicit_and_matches_frozen_candidate",
+      "lineno": 284,
+      "outcome": "passed",
+      "keywords": [
+        "test_bilingual_mode_is_explicit_and_matches_frozen_candidate",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 8.245899516623467e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002874999918276444,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 8.733299910090864e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hindi-hi]",
+      "lineno": 296,
+      "outcome": "passed",
+      "keywords": [
+        "test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hindi-hi]",
+        "parametrize",
+        "pytestmark",
+        "hindi-hi",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0002505830052541569,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0003269580047344789,
+        "outcome": "passed",
+        "stdout": "starting AI Video Assistant\n"
+      },
+      "teardown": {
+        "duration": 9.695799963083118e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hi-hi]",
+      "lineno": 296,
+      "outcome": "passed",
+      "keywords": [
+        "test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hi-hi]",
+        "parametrize",
+        "pytestmark",
+        "hi-hi",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001258750125998631,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0002597090060589835,
+        "outcome": "passed",
+        "stdout": "starting AI Video Assistant\n"
+      },
+      "teardown": {
+        "duration": 9.612500434741378e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hinglish-None]",
+      "lineno": 296,
+      "outcome": "passed",
+      "keywords": [
+        "test_cli_uses_explicit_hindi_hint_and_keeps_mixed_auto[hinglish-None]",
+        "parametrize",
+        "pytestmark",
+        "hinglish-None",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0001314999972237274,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00023833398881834,
+        "outcome": "passed",
+        "stdout": "starting AI Video Assistant\n"
+      },
+      "teardown": {
+        "duration": 9.225000394508243e-05,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_video_audio_offset_preserved",
+      "lineno": 304,
+      "outcome": "passed",
+      "keywords": [
+        "test_video_audio_offset_preserved",
+        "integration",
+        "pytestmark",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 0.0015273330063791946,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.0983703750098357,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00027879199478775263,
+        "outcome": "passed"
+      }
+    },
+    {
+      "nodeid": "tests/test_transcription.py::test_noisy_mock_input_not_a_real_accuracy_claim",
+      "lineno": 315,
+      "outcome": "passed",
+      "keywords": [
+        "test_noisy_mock_input_not_a_real_accuracy_claim",
+        "test_transcription.py",
+        "tests",
+        "AI Video & Meeting Assistant",
+        ""
+      ],
+      "setup": {
+        "duration": 9.258300997316837e-05,
+        "outcome": "passed"
+      },
+      "call": {
+        "duration": 0.00010945799294859171,
+        "outcome": "passed"
+      },
+      "teardown": {
+        "duration": 0.00013299999409355223,
+        "outcome": "passed"
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "message": "`langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.",
+      "category": "DeprecationWarning",
+      "when": "runtest",
+      "filename": "/Users/lxdia/Documents/ChatGPT/AI Video & Meeting Assistant/core/vector_store.py",
+      "lineno": 12
+    }
+  ],
+  "provenance": {
+    "timestamp_utc": "2026-12-12T10:28:08.280062+00:00",
+    "git_commit": "0d1ce767a83c1c9d0cf0c30a089ab272a7a6b1b8",
+    "git_dirty": true,
+    "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "logical_cpus": 8,
+    "packages": {
+      "pytest": "9.2.0",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "onnxruntime": "1.32.0",
+      "numpy": "2.4.6",
+      "streamlit": "1.67.0"
+    },
+    "source_sha256": {
+      "core/transcription.py": "2a4895275492c5d532fbbe2508b2335e81e6ea76496429a75a25af0c8928c4e3",
+      "core/vector_store.py": "d725b2b341c2b161afa31e072ab6d12b67db3479c79a134af806bcdd6e3a202a",
+      "core/transcriber.py": "7ff398bf783a53534aa531e5635a5752b4135958830879fd2829d44199449b88",
+      "core/transcription_types.py": "ba936eff707f6cffe966aec4ca4761736ed887e339718675f585356a75cc2f76",
+      "core/extractor.py": "6fc728c5a85309607d3e4c895f4168cd51a01d8b5d7a31a60a951c13aecebc37",
+      "core/providers.py": "b23979de36bddd171ce9719dd7cf6f02522526c4de2c9be11a892f9b8990bab6",
+      "core/rag_engine.py": "d8e409072cff972935d586387449889b8b511f22c2af5dd75bed300075077b19",
+      "core/summarizer.py": "04739cf42940a6984c73d12389c1ee83969af42a8f4233e86fb492f67810a33c",
+      "core/speech.py": "fbbaed48eb2a03e4aebc0d3f1303ffa8de10827db555a9e4bc50006e753a03a6",
+      "utils/media.py": "035ea3cbdbbbb500d9cd53a6e74fe82a95045e60d772f28b56af9a0347cf4ba9",
+      "utils/audio_processor.py": "560ffb51c702dd88aaf94aeb292b9bead4c7c23528bd77a878959fa74af91f16",
+      "tests/test_transcription.py": "04174474714079f70c02911bd690c2e6102663fca1ad52d37ce7c64ae86bed93",
+      "tests/test_meeting_scope.py": "bd846196fad307fa194218e9b887b91c62ed45e41c6ad49baa996e19dd12b713",
+      "tests/test_benchmarks.py": "f0563995aea5db0c9f74b0aed40c33dfaa922d313ba59592ee3350b32a3214a7",
+      "tests/test_streamlit.py": "ad5339ed83f8340006c9ea5105b6523204cbba1f60ab211c3310922987cc64f5",
+      "benchmarks/prepare_datasets.py": "914c0f639ba709fa81e1b98ee9ff61b775170bba936fd5ede93a05ccf8f1063c",
+      "benchmarks/warm_models.py": "e5711b053020367f986b9a071ab16f8b5e75bec0c6a838a1021f0283c7dd91f7",
+      "benchmarks/run.py": "1e2db83d7f10188e6a03e0f3deaaeb5f3505910704422f219c8a56e6c23ab820",
+      "benchmarks/phase11.py": "85cd4b9b296d9ab1a8e3b98371208f9103eb1436b967990b2ee9c08a45cc78a8",
+      "benchmarks/check.py": "a25eff7615dcec608ef12e5573ab85f943ef2ee64a9cd51cc2ddfa15e200e5a5",
+      "benchmarks/profile_inference.py": "cedcc9035e7335d0c23b0cf0ca2705c174b4e784ac827b6ed1790d9aa96d5b7b",
+      "benchmarks/phase11_report.py": "2728e725f58f7528f2b9a81cacd32f70d94d8b3481271f42d78b32bf938389b1",
+      "benchmarks/prepare_development.py": "0129328eb7150bf9793211228ff2cbe869289b36c68744fe431802812d07c021"
+    }
+  }
+}

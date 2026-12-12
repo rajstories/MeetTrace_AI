@@ -1,9 +1,14 @@
-# MeetTrace AI — Phase 1
+# MeetTrace AI
 
 A local meeting/video assistant with timestamped speech transcription, Mistral
 summaries, action/decision/question extraction, and meeting-scoped Chroma Q&A.
 Phase 1 builds on the unmerged reliability branch; this is **not yet a secure
 multi-user service**. See [audit and implementation sequence](docs/AUDIT.md).
+
+Phase 1.1 adds an experimental **English and Hindi only** transcription mode.
+It restricts language selection to those two languages and reuses the encoder
+output within each speech window. Its settings and evaluation are documented in
+[the Phase 1.1 report](docs/PHASE11_RESULTS.md).
 
 ## Setup
 
@@ -93,6 +98,14 @@ Its retries cover timeouts, connection errors, HTTP 429 and 5xx; permanent error
 fail immediately. Retries may incur duplicate provider charges after ambiguous
 timeouts; no idempotency guarantee is claimed.
 
+For recordings you know contain only English and Hindi, select **English and
+Hindi only (experimental)** in Streamlit, enter `en-hi` in the CLI, or use
+`TranscriptionConfig.from_env(provider="faster-whisper", language="en-hi")`.
+The setting preserves both languages and selects one per decode window. Use
+**Hindi** for a recording you know is Hindi throughout and **Automatic** if
+other languages may be present. The restriction affects language selection
+before decoding.
+
 The text-only `core.transcriber` compatibility functions remain. The old pydub
 utilities in `utils/audio_processor.py` are deprecated and are no longer called
 by Streamlit or the CLI. Do not use them for bounded processing. The benchmark
@@ -174,6 +187,45 @@ python -m benchmarks.profile_inference benchmarks/datasets/performance.json \
 ```
 
 This diagnostic does not replace the paired benchmark or establish a quality fix.
+
+## Reproduce Phase 1.1
+
+The repeated 30.18-minute evaluation measured **384.49 seconds** and **800.64 MiB**
+median peak process RSS for the opt-in bilingual candidate. This is 20.01% less
+time and 57.85% less memory than the original Phase 1 Whisper baseline. Fresh
+Whisper measured 461.32 seconds, giving a 16.65% paired runtime reduction.
+The 336.46-second stretch goal remains open. The independent accuracy subset
+measured 38.41% WER against the original 36.74%, so quality acceptance also remains
+open. Both evaluated Hindi runs produced zero Arabic-script characters.
+
+Keep the original Phase 1 datasets and reports in place. Prepare the separate
+development split only after the Phase 1 manifests are available. Each row
+records staged inference times, memory, language rankings, token IDs and scores.
+
+```sh
+python -m benchmarks.prepare_development
+python -m benchmarks.phase11 benchmarks/datasets/development.json \
+  --output benchmarks/results/phase11-development.json
+python -m benchmarks.phase11 benchmarks/datasets/development.json \
+  --rows shared-b5 shared-b2 shared-b1 shared-b1-6threads shared-b1-longer batch2-b1 \
+  --output benchmarks/results/phase11-development-finalists.json
+python -m benchmarks.phase11 benchmarks/datasets/development.json \
+  --rows en-hi-b1 en-hi-b1-6threads en-hi-b2 \
+  --output benchmarks/results/phase11-development-en-hi.json
+python -m benchmarks.check --output benchmarks/results/phase11-tests.json
+for set in performance accuracy edge-cases; do
+  python -m benchmarks.run "benchmarks/datasets/$set.json" --repeats 2 \
+    --candidate benchmarks/phase11_candidate.json \
+    --frozen-report "benchmarks/results/phase1-$set.json" \
+    --test-report benchmarks/results/phase11-tests.json \
+    --output "benchmarks/results/phase11-$set.json"
+done
+python -m benchmarks.phase11_report
+```
+
+Run commands with the model cache configured as shown above. The evaluation
+runner verifies the manifest SHA256 and reads each waveform's SHA256 before
+timing. The same candidate configuration applies to every evaluation input.
 
 ## Remaining roadmap
 
