@@ -1,11 +1,9 @@
 """Streamlit view for authenticated persistent memory."""
-import json
 import os
 from datetime import datetime, timezone
 
 import streamlit as st
 
-from core.meeting_evidence import MeetingFact
 from core.meeting_memory import ClarificationRequired, MeetingMemory
 
 
@@ -16,7 +14,7 @@ def memory():
 
 def render_memory():
     st.title("Meeting memory")
-    st.caption("Stored locally in SQLite and Chroma. Evidence quotes include original media timestamps.")
+    st.caption("Saved on this computer. Answers include source excerpts and original media timestamps.")
     store = memory()
     token = st.session_state.get("memory_token")
     if not token:
@@ -39,6 +37,9 @@ def render_memory():
         for key in list(st.session_state):
             if key.startswith("memory_"):
                 del st.session_state[key]
+        st.session_state.result = None
+        st.session_state.chat_history = []
+        st.session_state.pipeline_done = False
         st.rerun()
     zone = st.text_input("Your timezone", value="Asia/Kolkata", key="memory_zone")
     try:
@@ -77,28 +78,49 @@ def render_memory():
     if st.button("New conversation"):
         st.session_state.memory_chat = store.create_chat(token, selected)
         st.rerun()
-    conversations = {chat["id"]: f"{chat['id'][:8]} · {chat['message_count']} messages"
-                     for chat in store.chats(token) if chat["meeting_id"] == selected}
+    conversations = {chat["id"]: f"Conversation {index+1} · {chat['message_count']} messages"
+                     for index, chat in enumerate(store.chats(token)) if chat["meeting_id"] == selected}
     st.selectbox("Saved conversation", list(conversations), key="memory_chat",
                  format_func=lambda key: conversations[key])
     chat_id = st.session_state.memory_chat
     if selected:
         segments = store.transcript(token, selected)
-        with st.expander("Transcript and source IDs"):
+        with st.expander("Transcript"):
             for segment in segments:
-                st.text(f"[{segment['id']}] {segment['start']:.2f}–{segment['end']:.2f}s\n{segment['text']}")
-        with st.expander("Store an evidence-backed action or decision"):
+                st.text(f"{segment['start']:.2f}–{segment['end']:.2f}s\n{segment['text']}")
+        with st.expander("Save an action or decision with evidence"):
             st.caption("Every field must appear in an exact transcript quote. Decision revisions require explicit change evidence.")
-            template = MeetingFact.model_json_schema()
-            st.json(template, expanded=False)
-            payload = st.text_area("Fact JSON", key="memory_fact")
-            if st.button("Validate and save fact"):
+            kind = st.selectbox("Type", ["action", "decision"])
+            with st.form("memory_fact"):
+                statement = st.text_input("Task or decision, using the transcript wording")
+                values = {"kind": kind, "text": statement}
+                if kind == "action":
+                    values["owner"] = st.text_input("Owner, if stated") or None
+                    values["deadline"] = st.text_input("Deadline, if stated") or None
+                    status = st.selectbox("Stated status", [None, "pending", "done"],
+                                          format_func=lambda value: value or "Not stated")
+                    values["status"] = status
+                else:
+                    values["topic"] = st.text_input("Topic, using the transcript wording") or None
+                    previous = {fact["id"]: fact["value"]["text"] for fact in store.facts(token, kind="decision")
+                                if fact["meeting_id"] != selected}
+                    values["supersedes"] = st.selectbox("Earlier decision explicitly replaced", [None, *previous],
+                                                        format_func=lambda key: previous.get(key, "None"))
+                source = st.selectbox("Supporting transcript excerpt", range(len(segments)),
+                                     format_func=lambda index: f"{segments[index]['start']:.2f}s · {segments[index]['text'][:120]}")
+                submitted = st.form_submit_button("Validate and save")
+            if submitted:
                 try:
-                    store.add_fact(token, selected, json.loads(payload))
+                    row = segments[source]
+                    values["evidence"] = [{"segment_id": row["id"], "quote": row["text"]}]
+                    store.add_fact(token, selected, values)
                     st.success("Saved with validated evidence")
                 except (ValueError, TypeError) as error:
                     st.error(str(error))
-            st.json(store.facts(token, selected), expanded=False)
+            for fact in store.facts(token, selected):
+                st.text(f"{fact['value']['kind'].title()}: {fact['value']['text']}")
+                for evidence in fact["value"]["evidence"]:
+                    st.text(evidence["quote"])
         confirm_delete = st.checkbox("Delete this meeting and its saved chat evidence")
         if st.button("Delete meeting", disabled=not confirm_delete):
             try:
@@ -112,8 +134,9 @@ def render_memory():
         for message in store.history(token, chat_id):
             with st.chat_message(message["role"]):
                 st.text(message["text"])
-                if message["citations"]:
-                    st.json(message["citations"], expanded=False)
+                for citation in message["citations"]:
+                    st.caption(f"{citation['local_date']} · {citation['start']:.2f}–{citation['end']:.2f}s")
+                    st.text(citation["text"])
         question = st.chat_input("Ask about a meeting, a date, pending work, or a later decision")
         if question:
             try:

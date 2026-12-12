@@ -34,3 +34,7 @@ def test_memory_login_save_reopen_and_cited_question(tmp_path):
         chat = app.session_state["memory_chat"]
         assert "Maya" in store.history(token, chat)[-1]["text"]
         assert store.history(token, chat)[-1]["citations"]
+        next(button for button in app.button if button.label == "Sign out").click().run()
+        assert not app.exception
+        assert app.session_state["result"] is None
+        assert "memory_token" not in app.session_state
