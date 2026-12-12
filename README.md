@@ -2,8 +2,9 @@
 
 A local meeting/video assistant with timestamped speech transcription, Mistral
 summaries, action/decision/question extraction, and meeting-scoped Chroma Q&A.
-Phase 1 builds on the unmerged reliability branch; this is **not yet a secure
-multi-user service**. See [audit and implementation sequence](docs/AUDIT.md).
+The inference foundation builds on the reviewed reliability branch. Local
+authenticated meeting memory is available in the sidebar. Production security
+evaluation remains open. See [audit and implementation sequence](docs/AUDIT.md).
 
 Phase 1.1 adds an experimental **English and Hindi only** transcription mode.
 It restricts language selection to those two languages and reuses the encoder
@@ -55,6 +56,11 @@ flowchart LR
     H --> I
     I --> J[Mistral summary and extraction]
     I --> K[MiniLM + per-analysis Chroma + Mistral Q&A]
+    I --> L[Save meeting with date and timezone]
+    L --> M[Authenticated SQLite memory and evidence facts]
+    M --> N[Exact authorized date and meeting scope]
+    N --> O[FTS5 + multilingual MiniLM + persistent Chroma]
+    O --> P[Cited excerpts and persistent conversations]
 ```
 
 FFmpeg normalizes **format**, not loudness by default. Optional gain is 0–12 dB;
@@ -123,9 +129,10 @@ contains a documented reproduction of the original algorithm for comparison.
 - Media is probed, size/duration limited (512 MiB / 2 hours by default), decoded
   with restricted demuxers/protocols and a timeout; temporary files are cleaned up
   on normal success/error. Process termination can leave OS temporary artifacts.
-- There is no authentication, tenant isolation, persistent meeting database,
-  safe upload API or deletion lifecycle yet. Local path input can read files
-  accessible to the process: do not publish this UI to untrusted users.
+- Meeting memory uses local account sessions and checks ownership before retrieval.
+  The Analyse workflow still accepts local paths and has no production upload API.
+  Do not expose it publicly. Full adversarial isolation/injection evaluations
+  remain pending.
 - Escaped output and untrusted-context prompts reduce some risks but do not prove
   injection resistance. Actions/decisions are still free text without evidence
   validation. No isolation or injection acceptance target has been measured.
@@ -229,12 +236,42 @@ timing. The same candidate configuration applies to every evaluation input.
 
 ## Remaining roadmap
 
-Phase 2: authenticated SQLite metadata/segments, exact date/timezone filters,
-FTS5 + scoped Chroma, evidence-backed cross-meeting decisions and chat state.
-Phase 3: Pydantic evidence validation, PII redaction and separately measured
+Phase 2 is implemented as local meeting memory, with measured scope and
+limitations documented below. Phase 3: Pydantic evidence validation, PII redaction and separately measured
 25-user-isolation / 20-injection tests. Phase 4: retry-safe FastAPI jobs and local
 Docker worker, then optional AWS IaC/mocks and an approved deployment benchmark.
 Phase 5: full evaluation and a four-bullet resume entry using only verified work.
 
 No AWS resources, deployment, CI pass, quality score or performance improvement
 should be inferred from architecture plans or the existence of a test script.
+
+
+## Persistent meeting memory
+
+Open **Meeting memory** in the Streamlit sidebar. Create a local account, then
+save the latest analysis with its actual meeting date/time and timezone. Choose
+a meeting, ask date-aware questions or reopen saved conversations. Quotes carry
+original media timestamps. Owners/deadlines and decision revisions are stored
+through an evidence-entry form that validates the selected transcript excerpt.
+Existing free-text extraction remains available in Analyse.
+
+The memory query path runs locally using SQLite FTS5, Chroma and multilingual
+MiniLM embeddings. First use may download embedding weights. Set
+MEETTRACE_MEMORY_MODEL to a cached model directory for offline use. The default
+model is sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.
+MEETTRACE_MEMORY_DIR selects the persistent folder and defaults to .meettrace/.
+Keep the folder private and out of version control.
+
+The authored functional evaluation passed **50/50 questions**, with **125/125
+valid source citations** using real local embeddings. The combined regression
+suite passes **96 tests**. Automatic fact extraction and natural multi-meeting
+answer accuracy remain unmeasured. Read the [Phase 2 report](docs/PHASE2_RESULTS.md)
+for architecture, changed files, setup/demo steps and remaining controls.
+
+Run python -m benchmarks.memory_eval to reproduce the labeled evaluation.
+Run python -m benchmarks.check --output benchmarks/results/phase2-tests.json
+to reproduce the complete suite while preserving previous reports.
+
+Memory answers use retrieved excerpts and validated fact records. The original
+Mistral-based analysis and Q&A remain available. The next phase covers the
+security/PII and adversarial evaluation work described in the roadmap.

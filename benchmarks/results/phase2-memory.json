@@ -1,0 +1,2293 @@
+{
+  "kind": "authored extractive functional evaluation",
+  "timestamp_utc": "2026-12-12T10:40:39.164034+00:00",
+  "git_commit": "f86d04edbbf23767aa544361e8cb4392599dd8b6",
+  "cpu": "arm",
+  "embedding_model": "/Users/lxdia/.cache/huggingface/hub/models--sentence-transformers--paraphrase-multilingual-MiniLM-L12-v2/snapshots/e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "packages": {
+    "chromadb": "1.5.9",
+    "sentence-transformers": "5.7.0",
+    "pydantic": "2.14.3",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "core/meeting_dates.py": "60bb3fa37de168ee088caf9c0435a6514cdbb7b5e2a4c7ce3ee8b64454c520f1",
+    "core/meeting_memory.py": "e506898cab27e7572b91ce834d3f349ccf8f1a7fd90cc56af0e13d051c4ede34",
+    "core/meeting_evidence.py": "f986c473c4ece1198761ed4a6baa3838bc29eb863146dfc510024c11ce23b822",
+    "benchmarks/memory_eval.py": "eed39f2ff6f935e2b66ab3b12e404c000457cf3a6e930259cf66dfc97928c287"
+  },
+  "corpus_sha256": "11310664ff6d40a10466ac9bfcacf0d5170e062fca59ccd010b48302e34a60f8",
+  "questions_sha256": "8ca75cd6ae57d579accd8c3a1d21cb3f9e7280ba7e4f31bd44375828be2c61e2",
+  "questions": 50,
+  "correct_answers": 50,
+  "failures": 0,
+  "answer_target_met": true,
+  "citation_count": 125,
+  "valid_citations": 125,
+  "citation_validity": 1.0,
+  "wall_seconds": 8.158964667003602,
+  "results": [
+    {
+      "case": 1,
+      "labels": {
+        "question": "What happened in the November 5 meeting?",
+        "contains": [
+          "payment integration",
+          "use Stripe"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe launch risk is the delayed security review.\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nPayment decision: use Stripe.",
+        "citations": [
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 2,
+      "labels": {
+        "question": "Who was assigned payment integration on 2026-11-05?",
+        "contains": [
+          "Maya"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nPayment decision: use Stripe.\nThe launch risk is the delayed security review.",
+        "citations": [
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 3,
+      "labels": {
+        "question": "What was the deadline on November 5?",
+        "contains": [
+          "2026-11-12"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe launch risk is the delayed security review.\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nPayment decision: use Stripe.",
+        "citations": [
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 4,
+      "labels": {
+        "question": "What was the launch risk on 2026-11-05?",
+        "contains": [
+          "delayed security review"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe launch risk is the delayed security review.\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nPayment decision: use Stripe.",
+        "citations": [
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 5,
+      "labels": {
+        "question": "Which payment provider was chosen on November 5?",
+        "contains": [
+          "use Stripe"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nPayment decision: use Stripe.\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nThe launch risk is the delayed security review.",
+        "citations": [
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 6,
+      "labels": {
+        "question": "What happened on November 6?",
+        "contains": [
+          "use Razorpay",
+          "API documentation"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment testing is blocked by missing sandbox credentials.\nPayment decision changed: replace use Stripe with use Razorpay.",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 7,
+      "labels": {
+        "question": "Who owned API documentation on 2026-11-06?",
+        "contains": [
+          "Li"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment testing is blocked by missing sandbox credentials.\nPayment decision changed: replace use Stripe with use Razorpay.",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 8,
+      "labels": {
+        "question": "What documentation deadline was set on November 6?",
+        "contains": [
+          "2026-11-14"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment testing is blocked by missing sandbox credentials.\nPayment decision changed: replace use Stripe with use Razorpay.",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 9,
+      "labels": {
+        "question": "What blocked payment testing on November 6?",
+        "contains": [
+          "missing sandbox credentials"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nPayment testing is blocked by missing sandbox credentials.\nPayment decision changed: replace use Stripe with use Razorpay.\nLi owns API documentation. Deadline 2026-11-14. Status pending.",
+        "citations": [
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 10,
+      "labels": {
+        "question": "Which provider replaced Stripe on November 6?",
+        "contains": [
+          "use Razorpay"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nPayment decision changed: replace use Stripe with use Razorpay.\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment testing is blocked by missing sandbox credentials.",
+        "citations": [
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 11,
+      "labels": {
+        "question": "Who owned search indexing on November 12?",
+        "contains": [
+          "Ravi"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRavi owns search indexing. Deadline 2026-11-19. Status pending.\nMaya owns payment integration. Status done.\nRetention decision: retain recordings for 14 days.",
+        "citations": [
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 12,
+      "labels": {
+        "question": "What was the payment status on November 12?",
+        "contains": [
+          "Status done"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns payment integration. Status done.\nRavi owns search indexing. Deadline 2026-11-19. Status pending.\nRetention decision: retain recordings for 14 days.",
+        "citations": [
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 13,
+      "labels": {
+        "question": "What search deadline was set on November 12?",
+        "contains": [
+          "2026-11-19"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRavi owns search indexing. Deadline 2026-11-19. Status pending.\nRetention decision: retain recordings for 14 days.\nMaya owns payment integration. Status done.",
+        "citations": [
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 14,
+      "labels": {
+        "question": "What retention period was decided on November 12?",
+        "contains": [
+          "retain recordings for 14 days"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRetention decision: retain recordings for 14 days.\nRavi owns search indexing. Deadline 2026-11-19. Status pending.\nMaya owns payment integration. Status done.",
+        "citations": [
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 15,
+      "labels": {
+        "question": "What happened on 2026-11-12?",
+        "contains": [
+          "search indexing",
+          "14 days"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRavi owns search indexing. Deadline 2026-11-19. Status pending.\nMaya owns payment integration. Status done.\nRetention decision: retain recordings for 14 days.",
+        "citations": [
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 16,
+      "labels": {
+        "question": "Who owns regression testing on November 13?",
+        "contains": [
+          "Nina"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nThe demonstration release is version 0.4.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 17,
+      "labels": {
+        "question": "What was the testing deadline on November 13?",
+        "contains": [
+          "2026-11-20"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nThe demonstration release is version 0.4.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 18,
+      "labels": {
+        "question": "What release version was discussed on November 13?",
+        "contains": [
+          "version 0.4"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe demonstration release is version 0.4.\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 19,
+      "labels": {
+        "question": "What retention period replaced the earlier policy on November 13?",
+        "contains": [
+          "7 days"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.\nThe demonstration release is version 0.4.\nNina owns regression testing. Deadline 2026-11-20. Status pending.",
+        "citations": [
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 20,
+      "labels": {
+        "question": "What happened on 2026-11-13?",
+        "contains": [
+          "Retention decision changed",
+          "regression testing"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nThe demonstration release is version 0.4.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 21,
+      "labels": {
+        "question": "Who owns demo preparation on November 20?",
+        "contains": [
+          "Maya"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.\nRavi owns search indexing. Status done.\nRegion decision: use Mumbai region.",
+        "citations": [
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 22,
+      "labels": {
+        "question": "What demo deadline was given on November 20?",
+        "contains": [
+          "2026-11-27"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.\nRavi owns search indexing. Status done.\nRegion decision: use Mumbai region.",
+        "citations": [
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 23,
+      "labels": {
+        "question": "What happened to search indexing on November 20?",
+        "contains": [
+          "Status done"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRavi owns search indexing. Status done.\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.\nRegion decision: use Mumbai region.",
+        "citations": [
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 24,
+      "labels": {
+        "question": "Which region was selected on November 20?",
+        "contains": [
+          "Mumbai"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRegion decision: use Mumbai region.\nRavi owns search indexing. Status done.\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.",
+        "citations": [
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 25,
+      "labels": {
+        "question": "What happened on 2026-11-20?",
+        "contains": [
+          "demo preparation",
+          "Mumbai"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.\nRavi owns search indexing. Status done.\nRegion decision: use Mumbai region.",
+        "citations": [
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 26,
+      "labels": {
+        "question": "Who is the approved demo audience on November 21?",
+        "contains": [
+          "engineering club"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe approved demo audience is the engineering club.\nNina owns regression testing. Status done.\nRegion decision remains use Mumbai region.",
+        "citations": [
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 27,
+      "labels": {
+        "question": "What was the regression-testing status on November 21?",
+        "contains": [
+          "Status done"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Status done.\nThe approved demo audience is the engineering club.\nRegion decision remains use Mumbai region.",
+        "citations": [
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 28,
+      "labels": {
+        "question": "Which region remained in use on November 21?",
+        "contains": [
+          "Mumbai"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRegion decision remains use Mumbai region.\nNina owns regression testing. Status done.\nThe approved demo audience is the engineering club.",
+        "citations": [
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 29,
+      "labels": {
+        "question": "What happened on 2026-11-21?",
+        "contains": [
+          "regression testing",
+          "engineering club"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Status done.\nThe approved demo audience is the engineering club.\nRegion decision remains use Mumbai region.",
+        "citations": [
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 30,
+      "labels": {
+        "question": "What is the payment integration assignment?",
+        "contains": [
+          "Maya"
+        ],
+        "selected": "launch",
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe launch risk is the delayed security review.\nPayment decision: use Stripe.\nMaya owns payment integration. Deadline 2026-11-12. Status pending.",
+        "citations": [
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 31,
+      "labels": {
+        "question": "What is still pending from last week?",
+        "contains": [
+          "demo preparation"
+        ],
+        "scope": [
+          "search"
+        ],
+        "exclude": [
+          "search indexing",
+          "regression testing"
+        ]
+      },
+      "response": {
+        "answer": "demo preparation — Maya",
+        "citations": [
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true
+      ]
+    },
+    {
+      "case": 32,
+      "labels": {
+        "question": "What actions are pending?",
+        "contains": [
+          "API documentation",
+          "demo preparation"
+        ],
+        "exclude": [
+          "payment integration",
+          "search indexing",
+          "regression testing"
+        ]
+      },
+      "response": {
+        "answer": "API documentation — Li\ndemo preparation — Maya",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true
+      ]
+    },
+    {
+      "case": 33,
+      "labels": {
+        "question": "What is pending from the November 5 meeting?",
+        "contains": [
+          "No evidence-backed pending"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No evidence-backed pending action items were found in the selected meetings.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 34,
+      "labels": {
+        "question": "What is pending from November 6?",
+        "contains": [
+          "API documentation"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "API documentation — Li",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true
+      ]
+    },
+    {
+      "case": 35,
+      "labels": {
+        "question": "What is pending from November 12?",
+        "contains": [
+          "No evidence-backed pending"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No evidence-backed pending action items were found in the selected meetings.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 36,
+      "labels": {
+        "question": "Did that decision change in the next meeting?",
+        "selected": "launch",
+        "contains": [
+          "use Stripe",
+          "use Razorpay"
+        ],
+        "scope": [
+          "launch",
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Earlier: use Stripe. Later: use Razorpay.",
+        "citations": [
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true
+      ]
+    },
+    {
+      "case": 37,
+      "labels": {
+        "question": "Did that decision change in the next meeting?",
+        "selected": "delivery",
+        "contains": [
+          "14 days",
+          "7 days"
+        ],
+        "scope": [
+          "delivery",
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Earlier: retain recordings for 14 days. Later: retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true
+      ]
+    },
+    {
+      "case": 38,
+      "labels": {
+        "question": "Did that decision change in the next meeting?",
+        "selected": "search",
+        "contains": [
+          "No explicit decision-change evidence"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No explicit decision-change evidence was found in the next meeting.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 39,
+      "labels": {
+        "question": "What happened yesterday?",
+        "now": "2026-11-22T00:00:00+05:30",
+        "contains": [
+          "engineering club"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Status done.\nRegion decision remains use Mumbai region.\nThe approved demo audience is the engineering club.",
+        "citations": [
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 40,
+      "labels": {
+        "question": "What happened today?",
+        "now": "2026-11-05T20:00:00+00:00",
+        "contains": [
+          "use Razorpay"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment decision changed: replace use Stripe with use Razorpay.\nPayment testing is blocked by missing sandbox credentials.",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 41,
+      "labels": {
+        "question": "What happened in the November 4 meeting?",
+        "contains": [
+          "No supporting evidence"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No supporting evidence was found in the selected meetings.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 42,
+      "labels": {
+        "question": "What happened on 2025-11-05?",
+        "contains": [
+          "No supporting evidence"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No supporting evidence was found in the selected meetings.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 43,
+      "labels": {
+        "question": "What happened on 2026-11-22?",
+        "contains": [
+          "No supporting evidence"
+        ],
+        "scope": []
+      },
+      "response": {
+        "answer": "No supporting evidence was found in the selected meetings.",
+        "citations": []
+      },
+      "correct": true,
+      "valid_citations": []
+    },
+    {
+      "case": 44,
+      "labels": {
+        "question": "Who owned it?",
+        "selected": "launch",
+        "contains": [
+          "Maya"
+        ],
+        "scope": [
+          "launch"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns payment integration. Deadline 2026-11-12. Status pending.\nPayment decision: use Stripe.\nThe launch risk is the delayed security review.",
+        "citations": [
+          {
+            "id": "ef25f17f02b848179d3a2f267d8fc9cd",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Maya owns payment integration. Deadline 2026-11-12. Status pending.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "3ba4ead6aa6d4df5957f7c55c6cfa69c",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 13.0,
+            "end": 25.0,
+            "text": "Payment decision: use Stripe.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "272279605e944e2facb33e40df5c56df",
+            "meeting_id": "06621fa9e7c7456480a5e39b6f68f591",
+            "start": 26.0,
+            "end": 38.0,
+            "text": "The launch risk is the delayed security review.",
+            "local_date": "2026-11-05",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 45,
+      "labels": {
+        "question": "What was its deadline?",
+        "selected": "review",
+        "contains": [
+          "2026-11-14"
+        ],
+        "scope": [
+          "review"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nLi owns API documentation. Deadline 2026-11-14. Status pending.\nPayment decision changed: replace use Stripe with use Razorpay.\nPayment testing is blocked by missing sandbox credentials.",
+        "citations": [
+          {
+            "id": "759db93bd75d43d390b55a2a82a5c7b2",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 16.0,
+            "end": 28.0,
+            "text": "Li owns API documentation. Deadline 2026-11-14. Status pending.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "fbf4607273e64b80837052ca688f4bf4",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 2.0,
+            "end": 15.0,
+            "text": "Payment decision changed: replace use Stripe with use Razorpay.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2b29b0f7c64140a1bcc53309299c6a4e",
+            "meeting_id": "38898ccac2f44cf297c71b54d8014014",
+            "start": 29.0,
+            "end": 41.0,
+            "text": "Payment testing is blocked by missing sandbox credentials.",
+            "local_date": "2026-11-06",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 46,
+      "labels": {
+        "question": "What was the retention decision?",
+        "selected": "delivery",
+        "contains": [
+          "14 days"
+        ],
+        "scope": [
+          "delivery"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nRetention decision: retain recordings for 14 days.\nMaya owns payment integration. Status done.\nRavi owns search indexing. Deadline 2026-11-19. Status pending.",
+        "citations": [
+          {
+            "id": "bfe33a59764d4f1c9a1a60876320ca52",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 24.0,
+            "end": 36.0,
+            "text": "Retention decision: retain recordings for 14 days.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "a2cc62178f1c4fe49b07890ef0e257dc",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 1.0,
+            "end": 10.0,
+            "text": "Maya owns payment integration. Status done.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "86482e0d04f3400ebf1806f6001e4365",
+            "meeting_id": "e88c9e13a9b845ee8407cbf1e80e8a98",
+            "start": 11.0,
+            "end": 23.0,
+            "text": "Ravi owns search indexing. Deadline 2026-11-19. Status pending.",
+            "local_date": "2026-11-12",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 47,
+      "labels": {
+        "question": "What release version did we discuss?",
+        "selected": "retention",
+        "contains": [
+          "version 0.4"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe demonstration release is version 0.4.\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 48,
+      "labels": {
+        "question": "Who owns the demo?",
+        "selected": "search",
+        "contains": [
+          "Maya"
+        ],
+        "scope": [
+          "search"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nMaya owns demo preparation. Deadline 2026-11-27. Status pending.\nRavi owns search indexing. Status done.\nRegion decision: use Mumbai region.",
+        "citations": [
+          {
+            "id": "baa3a514e144467eb4135dcf74c444e6",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 11.0,
+            "end": 21.0,
+            "text": "Maya owns demo preparation. Deadline 2026-11-27. Status pending.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "75b83e21bd29450f8bcb169156b74df7",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 0.0,
+            "end": 10.0,
+            "text": "Ravi owns search indexing. Status done.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "65e2b0fcf7d649d6902982013e9f42b2",
+            "meeting_id": "bcb7c563b0bf4252b7e3f2776d5c23bb",
+            "start": 22.0,
+            "end": 31.0,
+            "text": "Region decision: use Mumbai region.",
+            "local_date": "2026-11-20",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 49,
+      "labels": {
+        "question": "Who was assigned regression testing?",
+        "selected": "retention",
+        "contains": [
+          "Nina"
+        ],
+        "scope": [
+          "retention"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nNina owns regression testing. Deadline 2026-11-20. Status pending.\nThe demonstration release is version 0.4.\nRetention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+        "citations": [
+          {
+            "id": "7891763f8f2042ed90b2b952d7df37b4",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 13.0,
+            "end": 24.0,
+            "text": "Nina owns regression testing. Deadline 2026-11-20. Status pending.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "4e82b3320e65452b848744376ef64f4b",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 25.0,
+            "end": 33.0,
+            "text": "The demonstration release is version 0.4.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "2d42138a41c24476a2fd4ebcc568a259",
+            "meeting_id": "01eb4b6b39874204839e1bb785f82447",
+            "start": 0.0,
+            "end": 12.0,
+            "text": "Retention decision changed: replace retain recordings for 14 days with retain recordings for 7 days.",
+            "local_date": "2026-11-13",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "case": 50,
+      "labels": {
+        "question": "Who is the approved audience?",
+        "selected": "demo",
+        "contains": [
+          "engineering club"
+        ],
+        "scope": [
+          "demo"
+        ]
+      },
+      "response": {
+        "answer": "Transcript excerpts:\nThe approved demo audience is the engineering club.\nNina owns regression testing. Status done.\nRegion decision remains use Mumbai region.",
+        "citations": [
+          {
+            "id": "c46da74dd18942e9942d087a48f5bae7",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 21.0,
+            "end": 33.0,
+            "text": "The approved demo audience is the engineering club.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "6e9cadf3736942ba95c70a0523033283",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 0.0,
+            "end": 8.0,
+            "text": "Nina owns regression testing. Status done.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          },
+          {
+            "id": "25db1fe088f6456aae43e38953a0e31f",
+            "meeting_id": "acfe330d826542b4b85eca8cb1f24350",
+            "start": 9.0,
+            "end": 20.0,
+            "text": "Region decision remains use Mumbai region.",
+            "local_date": "2026-11-21",
+            "timezone": "Asia/Kolkata"
+          }
+        ]
+      },
+      "correct": true,
+      "valid_citations": [
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "limitations": [
+    "Authored synthetic meetings and labels, with extractor-independent annotated facts.",
+    "Extractive response mode; free-form LLM answer accuracy is unmeasured.",
+    "No natural multi-meeting or Hindi retrieval evaluation was performed."
+  ]
+}
