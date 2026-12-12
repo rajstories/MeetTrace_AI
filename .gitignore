@@ -13,3 +13,5 @@ benchmarks/results/*
 !benchmarks/results/.gitkeep
 !benchmarks/results/phase1-*
 !benchmarks/results/phase11-*
+!benchmarks/results/phase2-*
+.meettrace/

@@ -18,6 +18,12 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+view = st.sidebar.radio("Workspace", ["Analyse", "Meeting memory"])
+if view == "Meeting memory":
+    from pages_meeting_memory import render_memory
+    render_memory()
+    st.stop()
+
 # ─── Custom CSS ─────────────────────────────────────────────────────────────────
 st.markdown("""
 <style>
